@@ -1,0 +1,355 @@
+{
+ "note": "Sources for tools/harvest_certs.py. type: feed (discover iCal/Events Calendar/Localist from home) or text (read listing pages). region: keep only NJ/PA/NY/DE/MD/CT or online items. kw: regex a course title must match. areas: [regex, certification area] rules, first match wins; the page uses the same rules to tag crawled events.",
+ "areas": [
+  [
+   "wilderness first|first aid|\\bcpr\\b|\\baed\\b|\\bemt\\b|emergency medical|first responder|stop the bleed|mental health first aid|outdoor emergency care|\\bcert\\b|search and rescue|ski patrol",
+   "Field medicine and rescue"
+  ],
+  [
+   "wildland|s-130|s-190|l-180|firefighter|fire academy|red card",
+   "Fire and public safety"
+  ],
+  [
+   "hunter ed|bowhunt|trapper|falconry",
+   "Hunting and trapping"
+  ],
+  [
+   "wetland|hydric|delineat|hazwoper|osha|\\bgis\\b|remediation|asbestos|lead inspector|environmental",
+   "Wetlands, environment and safety"
+  ],
+  [
+   "tree expert|arborist|chainsaw|pesticide|landscape|tree care|forester|pruning",
+   "Trees, landscape and pesticides"
+  ],
+  [
+   "master naturalist|master gardener|environmental steward|watershed steward|beekeep|naturalist",
+   "Naturalist, garden and bees"
+  ],
+  [
+   "interpret|project learning tree|project wild|project wet|leave no trace|educator workshop|\\bplt\\b|tefl|celta",
+   "Interpretation and teaching"
+  ],
+  [
+   "boating|boater|captain|oupv|sailing|keelboat|scuba|dive|lifeguard|paddl|kayak instructor|canoe instructor",
+   "Water, boating and diving"
+  ],
+  [
+   "\\btcf\\b|\\btef\\b|delf|dalf|dele\\b|goethe|jlpt|\\bhsk\\b|language exam|proficiency exam",
+   "Language certificates"
+  ],
+  [
+   "clep|dsst|modern states|saylor|credit by exam|ace credit",
+   "Test out and cheap credit"
+  ],
+  [
+   "funeral|mortuary|embalm|doula|end-of-life|grief",
+   "Death care"
+  ],
+  [
+   "glider|pilot|ground school|part 107|\\bfaa\\b|drone",
+   "Aviation and drones"
+  ],
+  [
+   "motorcycle|rider course|\\bcdl\\b|driving",
+   "Driving and vehicles"
+  ],
+  [
+   "comptia|network\\+|security\\+|\\bccna\\b|linux|\\blpi\\b|red hat|aws|azure|cloud|python|coding|programming",
+   "Computing and IT"
+  ],
+  [
+   "phlebotom|pharmacy tech|nurse aide|\\bcna\\b|medical assistant|massage",
+   "Health care"
+  ],
+  [
+   "servsafe|food handler|food safety|sommelier|cicerone|wset",
+   "Food and drink"
+  ],
+  [
+   "yoga teacher|personal trainer|fitness instructor",
+   "Fitness and body"
+  ],
+  [
+   "notary|real estate|insurance|project management|\\bpmp\\b|capm|bookkeep",
+   "Business, legal and money"
+  ],
+  [
+   "wildlife biologist|ecologist|wetland scientist|soil scientist|certified forester|bird band|gisp|archivist|genealog",
+   "Professional science certifications"
+  ],
+  [
+   "weld|\\baws\\b|apprentice|hvac|epa 608|electric|plumb|machin|ase\\b|wastewater|ham radio|amateur radio|license exam",
+   "Trades and licenses"
+  ]
+ ],
+ "sources": [
+  {
+   "id": "nai",
+   "name": "National Association for Interpretation \u2014 certification and training calendar",
+   "type": "text",
+   "cg": "Interpretation and teaching",
+   "region": true,
+   "urls": [
+    "https://www.interpnet.com/NAI/nai/_certification/Certification_and_Training_Calendar.aspx",
+    "https://www.interpnet.com/NAI/nai/_events/Events.aspx"
+   ],
+   "kw": "interpret|guide|host|trainer|planner|heritage",
+   "unverified_url": true
+  },
+  {
+   "id": "nols",
+   "name": "NOLS Wilderness Medicine course list",
+   "type": "text",
+   "cg": "Field medicine and rescue",
+   "region": true,
+   "urls": [
+    "https://www.nols.edu/courses/wm/"
+   ],
+   "pages": {
+    "pattern": "https://www.nols.edu/courses/wm/page/{n}/",
+    "max": 40
+   },
+   "kw": "wilderness|first aid|first responder|emt|recert"
+  },
+  {
+   "id": "wma",
+   "name": "Wilderness Medical Associates course finder",
+   "type": "text",
+   "cg": "Field medicine and rescue",
+   "region": true,
+   "urls": [
+    "https://wildmed.com/find-a-course/"
+   ],
+   "kw": "wilderness|first|responder|emt|rescue"
+  },
+  {
+   "id": "solo",
+   "name": "SOLO Wilderness Medicine course calendar",
+   "type": "text",
+   "cg": "Field medicine and rescue",
+   "region": true,
+   "urls": [
+    "https://soloschools.com/course-calendar/"
+   ],
+   "kw": "wilderness|first|responder|emt",
+   "unverified_url": true
+  },
+  {
+   "id": "lnt",
+   "name": "Leave No Trace course calendar",
+   "type": "feed",
+   "cg": "Interpretation and teaching",
+   "region": true,
+   "home": "https://lnt.org",
+   "kw": "trainer|instructor|level|course|workshop"
+  },
+  {
+   "id": "pamn",
+   "name": "Pennsylvania Master Naturalist training",
+   "type": "text",
+   "cg": "Naturalist, garden and bees",
+   "urls": [
+    "https://pamasternaturalist.org/become_a_master_naturalist/training-details/"
+   ],
+   "kw": "naturalist|training|application|deadline|course"
+  },
+  {
+   "id": "rutgers-wetlands",
+   "name": "Rutgers OCPE \u2014 wetlands courses",
+   "type": "text",
+   "cg": "Wetlands, environment and safety",
+   "zip": "08901",
+   "urls": [
+    "https://cpe.rutgers.edu/wetlands"
+   ]
+  },
+  {
+   "id": "rutgers-landscape",
+   "name": "Rutgers OCPE \u2014 landscape and tree courses",
+   "type": "text",
+   "cg": "Trees, landscape and pesticides",
+   "zip": "08901",
+   "urls": [
+    "https://cpe.rutgers.edu/landscape"
+   ]
+  },
+  {
+   "id": "rutgers-env",
+   "name": "Rutgers OCPE \u2014 environmental courses",
+   "type": "text",
+   "cg": "Wetlands, environment and safety",
+   "zip": "08901",
+   "urls": [
+    "https://cpe.rutgers.edu/environmental",
+    "https://cpe.rutgers.edu/gis"
+   ]
+  },
+  {
+   "id": "rutgers-sph",
+   "name": "Rutgers School of Public Health \u2014 safety training schedule",
+   "type": "text",
+   "cg": "Wetlands, environment and safety",
+   "zip": "08854",
+   "urls": [
+    "https://rutgerstraining.sph.rutgers.edu/wconnect/ShowSchedule.awp"
+   ]
+  },
+  {
+   "id": "nj-plt",
+   "name": "NJ Project Learning Tree workshops",
+   "type": "text",
+   "cg": "Interpretation and teaching",
+   "urls": [
+    "https://www.nj.gov/dep/parksandforests/forest/plt.html"
+   ]
+  },
+  {
+   "id": "nj-wild",
+   "name": "NJ Project WILD workshop schedule",
+   "type": "text",
+   "cg": "Interpretation and teaching",
+   "urls": [
+    "https://www.state.nj.us/dep/fgw/pwsched.htm"
+   ]
+  },
+  {
+   "id": "njsoc",
+   "name": "NJ School of Conservation educator workshops",
+   "type": "feed",
+   "cg": "Interpretation and teaching",
+   "home": "https://www.njsoc.org",
+   "zip": "07851",
+   "unverified_url": true
+  },
+  {
+   "id": "ocean-ems",
+   "name": "Ocean County EMS Academy",
+   "type": "text",
+   "cg": "Field medicine and rescue",
+   "zip": "08758",
+   "urls": [
+    "https://co.ocean.nj.us/OC/TrainingCenter/frmEMSTraining.aspx"
+   ]
+  },
+  {
+   "id": "mccc-ps",
+   "name": "Mercer County Community College \u2014 public safety training",
+   "type": "text",
+   "cg": "Field medicine and rescue",
+   "zip": "08648",
+   "urls": [
+    "https://www.mccc.edu/workforce/we-cs-public-safety.shtml"
+   ]
+  },
+  {
+   "id": "ocean-cert",
+   "name": "Ocean County Sheriff \u2014 CERT and training events",
+   "type": "text",
+   "cg": "Field medicine and rescue",
+   "zip": "08753",
+   "urls": [
+    "https://sheriff.co.ocean.nj.us/frmEventListing.aspx"
+   ]
+  },
+  {
+   "id": "njffs",
+   "name": "NJ Forest Fire Service",
+   "type": "text",
+   "cg": "Fire and public safety",
+   "zip": "08527",
+   "urls": [
+    "https://nj.gov/dep/parksandforests/fire/"
+   ]
+  },
+  {
+   "id": "mawfa",
+   "name": "Mid-Atlantic Wildland Fire Academy",
+   "type": "text",
+   "cg": "Fire and public safety",
+   "zip": "21541",
+   "urls": [
+    "https://www.garrettcollege.edu/fire-academy.php"
+   ],
+   "unverified_url": true
+  },
+  {
+   "id": "lalliance",
+   "name": "L'Alliance New York \u2014 French exams",
+   "type": "text",
+   "cg": "Language certificates",
+   "zip": "07042",
+   "urls": [
+    "https://lallianceny.org/exams/tcf-canada/",
+    "https://lallianceny.org/exams/tef-canada",
+    "https://lallianceny.org/exams/"
+   ]
+  },
+  {
+   "id": "rcbc-boat",
+   "name": "RCBC \u2014 NJ boating safety course",
+   "type": "text",
+   "cg": "Water, boating and diving",
+   "zip": "08060",
+   "urls": [
+    "https://rcbc.edu/ppd/boating-skills"
+   ]
+  },
+  {
+   "id": "inelda",
+   "name": "INELDA end-of-life doula trainings",
+   "type": "feed",
+   "cg": "Death care",
+   "region": true,
+   "home": "https://inelda.org"
+  },
+  {
+   "id": "pamwsteward",
+   "name": "Penn State Extension \u2014 Master Watershed Steward",
+   "type": "text",
+   "cg": "Naturalist, garden and bees",
+   "urls": [
+    "https://extension.psu.edu/programs/watershed-stewards"
+   ],
+   "unverified_url": true
+  },
+  {
+   "id": "ocvts",
+   "name": "OCVTS adult evening classes",
+   "type": "text",
+   "cg": "Trades and licenses",
+   "zip": "08723",
+   "urls": [
+    "https://www.ocvts.org/adultevening"
+   ]
+  },
+  {
+   "id": "mcvsd",
+   "name": "Monmouth County Vocational adult education",
+   "type": "text",
+   "cg": "Trades and licenses",
+   "zip": "07728",
+   "urls": [
+    "https://www.mcvsd.org/programs/adult-education/"
+   ]
+  },
+  {
+   "id": "njmvc-msep",
+   "name": "NJ Motorcycle Safety Education Program",
+   "type": "text",
+   "cg": "Driving and vehicles",
+   "urls": [
+    "https://www.nj.gov/mvc/license/njridesafe/"
+   ]
+  },
+  {
+   "id": "jrs",
+   "name": "Jersey Ridge Soaring",
+   "type": "text",
+   "cg": "Aviation and drones",
+   "zip": "07825",
+   "urls": [
+    "https://jerseyridgesoaring.com"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2084 @@
+{
+"note": "Skills index. kw are lowercase text fragments; rl marks crafts on the Heritage Crafts Red List of Endangered Crafts (UK).",
+"sources": [
+"https://en.wikipedia.org/wiki/Outline_of_crafts",
+"https://en.wikipedia.org/wiki/Handicraft",
+"https://heritagecrafts.org.uk/categories-of-risk/"
+],
+"families": [
+{
+"id": "fiber",
+"name": "Fiber and textiles",
+"skills": [
+{
+"id": "spinning",
+"name": "Spinning",
+"kw": [
+"spinning",
+"spinner",
+"drop spindle",
+"spinning wheel"
+],
+"rl": false
+},
+{
+"id": "weaving",
+"name": "Weaving",
+"kw": [
+"weaving",
+"weaver",
+"loom",
+"tapestry"
+],
+"rl": false
+},
+{
+"id": "knitting",
+"name": "Knitting",
+"kw": [
+"knitting",
+"knitter",
+"knit\\b"
+],
+"rl": false
+},
+{
+"id": "crochet",
+"name": "Crochet",
+"kw": [
+"crochet"
+],
+"rl": false
+},
+{
+"id": "n-lebinding",
+"name": "Nålebinding",
+"kw": [
+"nalbinding",
+"nålebinding",
+"naalbinding"
+],
+"rl": true
+},
+{
+"id": "felting",
+"name": "Felting",
+"kw": [
+"felting",
+"felt\\b"
+],
+"rl": false
+},
+{
+"id": "natural-dyeing",
+"name": "Natural dyeing",
+"kw": [
+"natural dye",
+"dyeing",
+"indigo",
+"dye garden"
+],
+"rl": false
+},
+{
+"id": "sewing-and-garment-making",
+"name": "Sewing and garment making",
+"kw": [
+"sewing",
+"sew\\b",
+"garment",
+"dressmaking",
+"tailor",
+"pattern making"
+],
+"rl": false
+},
+{
+"id": "quilting",
+"name": "Quilting",
+"kw": [
+"quilt"
+],
+"rl": false
+},
+{
+"id": "embroidery-and-needlework",
+"name": "Embroidery and needlework",
+"kw": [
+"embroider",
+"needlework",
+"needlepoint",
+"cross-stitch",
+"cross stitch",
+"sashiko"
+],
+"rl": false
+},
+{
+"id": "lacemaking-and-tatting",
+"name": "Lacemaking and tatting",
+"kw": [
+"lace mak",
+"bobbin lace",
+"tatting"
+],
+"rl": true
+},
+{
+"id": "rug-hooking-and-braiding",
+"name": "Rug hooking and braiding",
+"kw": [
+"rug hook",
+"rug braid",
+"rug tufting",
+"punch needle"
+],
+"rl": false
+},
+{
+"id": "flax-hemp-and-nettle-processing",
+"name": "Flax, hemp and nettle processing",
+"kw": [
+"flax",
+"bast fib",
+"nettle fib",
+"hemp fib"
+],
+"rl": true
+},
+{
+"id": "sheep-wool-and-fleece",
+"name": "Sheep, wool and fleece",
+"kw": [
+"fleece",
+"sheep and wool",
+"wool festival",
+"shearing"
+],
+"rl": false
+}
+]
+},
+{
+"id": "plant",
+"name": "Basketry, straw and plant fibre",
+"skills": [
+{
+"id": "basketry",
+"name": "Basketry",
+"kw": [
+"basket"
+],
+"rl": false
+},
+{
+"id": "chair-caning-and-seat-weaving",
+"name": "Chair caning and seat weaving",
+"kw": [
+"chair cane",
+"caning",
+"rush seat",
+"seat weav"
+],
+"rl": false
+},
+{
+"id": "broom-making",
+"name": "Broom making",
+"kw": [
+"broom mak",
+"besom"
+],
+"rl": true
+},
+{
+"id": "straw-work-and-corn-dollies",
+"name": "Straw work and corn dollies",
+"kw": [
+"straw work",
+"corn doll",
+"straw plait",
+"wheat weav"
+],
+"rl": true
+},
+{
+"id": "cordage-and-rope-making",
+"name": "Cordage and rope making",
+"kw": [
+"cordage",
+"rope mak",
+"ropemak"
+],
+"rl": true
+},
+{
+"id": "thatching",
+"name": "Thatching",
+"kw": [
+"thatch"
+],
+"rl": true
+}
+]
+},
+{
+"id": "wood",
+"name": "Wood",
+"skills": [
+{
+"id": "woodworking-general",
+"name": "Woodworking (general)",
+"kw": [
+"woodwork",
+"woodshop",
+"cabinetmak",
+"furniture mak"
+],
+"rl": false
+},
+{
+"id": "woodturning",
+"name": "Woodturning",
+"kw": [
+"woodturn",
+"wood turn",
+"lathe"
+],
+"rl": false
+},
+{
+"id": "green-woodworking-and-pole-lathe",
+"name": "Green woodworking and pole lathe",
+"kw": [
+"green wood",
+"greenwood",
+"pole lathe",
+"spoon carv",
+"bowl carv",
+"shave horse",
+"bodger"
+],
+"rl": true
+},
+{
+"id": "woodcarving-and-whittling",
+"name": "Woodcarving and whittling",
+"kw": [
+"woodcarv",
+"wood carv",
+"whittl",
+"decoy carv",
+"carvers"
+],
+"rl": false
+},
+{
+"id": "chairmaking-windsor-and-ladderback",
+"name": "Chairmaking (Windsor and ladderback)",
+"kw": [
+"windsor chair",
+"chairmak",
+"ladderback"
+],
+"rl": false
+},
+{
+"id": "timber-framing-and-hewing",
+"name": "Timber framing and hewing",
+"kw": [
+"timber fram",
+"hewing",
+"broad axe",
+"log build",
+"cabin build"
+],
+"rl": true
+},
+{
+"id": "coopering-and-wheelwrighting",
+"name": "Coopering and wheelwrighting",
+"kw": [
+"cooper",
+"wheelwright",
+"wainwright"
+],
+"rl": true
+},
+{
+"id": "wooden-boatbuilding",
+"name": "Wooden boatbuilding",
+"kw": [
+"boatbuild",
+"boat build",
+"wooden boat",
+"canoe build",
+"kayak build"
+],
+"rl": true
+},
+{
+"id": "pyrography-and-marquetry",
+"name": "Pyrography and marquetry",
+"kw": [
+"pyrograph",
+"woodburn",
+"marquetry",
+"inlay",
+"scroll saw"
+],
+"rl": false
+}
+]
+},
+{
+"id": "metal",
+"name": "Metal",
+"skills": [
+{
+"id": "blacksmithing",
+"name": "Blacksmithing",
+"kw": [
+"blacksmith",
+"forge",
+"forging",
+"hammer-in",
+"hammer in",
+"anvil"
+],
+"rl": false
+},
+{
+"id": "bladesmithing-and-knife-making",
+"name": "Bladesmithing and knife making",
+"kw": [
+"bladesmith",
+"knife mak",
+"knifemak",
+"cutler",
+"knife sharpen"
+],
+"rl": false
+},
+{
+"id": "welding-and-fabrication",
+"name": "Welding and fabrication",
+"kw": [
+"weld",
+"fabricat",
+"plasma cut"
+],
+"rl": false
+},
+{
+"id": "metal-casting-and-foundry",
+"name": "Metal casting and foundry",
+"kw": [
+"casting",
+"foundry",
+"bronze pour",
+"iron pour"
+],
+"rl": false
+},
+{
+"id": "jewelry-and-silversmithing",
+"name": "Jewelry and silversmithing",
+"kw": [
+"jewelry",
+"jewellery",
+"silversmith",
+"goldsmith",
+"metalsmith",
+"chain maille",
+"chainmail",
+"maille"
+],
+"rl": true
+},
+{
+"id": "enameling",
+"name": "Enameling",
+"kw": [
+"enamel"
+],
+"rl": false
+},
+{
+"id": "tinsmithing-coppersmithing-and-pewter",
+"name": "Tinsmithing, coppersmithing and pewter",
+"kw": [
+"tinsmith",
+"coppersmith",
+"pewter",
+"tinware",
+"repoussé",
+"repousse"
+],
+"rl": true
+},
+{
+"id": "machining",
+"name": "Machining",
+"kw": [
+"machinist",
+"machining",
+"milling machine",
+"metal lathe"
+],
+"rl": false
+},
+{
+"id": "farriery",
+"name": "Farriery",
+"kw": [
+"farrier",
+"horseshoe"
+],
+"rl": false
+},
+{
+"id": "armour-and-arms-making",
+"name": "Armour and arms making",
+"kw": [
+"armour",
+"armor mak",
+"arrowsmith"
+],
+"rl": true
+}
+]
+},
+{
+"id": "earth",
+"name": "Clay, stone, glass",
+"skills": [
+{
+"id": "pottery-and-ceramics",
+"name": "Pottery and ceramics",
+"kw": [
+"pottery",
+"ceramic",
+"clay studio",
+"wheel throw",
+"raku",
+"kiln"
+],
+"rl": false
+},
+{
+"id": "glassblowing-and-flameworking",
+"name": "Glassblowing and flameworking",
+"kw": [
+"glassblow",
+"glass blow",
+"lampwork",
+"flamework",
+"hot glass",
+"glass bead"
+],
+"rl": false
+},
+{
+"id": "stained-and-fused-glass",
+"name": "Stained and fused glass",
+"kw": [
+"stained glass",
+"fused glass",
+"glass fus",
+"mosaic"
+],
+"rl": true
+},
+{
+"id": "stone-carving-and-sculpture",
+"name": "Stone carving and sculpture",
+"kw": [
+"stone carv",
+"stonecarv",
+"marble carv",
+"sculpt"
+],
+"rl": false
+},
+{
+"id": "masonry-and-dry-stone-walling",
+"name": "Masonry and dry stone walling",
+"kw": [
+"mason",
+"dry stone",
+"stone wall",
+"brick lay",
+"lime plaster"
+],
+"rl": false
+},
+{
+"id": "lapidary-and-gem-faceting",
+"name": "Lapidary and gem faceting",
+"kw": [
+"lapidary",
+"facet",
+"cabochon",
+"gem cut",
+"rock tumbl"
+],
+"rl": true
+},
+{
+"id": "flintknapping",
+"name": "Flintknapping",
+"kw": [
+"knap",
+"flintknap",
+"flint knap",
+"stone tool"
+],
+"rl": false
+}
+]
+},
+{
+"id": "leather",
+"name": "Leather, horn, bone, hide",
+"skills": [
+{
+"id": "leatherwork",
+"name": "Leatherwork",
+"kw": [
+"leather",
+"saddler",
+"tooling"
+],
+"rl": false
+},
+{
+"id": "tanning-and-hide-working",
+"name": "Tanning and hide working",
+"kw": [
+"tanning",
+"brain tan",
+"hide tan",
+"buckskin",
+"hide work"
+],
+"rl": true
+},
+{
+"id": "horn-antler-and-bone-work",
+"name": "Horn, antler and bone work",
+"kw": [
+"antler",
+"bone carv",
+"horn work",
+"scrimshaw",
+"powder horn"
+],
+"rl": true
+},
+{
+"id": "shoe-and-clog-making",
+"name": "Shoe and clog making",
+"kw": [
+"shoemak",
+"cobbler",
+"moccasin",
+"clog mak",
+"boot mak"
+],
+"rl": true
+},
+{
+"id": "taxidermy-and-articulation",
+"name": "Taxidermy and articulation",
+"kw": [
+"taxiderm",
+"articulat",
+"bone clean",
+"skull clean"
+],
+"rl": false
+}
+]
+},
+{
+"id": "paper",
+"name": "Paper, print, book, letter",
+"skills": [
+{
+"id": "papermaking",
+"name": "Papermaking",
+"kw": [
+"papermak",
+"paper mak",
+"handmade paper"
+],
+"rl": true
+},
+{
+"id": "bookbinding",
+"name": "Bookbinding",
+"kw": [
+"bookbind",
+"book bind",
+"book arts"
+],
+"rl": false
+},
+{
+"id": "letterpress-and-typefounding",
+"name": "Letterpress and typefounding",
+"kw": [
+"letterpress",
+"type found",
+"printing press",
+"linotype"
+],
+"rl": true
+},
+{
+"id": "printmaking",
+"name": "Printmaking",
+"kw": [
+"printmak",
+"linocut",
+"woodcut",
+"etching",
+"screen print",
+"screenprint",
+"lithograph",
+"risograph",
+"block print"
+],
+"rl": true
+},
+{
+"id": "calligraphy-lettering-and-illumination",
+"name": "Calligraphy, lettering and illumination",
+"kw": [
+"calligraph",
+"lettering",
+"illuminat",
+"sign paint",
+"penmanship"
+],
+"rl": true
+},
+{
+"id": "paper-marbling",
+"name": "Paper marbling",
+"kw": [
+"marbling"
+],
+"rl": true
+},
+{
+"id": "origami-and-paper-engineering",
+"name": "Origami and paper engineering",
+"kw": [
+"origami",
+"paper engineer",
+"pop-up",
+"kirigami"
+],
+"rl": false
+},
+{
+"id": "zines-and-small-press",
+"name": "Zines and small press",
+"kw": [
+"zine",
+"small press",
+"chapbook"
+],
+"rl": false
+},
+{
+"id": "cyanotype-and-alternative-photography",
+"name": "Cyanotype and alternative photography",
+"kw": [
+"cyanotype",
+"wet plate",
+"collodion",
+"darkroom",
+"film photograph",
+"pinhole",
+"tintype"
+],
+"rl": false
+}
+]
+},
+{
+"id": "visual",
+"name": "Drawing, painting, image",
+"skills": [
+{
+"id": "life-and-figure-drawing",
+"name": "Life and figure drawing",
+"kw": [
+"figure draw",
+"life draw",
+"drawing",
+"sketch"
+],
+"rl": false
+},
+{
+"id": "painting",
+"name": "Painting",
+"kw": [
+"painting",
+"watercolor",
+"watercolour",
+"oil paint",
+"acrylic",
+"plein air"
+],
+"rl": false
+},
+{
+"id": "scientific-and-botanical-illustration",
+"name": "Scientific and botanical illustration",
+"kw": [
+"botanical illustr",
+"scientific illustr",
+"natural science illustr",
+"nature journal"
+],
+"rl": false
+},
+{
+"id": "comics-and-narrative-art",
+"name": "Comics and narrative art",
+"kw": [
+"comic",
+"graphic novel",
+"animation",
+"concept art"
+],
+"rl": false
+},
+{
+"id": "photography",
+"name": "Photography",
+"kw": [
+"photograph",
+"camera club"
+],
+"rl": false
+},
+{
+"id": "art-critique",
+"name": "Art critique",
+"kw": [
+"critique",
+"crit\\b",
+"art chat"
+],
+"rl": false
+},
+{
+"id": "pigment-making",
+"name": "Pigment making",
+"kw": [
+"pigment",
+"paint mak",
+"ink mak"
+],
+"rl": true
+}
+]
+},
+{
+"id": "make",
+"name": "Electronics, machines, digital fabrication",
+"skills": [
+{
+"id": "3d-printing",
+"name": "3D printing",
+"kw": [
+"3d print",
+"3-d print",
+"additive manufactur"
+],
+"rl": false
+},
+{
+"id": "cnc-and-laser-cutting",
+"name": "CNC and laser cutting",
+"kw": [
+"cnc",
+"laser cut",
+"laser engrav",
+"router table"
+],
+"rl": false
+},
+{
+"id": "electronics-and-soldering",
+"name": "Electronics and soldering",
+"kw": [
+"electronic",
+"solder",
+"circuit",
+"arduino",
+"raspberry pi",
+"pi pico",
+"microcontroller",
+"kicad",
+"pcb"
+],
+"rl": false
+},
+{
+"id": "amateur-radio",
+"name": "Amateur radio",
+"kw": [
+"amateur radio",
+"ham radio",
+"radio club",
+"radio amateur",
+"arrl",
+"morse",
+"meshtastic",
+"skywarn"
+],
+"rl": false
+},
+{
+"id": "robotics",
+"name": "Robotics",
+"kw": [
+"robot"
+],
+"rl": false
+},
+{
+"id": "drones-and-fpv",
+"name": "Drones and FPV",
+"kw": [
+"drone",
+"fpv",
+"quadcopter",
+"uas"
+],
+"rl": false
+},
+{
+"id": "model-rocketry",
+"name": "Model rocketry",
+"kw": [
+"rocket"
+],
+"rl": false
+},
+{
+"id": "model-engineering-and-railways",
+"name": "Model engineering and railways",
+"kw": [
+"model railroad",
+"model train",
+"live steam",
+"model engineer",
+"narrow gauge",
+"model railway"
+],
+"rl": false
+},
+{
+"id": "repair-and-fix-it",
+"name": "Repair and fix-it",
+"kw": [
+"repair caf",
+"fix-it",
+"fixit",
+"repair coach",
+"right to repair"
+],
+"rl": false
+},
+{
+"id": "small-engines-and-antique-machinery",
+"name": "Small engines and antique machinery",
+"kw": [
+"small engine",
+"gas engine",
+"steam engine",
+"antique engine",
+"tractor show",
+"hit and miss"
+],
+"rl": false
+},
+{
+"id": "clock-and-watch-repair-horology",
+"name": "Clock and watch repair (horology)",
+"kw": [
+"horolog",
+"clock repair",
+"watch repair",
+"watchmak",
+"clockmak",
+"nawcc"
+],
+"rl": true
+},
+{
+"id": "lockpicking-and-locksport",
+"name": "Lockpicking and locksport",
+"kw": [
+"lockpick",
+"lock pick",
+"locksport",
+"toool"
+],
+"rl": false
+},
+{
+"id": "vintage-computing-and-radio-restoration",
+"name": "Vintage computing and radio restoration",
+"kw": [
+"vintage computer",
+"retro comput",
+"antique radio",
+"tube radio"
+],
+"rl": false
+},
+{
+"id": "makerspace",
+"name": "Makerspace",
+"kw": [
+"makerspace",
+"hackerspace",
+"maker space",
+"open hack",
+"fab lab",
+"fablab"
+],
+"rl": false
+},
+{
+"id": "bicycle-mechanics",
+"name": "Bicycle mechanics",
+"kw": [
+"bike repair",
+"bicycle repair",
+"bike co-op",
+"bike coop",
+"bike kitchen",
+"frame build"
+],
+"rl": true
+},
+{
+"id": "scientific-instrument-and-telescope-making",
+"name": "Scientific instrument and telescope making",
+"kw": [
+"telescope mak",
+"mirror grind",
+"instrument mak",
+"orrery"
+],
+"rl": true
+}
+]
+},
+{
+"id": "code",
+"name": "Code and computing",
+"skills": [
+{
+"id": "programming",
+"name": "Programming",
+"kw": [
+"coding",
+"programming",
+"python",
+"javascript",
+"developer",
+"software"
+],
+"rl": false
+},
+{
+"id": "linux-and-free-software",
+"name": "Linux and free software",
+"kw": [
+"linux",
+"open source",
+"free software",
+"foss\\b",
+"linux user"
+],
+"rl": false
+},
+{
+"id": "game-development",
+"name": "Game development",
+"kw": [
+"game dev",
+"game design",
+"game jam",
+"igda",
+"game mechanics"
+],
+"rl": false
+},
+{
+"id": "hacking-and-security",
+"name": "Hacking and security",
+"kw": [
+"2600",
+"hacker",
+"infosec",
+"security",
+"ctf",
+"defcon"
+],
+"rl": false
+},
+{
+"id": "self-hosting-and-small-web",
+"name": "Self-hosting and small web",
+"kw": [
+"homebrew website",
+"indieweb",
+"self-host",
+"home server",
+"permacomput",
+"model internet"
+],
+"rl": false
+},
+{
+"id": "data-and-ai",
+"name": "Data and AI",
+"kw": [
+"data analytic",
+"machine learning",
+"data science"
+],
+"rl": false
+}
+]
+},
+{
+"id": "music",
+"name": "Music and sound",
+"skills": [
+{
+"id": "guitar-and-folk-instruments",
+"name": "Guitar and folk instruments",
+"kw": [
+"guitar",
+"banjo",
+"mandolin",
+"fiddle",
+"ukulele",
+"dulcimer",
+"pickin",
+"jam\\b"
+],
+"rl": false
+},
+{
+"id": "singing-and-choral",
+"name": "Singing and choral",
+"kw": [
+"sacred harp",
+"shape note",
+"shape-note",
+"choir",
+"chorus",
+"singing",
+"sing-along"
+],
+"rl": false
+},
+{
+"id": "folk-and-contra-dance",
+"name": "Folk and contra dance",
+"kw": [
+"contra",
+"english country dance",
+"folk danc",
+"morris",
+"square danc",
+"ceili"
+],
+"rl": false
+},
+{
+"id": "instrument-making-luthiery",
+"name": "Instrument making (luthiery)",
+"kw": [
+"luthier",
+"instrument build",
+"guitar build",
+"lutherie"
+],
+"rl": true
+},
+{
+"id": "bell-ringing",
+"name": "Bell ringing",
+"kw": [
+"change ringing",
+"bell ring",
+"handbell"
+],
+"rl": false
+},
+{
+"id": "electronic-music-and-synths",
+"name": "Electronic music and synths",
+"kw": [
+"synth",
+"modular",
+"circuit bend",
+"electronic music"
+],
+"rl": false
+}
+]
+},
+{
+"id": "food",
+"name": "Food, fermentation, homestead",
+"skills": [
+{
+"id": "beekeeping",
+"name": "Beekeeping",
+"kw": [
+"beekeep",
+"bee-ginner",
+"apiar",
+"honeybee"
+],
+"rl": false
+},
+{
+"id": "fermentation-brewing-and-cider",
+"name": "Fermentation, brewing and cider",
+"kw": [
+"ferment",
+"homebrew",
+"brewing",
+"mead",
+"cider",
+"kombucha",
+"sourdough"
+],
+"rl": false
+},
+{
+"id": "cheesemaking-and-dairy",
+"name": "Cheesemaking and dairy",
+"kw": [
+"cheese",
+"dairy"
+],
+"rl": false
+},
+{
+"id": "butchery-and-charcuterie",
+"name": "Butchery and charcuterie",
+"kw": [
+"butcher",
+"charcuterie",
+"meat process",
+"sausage"
+],
+"rl": false
+},
+{
+"id": "canning-and-preserving",
+"name": "Canning and preserving",
+"kw": [
+"canning",
+"preserv",
+"pickling"
+],
+"rl": false
+},
+{
+"id": "mushroom-cultivation",
+"name": "Mushroom cultivation",
+"kw": [
+"mushroom cultiv",
+"mushroom grow",
+"inoculat",
+"mycoremed"
+],
+"rl": false
+},
+{
+"id": "gardening-and-horticulture",
+"name": "Gardening and horticulture",
+"kw": [
+"master gardener",
+"gardening",
+"horticult",
+"garden club",
+"community garden"
+],
+"rl": false
+},
+{
+"id": "seed-saving-and-grafting",
+"name": "Seed saving and grafting",
+"kw": [
+"seed sav",
+"seed swap",
+"seed library",
+"grafting",
+"scion"
+],
+"rl": false
+},
+{
+"id": "permaculture-and-orchards",
+"name": "Permaculture and orchards",
+"kw": [
+"permacultur",
+"orchard",
+"food forest",
+"homestead"
+],
+"rl": false
+},
+{
+"id": "soap-and-candle-making",
+"name": "Soap and candle making",
+"kw": [
+"soap mak",
+"candle mak",
+"chandl",
+"beeswax"
+],
+"rl": false
+},
+{
+"id": "herbalism",
+"name": "Herbalism",
+"kw": [
+"herbal",
+"medicinal plant",
+"apothecar",
+"wildcraft"
+],
+"rl": false
+},
+{
+"id": "livestock-and-husbandry",
+"name": "Livestock and husbandry",
+"kw": [
+"livestock",
+"husbandry",
+"poultry",
+"goat",
+"4-h",
+"draft horse",
+"oxen"
+],
+"rl": false
+}
+]
+},
+{
+"id": "field",
+"name": "Field skills, bushcraft, hunting",
+"skills": [
+{
+"id": "bushcraft-and-primitive-skills",
+"name": "Bushcraft and primitive skills",
+"kw": [
+"bushcraft",
+"primitive skill",
+"earth skill",
+"wilderness skill",
+"survival skill",
+"fire by friction",
+"wilderness living"
+],
+"rl": false
+},
+{
+"id": "tracking-and-nature-awareness",
+"name": "Tracking and nature awareness",
+"kw": [
+"tracking",
+"tracker",
+"bird language"
+],
+"rl": false
+},
+{
+"id": "foraging-and-wild-food",
+"name": "Foraging and wild food",
+"kw": [
+"forag",
+"wild edible",
+"wild food"
+],
+"rl": false
+},
+{
+"id": "hunting-and-hunter-education",
+"name": "Hunting and hunter education",
+"kw": [
+"hunter ed",
+"hunting",
+"hunter safety",
+"deer\\b",
+"turkey hunt",
+"bowhunt"
+],
+"rl": false
+},
+{
+"id": "trapping",
+"name": "Trapping",
+"kw": [
+"trapping",
+"trapper",
+"fur harvest"
+],
+"rl": false
+},
+{
+"id": "archery",
+"name": "Archery",
+"kw": [
+"archery",
+"archer",
+"longbow",
+"bowyer",
+"atlatl",
+"3d shoot"
+],
+"rl": false
+},
+{
+"id": "fishing-and-fly-tying",
+"name": "Fishing and fly tying",
+"kw": [
+"fly fish",
+"fly tying",
+"fly-tying",
+"angler",
+"fishing",
+"rod build",
+"trout unlimited",
+"surf fish"
+],
+"rl": true
+},
+{
+"id": "falconry",
+"name": "Falconry",
+"kw": [
+"falconr",
+"raptor handl",
+"hawking"
+],
+"rl": true
+},
+{
+"id": "navigation-and-orienteering",
+"name": "Navigation and orienteering",
+"kw": [
+"orienteer",
+"land nav",
+"map and compass",
+"map-and-compass",
+"rogaine",
+"geocach"
+],
+"rl": false
+},
+{
+"id": "search-and-rescue-first-aid-cert",
+"name": "Search and rescue, first aid, CERT",
+"kw": [
+"search and rescue",
+"sar ",
+"wilderness first",
+"first aid",
+"cert ",
+"emergency response",
+"medical reserve"
+],
+"rl": false
+},
+{
+"id": "paddling-and-sailing",
+"name": "Paddling and sailing",
+"kw": [
+"canoe",
+"kayak",
+"paddl",
+"sailing",
+"sail ",
+"rowing",
+"row in"
+],
+"rl": false
+},
+{
+"id": "hiking-and-trail-work",
+"name": "Hiking and trail work",
+"kw": [
+"hiking",
+"hike",
+"trail crew",
+"trail maint",
+"backpack"
+],
+"rl": false
+},
+{
+"id": "climbing-and-caving",
+"name": "Climbing and caving",
+"kw": [
+"climb",
+"bouldering",
+"caving",
+"speleo",
+"grotto"
+],
+"rl": false
+},
+{
+"id": "knots-and-rigging",
+"name": "Knots and rigging",
+"kw": [
+"knot",
+"rigging",
+"splicing",
+"macrame",
+"macramé"
+],
+"rl": true
+},
+{
+"id": "muzzleloading-and-historic-firearms",
+"name": "Muzzleloading and historic firearms",
+"kw": [
+"muzzleload",
+"black powder",
+"flintlock",
+"rendezvous"
+],
+"rl": false
+}
+]
+},
+{
+"id": "nature",
+"name": "Natural history and field science",
+"skills": [
+{
+"id": "birding-and-ornithology",
+"name": "Birding and ornithology",
+"kw": [
+"bird",
+"audubon",
+"ornitholog",
+"hawk watch",
+"raptor"
+],
+"rl": false
+},
+{
+"id": "mycology",
+"name": "Mycology",
+"kw": [
+"mycolog",
+"mushroom",
+"fungus",
+"fungi",
+"foray"
+],
+"rl": false
+},
+{
+"id": "botany-and-native-plants",
+"name": "Botany and native plants",
+"kw": [
+"botan",
+"native plant",
+"wildflower",
+"torrey",
+"arboret",
+"fern",
+"moss",
+"bryolog",
+"lichen"
+],
+"rl": false
+},
+{
+"id": "entomology",
+"name": "Entomology",
+"kw": [
+"entomolog",
+"insect",
+"butterfl",
+"moth",
+"dragonfl",
+"odonat",
+"beetle",
+"bug "
+],
+"rl": false
+},
+{
+"id": "herpetology",
+"name": "Herpetology",
+"kw": [
+"herp",
+"reptile",
+"amphibian",
+"salamander",
+"frog",
+"turtle",
+"snake"
+],
+"rl": false
+},
+{
+"id": "mammals-and-bats",
+"name": "Mammals and bats",
+"kw": [
+"bat ",
+"bats",
+"mammal"
+],
+"rl": false
+},
+{
+"id": "marine-and-estuary-science",
+"name": "Marine and estuary science",
+"kw": [
+"marine",
+"estuar",
+"horseshoe crab",
+"shellfish",
+"oyster",
+"littoral",
+"seine"
+],
+"rl": false
+},
+{
+"id": "geology-minerals-and-fossils",
+"name": "Geology, minerals and fossils",
+"kw": [
+"geolog",
+"mineral",
+"fossil",
+"paleontolog",
+"rockhound",
+"earth science"
+],
+"rl": false
+},
+{
+"id": "astronomy",
+"name": "Astronomy",
+"kw": [
+"astronom",
+"observatory",
+"star party",
+"telescope",
+"dark sky",
+"dark-sky"
+],
+"rl": false
+},
+{
+"id": "weather-and-climate",
+"name": "Weather and climate",
+"kw": [
+"weather",
+"skywarn",
+"cocorahs",
+"storm spotter",
+"meteorolog"
+],
+"rl": false
+},
+{
+"id": "citizen-science-and-bioblitz",
+"name": "Citizen science and bioblitz",
+"kw": [
+"citizen sci",
+"bioblitz",
+"inaturalist",
+"survey",
+"monitoring",
+"counts?\\b",
+"bird count"
+],
+"rl": false
+},
+{
+"id": "wildlife-rehabilitation",
+"name": "Wildlife rehabilitation",
+"kw": [
+"rehab",
+"wildlife rescue",
+"raptor trust",
+"tri-state bird"
+],
+"rl": false
+},
+{
+"id": "microscopy",
+"name": "Microscopy",
+"kw": [
+"microscop"
+],
+"rl": false
+},
+{
+"id": "biology-labs-and-diy-bio",
+"name": "Biology labs and DIY bio",
+"kw": [
+"biolog",
+"genspace",
+"biohack",
+"diybio",
+"community lab"
+],
+"rl": false
+},
+{
+"id": "conservation-and-stewardship",
+"name": "Conservation and stewardship",
+"kw": [
+"steward",
+"conservation",
+"invasive",
+"land trust",
+"watershed",
+"restoration"
+],
+"rl": false
+}
+]
+},
+{
+"id": "past",
+"name": "History, archaeology, collecting",
+"skills": [
+{
+"id": "archaeology",
+"name": "Archaeology",
+"kw": [
+"archaeolog",
+"excavat",
+"dig ",
+"artifact"
+],
+"rl": false
+},
+{
+"id": "local-history-and-historical-societies",
+"name": "Local history and historical societies",
+"kw": [
+"historical society",
+"local history",
+"historic"
+],
+"rl": false
+},
+{
+"id": "genealogy",
+"name": "Genealogy",
+"kw": [
+"genealog",
+"family history",
+"ancestry"
+],
+"rl": false
+},
+{
+"id": "living-history-and-reenactment",
+"name": "Living history and reenactment",
+"kw": [
+"living history",
+"reenact",
+"re-enact",
+"colonial",
+"18th century",
+"historic trades"
+],
+"rl": false
+},
+{
+"id": "metal-detecting",
+"name": "Metal detecting",
+"kw": [
+"metal detect",
+"relic hunt"
+],
+"rl": false
+},
+{
+"id": "bottle-digging-and-antiques",
+"name": "Bottle digging and antiques",
+"kw": [
+"bottle",
+"antique",
+"appraisal",
+"collectibles"
+],
+"rl": false
+},
+{
+"id": "coins-stamps-postcards-ephemera",
+"name": "Coins, stamps, postcards, ephemera",
+"kw": [
+"coins?\\b",
+"stamp",
+"philatel",
+"postcard",
+"ephemera",
+"numismat"
+],
+"rl": false
+},
+{
+"id": "industrial-history-and-ruins",
+"name": "Industrial history and ruins",
+"kw": [
+"industrial",
+"iron town",
+"furnace",
+"mills?\\b",
+"abandoned",
+"ghost town",
+"urbex"
+],
+"rl": false
+},
+{
+"id": "cemeteries-and-death-studies",
+"name": "Cemeteries and death studies",
+"kw": [
+"cemetery",
+"death caf",
+"graveyard",
+"funerary",
+"mortuary",
+"mütter",
+"mutter"
+],
+"rl": false
+}
+]
+},
+{
+"id": "mind",
+"name": "Ideas, language, games",
+"skills": [
+{
+"id": "philosophy-and-discussion",
+"name": "Philosophy and discussion",
+"kw": [
+"philosoph",
+"socrates",
+"great books",
+"shared inquiry",
+"salon",
+"discussion group",
+"catherine project"
+],
+"rl": false
+},
+{
+"id": "creative-writing",
+"name": "Creative writing",
+"kw": [
+"writ",
+"fiction",
+"novel",
+"memoir"
+],
+"rl": false
+},
+{
+"id": "poetry",
+"name": "Poetry",
+"kw": [
+"poet",
+"poetry",
+"open mic"
+],
+"rl": false
+},
+{
+"id": "book-clubs-and-reading-groups",
+"name": "Book clubs and reading groups",
+"kw": [
+"book club",
+"reading group",
+"readings on"
+],
+"rl": false
+},
+{
+"id": "languages",
+"name": "Languages",
+"kw": [
+"french",
+"spanish",
+"german",
+"latin",
+"esperanto",
+"conversation group",
+"language exchange",
+"alliance française"
+],
+"rl": false
+},
+{
+"id": "sign-language",
+"name": "Sign language",
+"kw": [
+"sign language",
+"asl\\b"
+],
+"rl": false
+},
+{
+"id": "public-speaking-debate-storytelling",
+"name": "Public speaking, debate, storytelling",
+"kw": [
+"toastmaster",
+"storytell",
+"debate",
+"moth story",
+"speaking"
+],
+"rl": false
+},
+{
+"id": "chess-and-go",
+"name": "Chess and go",
+"kw": [
+"chess",
+" go club",
+"baduk",
+"weiqi"
+],
+"rl": false
+},
+{
+"id": "board-games-and-design",
+"name": "Board games and design",
+"kw": [
+"board game",
+"boardgame",
+"meeple",
+"game design",
+"tabletop",
+"rpg",
+"d&d",
+"dungeons"
+],
+"rl": false
+},
+{
+"id": "puzzles-magic-and-juggling",
+"name": "Puzzles, magic and juggling",
+"kw": [
+"puzzle",
+"magic",
+"magician",
+"conjur",
+"juggl",
+"escape room"
+],
+"rl": false
+},
+{
+"id": "mensa-and-trivia",
+"name": "Mensa and trivia",
+"kw": [
+"mensa",
+"trivia",
+"quiz"
+],
+"rl": false
+},
+{
+"id": "psychology-depth-psychology-esoterica",
+"name": "Psychology, depth psychology, esoterica",
+"kw": [
+"jung\\b",
+"dream",
+"esoter",
+"occult",
+"tarot",
+"alchem",
+"folklore",
+"fortean",
+"cryptid",
+"oddities",
+"curiosit"
+],
+"rl": false
+},
+{
+"id": "lectures-and-science-talks",
+"name": "Lectures and science talks",
+"kw": [
+"lecture",
+"talk",
+"science on",
+"nerd nite",
+"pint of science",
+"seminar",
+"symposium"
+],
+"rl": false
+},
+{
+"id": "cartography-and-maps",
+"name": "Cartography and maps",
+"kw": [
+"cartograph",
+"map soc",
+"gis\\b",
+"mapping"
+],
+"rl": false
+}
+]
+},
+{
+"id": "body",
+"name": "Body, movement, martial",
+"skills": [
+{
+"id": "historical-fencing-hema-and-swordsmanship",
+"name": "Historical fencing (HEMA) and swordsmanship",
+"kw": [
+"hema",
+"fencing",
+"longsword",
+"sword"
+],
+"rl": false
+},
+{
+"id": "martial-arts",
+"name": "Martial arts",
+"kw": [
+"martial art",
+"judo",
+"jiu",
+"karate",
+"aikido",
+"kung fu",
+"tai chi",
+"boxing",
+"wrestling"
+],
+"rl": false
+},
+{
+"id": "dance",
+"name": "Dance",
+"kw": [
+"danc"
+],
+"rl": false
+},
+{
+"id": "rowing-and-paddling-sport",
+"name": "Rowing and paddling sport",
+"kw": [
+"rowing",
+"row in the barge"
+],
+"rl": false
+},
+{
+"id": "yoga-and-movement",
+"name": "Yoga and movement",
+"kw": [
+"yoga",
+"qigong",
+"feldenkrais"
+],
+"rl": false
+},
+{
+"id": "cycling",
+"name": "Cycling",
+"kw": [
+"cycling",
+"bike club",
+"bicycle club"
+],
+"rl": false
+}
+]
+},
+{
+"id": "service",
+"name": "Teaching, service, credentials",
+"skills": [
+{
+"id": "environmental-education",
+"name": "Environmental education",
+"kw": [
+"environmental educat",
+"naturalist",
+"nature center",
+"interpret",
+"docent"
+],
+"rl": false
+},
+{
+"id": "volunteering",
+"name": "Volunteering",
+"kw": [
+"volunteer"
+],
+"rl": false
+},
+{
+"id": "credentials-and-certificates",
+"name": "Credentials and certificates",
+"kw": [
+"certif",
+"credential",
+"license",
+"licence"
+],
+"rl": false
+},
+{
+"id": "free-and-tuition-free-courses",
+"name": "Free and tuition-free courses",
+"kw": [
+"tuition-free",
+"tuition free",
+"free course",
+"opportunity grant",
+"audit"
+],
+"rl": false
+}
+]
+}
+]
+}

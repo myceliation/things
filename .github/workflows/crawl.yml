@@ -1,0 +1,34 @@
+name: Crawl event feeds
+on:
+  schedule:
+    - cron: "23 10 * * *"   # daily 10:23 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: crawl
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install icalendar recurring-ical-events zipcodes
+      - run: python tools/crawl.py
+      - name: Harvest certification course dates
+        run: python tools/harvest_certs.py
+        continue-on-error: true
+      - name: Harvest mineral shows, fossil digs and archaeology events
+        run: python tools/harvest_certs.py data/earth-sources.json
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name "crawler"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/events.json data/mentions.json data/sources-status.json
+          git add data/certs-feed.json data/certs-status.json data/earth-feed.json data/earth-status.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Update crawled events"
+          git pull --rebase
+          git push

@@ -1,0 +1,196 @@
+{
+ "note": "Sources for rocks, minerals, fossils, digs and amateur archaeology. Run: python tools/harvest_certs.py data/earth-sources.json. Same source format as cert-sources.json.",
+ "out": "earth-feed.json",
+ "status": "earth-status.json",
+ "areas": [],
+ "sources": [
+  {
+   "id": "mindat-events",
+   "name": "Mindat \u2014 mineral shows and events",
+   "type": "text",
+   "region": true,
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.mindat.org/eventlist.php",
+    "https://www.mindat.org/shows.php?y=2027"
+   ]
+  },
+  {
+   "id": "rockngem-nj",
+   "name": "Rock & Gem magazine show dates \u2014 New Jersey",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.rockngem.com/ShowDatesFiles/ShowDatesDisplayAll.php?ShowState=NJ"
+   ]
+  },
+  {
+   "id": "xpo-nj",
+   "name": "XpoPress show calendar \u2014 New Jersey",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.xpopress.com/show/state/New%20Jersey"
+   ]
+  },
+  {
+   "id": "rockngem-pa",
+   "name": "Rock & Gem magazine show dates \u2014 Pennsylvania",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.rockngem.com/ShowDatesFiles/ShowDatesDisplayAll.php?ShowState=PA"
+   ]
+  },
+  {
+   "id": "xpo-pa",
+   "name": "XpoPress show calendar \u2014 Pennsylvania",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.xpopress.com/show/state/Pennsylvania"
+   ]
+  },
+  {
+   "id": "rockngem-ny",
+   "name": "Rock & Gem magazine show dates \u2014 New York",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.rockngem.com/ShowDatesFiles/ShowDatesDisplayAll.php?ShowState=NY"
+   ]
+  },
+  {
+   "id": "xpo-ny",
+   "name": "XpoPress show calendar \u2014 New York",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.xpopress.com/show/state/New%20York"
+   ]
+  },
+  {
+   "id": "rockngem-de",
+   "name": "Rock & Gem magazine show dates \u2014 Delaware",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.rockngem.com/ShowDatesFiles/ShowDatesDisplayAll.php?ShowState=DE"
+   ]
+  },
+  {
+   "id": "xpo-de",
+   "name": "XpoPress show calendar \u2014 Delaware",
+   "type": "text",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.xpopress.com/show/state/Delaware"
+   ]
+  },
+  {
+   "id": "efmls",
+   "name": "Eastern Federation of Mineralogical and Lapidary Societies \u2014 shows",
+   "type": "text",
+   "region": true,
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://efmls.org/shows/"
+   ],
+   "unverified_url": true
+  },
+  {
+   "id": "franklin",
+   "name": "Franklin Mineral Museum",
+   "type": "feed",
+   "home": "https://franklinmineralmuseum.com",
+   "zip": "07416"
+  },
+  {
+   "id": "sterling",
+   "name": "Sterling Hill Mining Museum \u2014 special events",
+   "type": "text",
+   "zip": "07439",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop",
+   "urls": [
+    "https://www.sterlinghillminingmuseum.org/special-events"
+   ]
+  },
+  {
+   "id": "edelman",
+   "name": "Edelman Fossil Park & Museum",
+   "type": "text",
+   "zip": "08051",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop|quarry|citizen science|bioblitz",
+   "urls": [
+    "https://www.efm.org/events"
+   ]
+  },
+  {
+   "id": "rutgers-geo",
+   "name": "Rutgers Geology Museum events",
+   "type": "text",
+   "zip": "08901",
+   "kw": "show|fair|swap|sale|expo|dig|auction|symposium|conference|festival|fossil|mineral|gem|rock|field trip|collecting|lecture|meeting|archaeolog|workshop|trip|open house",
+   "urls": [
+    "https://geologymuseum.rutgers.edu/museum-events"
+   ]
+  },
+  {
+   "id": "monmouth-museum",
+   "name": "Monmouth Museum fossil hunts",
+   "type": "text",
+   "zip": "07738",
+   "kw": "fossil|dig|rock|mineral",
+   "urls": [
+    "https://www.monmouthmuseum.org/events"
+   ]
+  },
+  {
+   "id": "udel-minerals",
+   "name": "University of Delaware Mineralogical Museum",
+   "type": "feed",
+   "home": "https://events.udel.edu",
+   "zip": "19716",
+   "kw": "miner|gem|fossil|geolog|rock|meteor"
+  },
+  {
+   "id": "asnj",
+   "name": "Archaeological Society of New Jersey news",
+   "type": "text",
+   "kw": "meeting|conference|archaeolog|dig|lecture|symposium|field",
+   "urls": [
+    "https://www.asnj.org",
+    "https://asnj.squarespace.com/asnj-news-archive"
+   ]
+  },
+  {
+   "id": "spa",
+   "name": "Society for Pennsylvania Archaeology events",
+   "type": "text",
+   "kw": "meeting|archaeolog|chapter|workshop|lecture|dig|month",
+   "urls": [
+    "https://pennsylvaniaarchaeology.com/?p=17"
+   ]
+  },
+  {
+   "id": "dvps",
+   "name": "Delaware Valley Paleontological Society meetings",
+   "type": "text",
+   "zip": "08051",
+   "kw": "meeting|program|fair|trip|fossil",
+   "urls": [
+    "https://sites.google.com/site/dvpspaleo/home/monthly-meetings"
+   ]
+  },
+  {
+   "id": "nyps",
+   "name": "New York Paleontological Society",
+   "type": "text",
+   "zip": "10024",
+   "kw": "meeting|trip|fossil|lecture",
+   "urls": [
+    "https://www.nyps.org"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2760 @@
+{
+ "note": "Sources the crawler checks. type: auto (discover feeds from home), meetup, reddit, manual (shown as links only).",
+ "sources": [
+  {
+   "id": "t-new-jersey-mycological-association-njma",
+   "name": "New Jersey Mycological Association (NJMA)",
+   "home": "https://www.njmyco.org",
+   "c": "nature",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-native-plant-society-of-nj-mercer-chapte",
+   "name": "Native Plant Society of NJ \u2014 Mercer chapter",
+   "home": "https://npsnj.org",
+   "c": "nature",
+   "zip": "08648",
+   "type": "auto"
+  },
+  {
+   "id": "t-monmouth-county-audubon-society",
+   "name": "Monmouth County Audubon Society",
+   "home": "https://www.monmouthaudubon.org",
+   "c": "nature",
+   "zip": "07701",
+   "type": "auto"
+  },
+  {
+   "id": "t-washington-crossing-audubon-society",
+   "name": "Washington Crossing Audubon Society",
+   "home": "https://www.washingtoncrossingaudubon.org",
+   "c": "nature",
+   "zip": "08560",
+   "type": "auto"
+  },
+  {
+   "id": "t-philadelphia-botanical-club",
+   "name": "Philadelphia Botanical Club",
+   "home": "https://www.philbotclub.org",
+   "c": "nature",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "t-delaware-valley-ornithological-club",
+   "name": "Delaware Valley Ornithological Club",
+   "home": "https://dvoc.org",
+   "c": "nature",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "t-american-entomological-society",
+   "name": "American Entomological Society",
+   "home": "https://americanentomologicalsociety.org",
+   "c": "nature",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-audubon-plainsboro-preserve",
+   "name": "NJ Audubon \u2014 Plainsboro Preserve",
+   "home": "https://njaudubon.org",
+   "c": "nature",
+   "zip": "08536",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-torrey-botanical-society",
+   "name": "Torrey Botanical Society",
+   "home": "https://www.torreybotanical.org",
+   "c": "nature",
+   "zip": "10458",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-york-mycological-society",
+   "name": "New York Mycological Society",
+   "home": "https://newyorkmyc.org",
+   "c": "nature",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "t-duke-farms",
+   "name": "Duke Farms",
+   "home": "https://www.dukefarms.org",
+   "c": "nature",
+   "zip": "08844",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-bowman-s-hill-wildflower-preserve",
+   "name": "Bowman's Hill Wildflower Preserve",
+   "home": "https://bhwp.org",
+   "c": "nature",
+   "zip": "18938",
+   "type": "auto"
+  },
+  {
+   "id": "t-tyler-arboretum",
+   "name": "Tyler Arboretum",
+   "home": "https://tylerarboretum.org",
+   "c": "nature",
+   "zip": "19063",
+   "type": "auto"
+  },
+  {
+   "id": "t-morris-arboretum-gardens-penn",
+   "name": "Morris Arboretum & Gardens (Penn)",
+   "home": "https://www.morrisarboretum.org",
+   "c": "nature",
+   "zip": "19118",
+   "type": "auto"
+  },
+  {
+   "id": "t-longwood-gardens-continuing-education",
+   "name": "Longwood Gardens continuing education",
+   "home": "https://longwoodgardens.org",
+   "c": "nature",
+   "zip": "19348",
+   "type": "auto"
+  },
+  {
+   "id": "t-mt-cuba-center",
+   "name": "Mt. Cuba Center",
+   "home": "https://mtcubacenter.org",
+   "c": "nature",
+   "zip": "19707",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-york-botanical-garden-adult-educatio",
+   "name": "New York Botanical Garden adult education",
+   "home": "https://www.nybg.org",
+   "c": "nature",
+   "zip": "10458",
+   "type": "auto"
+  },
+  {
+   "id": "t-mohonk-preserve",
+   "name": "Mohonk Preserve",
+   "home": "https://www.mohonkpreserve.org",
+   "c": "nature",
+   "zip": "12561",
+   "type": "auto"
+  },
+  {
+   "id": "t-teatown-lake-reservation",
+   "name": "Teatown Lake Reservation",
+   "home": "https://www.teatown.org",
+   "c": "nature",
+   "zip": "10562",
+   "type": "auto"
+  },
+  {
+   "id": "t-cary-institute-of-ecosystem-studies",
+   "name": "Cary Institute of Ecosystem Studies",
+   "home": "https://www.caryinstitute.org",
+   "c": "talks",
+   "zip": "12545",
+   "type": "auto"
+  },
+  {
+   "id": "t-wetlands-institute",
+   "name": "Wetlands Institute",
+   "home": "https://wetlandsinstitute.org",
+   "c": "nature",
+   "zip": "08247",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-delaware-valley-paleontological-society",
+   "name": "Delaware Valley Paleontological Society",
+   "home": "https://sites.google.com/site/dvpspaleo",
+   "c": "earth",
+   "zip": "08051",
+   "type": "auto"
+  },
+  {
+   "id": "t-delaware-valley-earth-science-society",
+   "name": "Delaware Valley Earth Science Society",
+   "home": "http://www.dvess.org",
+   "c": "earth",
+   "zip": "08004",
+   "type": "auto"
+  },
+  {
+   "id": "t-franklin-ogdensburg-mineralogical-societ",
+   "name": "Franklin-Ogdensburg Mineralogical Society",
+   "home": "https://www.fomsnj.org",
+   "c": "earth",
+   "zip": "07416",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-geology-museum",
+   "name": "Rutgers Geology Museum",
+   "home": "https://geologymuseum.rutgers.edu",
+   "c": "earth",
+   "zip": "08901",
+   "type": "auto"
+  },
+  {
+   "id": "t-archaeological-society-of-new-jersey",
+   "name": "Archaeological Society of New Jersey",
+   "home": "https://www.asnj.org",
+   "c": "earth",
+   "zip": "08526",
+   "type": "auto"
+  },
+  {
+   "id": "t-deep-search-metal-detecting-club",
+   "name": "Deep Search Metal Detecting Club",
+   "home": "https://www.deepsearchmdc.com",
+   "c": "earth",
+   "zip": "07723",
+   "type": "auto"
+  },
+  {
+   "id": "t-infoage-science-history-museums-camp-eva",
+   "name": "InfoAge Science & History Museums (Camp Evans)",
+   "home": "https://www.infoage.org",
+   "c": "history",
+   "zip": "07719",
+   "type": "auto"
+  },
+  {
+   "id": "t-howell-living-history-farm",
+   "name": "Howell Living History Farm",
+   "home": "https://howellfarm.org",
+   "c": "history",
+   "zip": "08530",
+   "type": "auto"
+  },
+  {
+   "id": "t-whitesbog-village",
+   "name": "Whitesbog Village",
+   "home": "https://www.whitesbog.org",
+   "c": "history",
+   "zip": "08015",
+   "type": "auto"
+  },
+  {
+   "id": "t-grounds-for-sculpture",
+   "name": "Grounds For Sculpture",
+   "home": "https://www.groundsforsculpture.org",
+   "c": "art",
+   "zip": "08619",
+   "type": "auto"
+  },
+  {
+   "id": "t-arts-council-of-princeton",
+   "name": "Arts Council of Princeton",
+   "home": "https://artscouncilofprinceton.org",
+   "c": "art",
+   "zip": "08542",
+   "type": "auto"
+  },
+  {
+   "id": "t-princeton-academy-of-art-open-studio-fig",
+   "name": "Princeton Academy of Art \u2014 Open Studio Figure Drawing",
+   "home": "https://princetonacademyofart.coursestorm.com",
+   "c": "art",
+   "zip": "08540",
+   "type": "auto"
+  },
+  {
+   "id": "t-visual-arts-center-of-new-jersey",
+   "name": "Visual Arts Center of New Jersey",
+   "home": "https://www.artcenternj.org",
+   "c": "art",
+   "zip": "07901",
+   "type": "auto"
+  },
+  {
+   "id": "t-center-for-contemporary-art-figure-drawi",
+   "name": "Center for Contemporary Art \u2014 figure drawing & sculpting",
+   "home": "https://ccabedminster.org",
+   "c": "art",
+   "zip": "07921",
+   "type": "auto"
+  },
+  {
+   "id": "t-noyes-arts-garage-life-drawing",
+   "name": "Noyes Arts Garage \u2014 Life Drawing",
+   "home": "https://noyesmuseum.org",
+   "c": "art",
+   "zip": "08401",
+   "type": "auto"
+  },
+  {
+   "id": "t-appel-farm-arts-labs",
+   "name": "Appel Farm Arts Labs",
+   "home": "https://appelfarm.org",
+   "c": "art",
+   "zip": "08318",
+   "type": "auto"
+  },
+  {
+   "id": "t-lbi-foundation-of-the-arts-and-sciences",
+   "name": "LBI Foundation of the Arts and Sciences",
+   "home": "https://lbifoundation.org",
+   "c": "art",
+   "zip": "08008",
+   "type": "auto"
+  },
+  {
+   "id": "t-perkins-center-for-the-arts",
+   "name": "Perkins Center for the Arts",
+   "home": "https://perkinsarts.org",
+   "c": "art",
+   "zip": "08057",
+   "type": "auto"
+  },
+  {
+   "id": "t-hunterdon-art-museum",
+   "name": "Hunterdon Art Museum",
+   "home": "https://hunterdonartmuseum.org",
+   "c": "art",
+   "zip": "08809",
+   "type": "auto"
+  },
+  {
+   "id": "t-montclair-art-museum-yard-school-of-art",
+   "name": "Montclair Art Museum \u2014 Yard School of Art",
+   "home": "https://www.montclairartmuseum.org",
+   "c": "art",
+   "zip": "07042",
+   "type": "auto"
+  },
+  {
+   "id": "t-wheaton-arts-glass",
+   "name": "Wheaton Arts (glass)",
+   "home": "https://wheatonarts.org",
+   "c": "craft",
+   "zip": "08332",
+   "type": "auto"
+  },
+  {
+   "id": "t-fleisher-art-memorial-tuition-free-class",
+   "name": "Fleisher Art Memorial \u2014 tuition-free classes",
+   "home": "https://fleisher.org",
+   "c": "art",
+   "zip": "19147",
+   "type": "auto"
+  },
+  {
+   "id": "t-philadelphia-museum-of-art-pay-what-you-",
+   "name": "Philadelphia Museum of Art \u2014 Pay What You Wish Friday nights",
+   "home": "https://philamuseum.org",
+   "c": "art",
+   "zip": "19130",
+   "type": "auto"
+  },
+  {
+   "id": "t-barnes-foundation-free-first-sunday",
+   "name": "Barnes Foundation \u2014 Free First Sunday",
+   "home": "https://www.barnesfoundation.org",
+   "c": "art",
+   "zip": "19130",
+   "type": "auto"
+  },
+  {
+   "id": "t-michener-art-museum-free-2nd-sundays",
+   "name": "Michener Art Museum \u2014 free 2nd Sundays",
+   "home": "https://www.michenerartmuseum.org",
+   "c": "art",
+   "zip": "18901",
+   "type": "auto"
+  },
+  {
+   "id": "t-brandywine-museum-of-art-free-1st-sunday",
+   "name": "Brandywine Museum of Art \u2014 free 1st Sundays",
+   "home": "https://www.brandywine.org",
+   "c": "art",
+   "zip": "19317",
+   "type": "auto"
+  },
+  {
+   "id": "t-the-clay-studio",
+   "name": "The Clay Studio",
+   "home": "https://www.theclaystudio.org",
+   "c": "art",
+   "zip": "19122",
+   "type": "auto"
+  },
+  {
+   "id": "t-pennsylvania-academy-of-the-fine-arts-co",
+   "name": "Pennsylvania Academy of the Fine Arts \u2014 continuing ed",
+   "home": "https://www.pafa.org",
+   "c": "art",
+   "zip": "19102",
+   "type": "auto"
+  },
+  {
+   "id": "t-art-students-league-of-new-york",
+   "name": "Art Students League of New York",
+   "home": "https://www.theartstudentsleague.org",
+   "c": "art",
+   "zip": "10019",
+   "type": "auto"
+  },
+  {
+   "id": "t-ward-museum-of-wildfowl-art",
+   "name": "Ward Museum of Wildfowl Art",
+   "home": "https://www.wardmuseum.org",
+   "c": "craft",
+   "zip": "21804",
+   "type": "auto"
+  },
+  {
+   "id": "t-peters-valley-school-of-craft",
+   "name": "Peters Valley School of Craft",
+   "home": "https://www.petersvalley.org",
+   "c": "craft",
+   "zip": "07851",
+   "type": "auto"
+  },
+  {
+   "id": "t-central-jersey-woodworkers-association",
+   "name": "Central Jersey Woodworkers Association",
+   "home": "https://www.cjwa.org",
+   "c": "craft",
+   "zip": "07746",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-woodturners",
+   "name": "New Jersey Woodturners",
+   "home": "https://www.njwoodturners.com",
+   "c": "craft",
+   "zip": "07068",
+   "type": "auto"
+  },
+  {
+   "id": "t-mercer-museum-moravian-tile-works",
+   "name": "Mercer Museum & Moravian Tile Works",
+   "home": "https://www.mercermuseum.org",
+   "c": "craft",
+   "zip": "18901",
+   "type": "auto"
+  },
+  {
+   "id": "t-center-for-book-arts",
+   "name": "Center for Book Arts",
+   "home": "https://centerforbookarts.org",
+   "c": "craft",
+   "zip": "10001",
+   "type": "auto"
+  },
+  {
+   "id": "t-women-s-studio-workshop",
+   "name": "Women's Studio Workshop",
+   "home": "https://wsworkshop.org",
+   "c": "craft",
+   "zip": "12472",
+   "type": "auto"
+  },
+  {
+   "id": "t-albert-music-hall-saturday-shows-and-pic",
+   "name": "Albert Music Hall \u2014 Saturday shows and Pickin' Shed jam",
+   "home": "https://www.alberthall.org",
+   "c": "music",
+   "zip": "08758",
+   "type": "auto"
+  },
+  {
+   "id": "t-princeton-folk-music-society",
+   "name": "Princeton Folk Music Society",
+   "home": "https://princetonfolk.org",
+   "c": "music",
+   "zip": "08540",
+   "type": "auto"
+  },
+  {
+   "id": "t-mercer-county-library-poetry-circle",
+   "name": "Mercer County Library Poetry Circle",
+   "home": "https://mcl.org",
+   "c": "words",
+   "zip": "08648",
+   "type": "auto"
+  },
+  {
+   "id": "t-princeton-public-library-writers-room-an",
+   "name": "Princeton Public Library \u2014 Writers Room and poetry group",
+   "home": "https://princetonlibrary.org",
+   "c": "words",
+   "zip": "08542",
+   "type": "auto"
+  },
+  {
+   "id": "t-monmouth-writers-group-howell-library",
+   "name": "Monmouth Writers Group (Howell Library)",
+   "home": "https://monmouthcountylib.libcal.com",
+   "c": "words",
+   "zip": "07731",
+   "type": "auto"
+  },
+  {
+   "id": "t-catherine-project-readings-on-technology",
+   "name": "Catherine Project \u2014 Readings on Technology",
+   "home": "https://enroll.catherineproject.org",
+   "c": "words",
+   "zip": "08542",
+   "type": "auto"
+  },
+  {
+   "id": "t-alliance-fran-aise-de-princeton-conversa",
+   "name": "Alliance Fran\u00e7aise de Princeton \u2014 conversation group",
+   "home": "https://allianceprinceton.com",
+   "c": "words",
+   "zip": "08540",
+   "type": "auto"
+  },
+  {
+   "id": "t-central-new-jersey-mensa",
+   "name": "Central New Jersey Mensa",
+   "home": "https://cnj.us.mensa.org",
+   "c": "games",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-pax-unplugged",
+   "name": "PAX Unplugged",
+   "home": "https://unplugged.paxsite.com",
+   "c": "games",
+   "zip": "19107",
+   "type": "auto"
+  },
+  {
+   "id": "t-philly-game-mechanics",
+   "name": "Philly Game Mechanics",
+   "home": "https://www.phillygamemechanics.com",
+   "c": "games",
+   "zip": "19106",
+   "type": "auto"
+  },
+  {
+   "id": "t-igda-philly",
+   "name": "IGDA Philly",
+   "home": "https://igda.org",
+   "c": "games",
+   "zip": "19104",
+   "type": "auto"
+  },
+  {
+   "id": "t-fubar-labs-open-hack",
+   "name": "FUBAR Labs \u2014 Open Hack",
+   "home": "https://fubarlabs.org",
+   "c": "tech",
+   "zip": "08902",
+   "type": "auto"
+  },
+  {
+   "id": "t-cdl-makerspace-at-infoage",
+   "name": "CDL makerspace at InfoAge",
+   "home": "https://compdecon.github.io",
+   "c": "tech",
+   "zip": "07719",
+   "type": "auto"
+  },
+  {
+   "id": "t-vintage-computer-federation-museum",
+   "name": "Vintage Computer Federation Museum",
+   "home": "https://vcfed.org",
+   "c": "tech",
+   "zip": "07719",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-antique-radio-club",
+   "name": "New Jersey Antique Radio Club",
+   "home": "https://njarc.org",
+   "c": "tech",
+   "zip": "07719",
+   "type": "auto"
+  },
+  {
+   "id": "t-ocean-monmouth-amateur-radio-club-n2mo",
+   "name": "Ocean Monmouth Amateur Radio Club (N2MO)",
+   "home": "http://www.n2mo.org",
+   "c": "tech",
+   "zip": "07762",
+   "type": "auto"
+  },
+  {
+   "id": "t-burlington-county-radio-club-k2td",
+   "name": "Burlington County Radio Club (K2TD)",
+   "home": "https://sites.google.com/view/k2td-bcrc",
+   "c": "tech",
+   "zip": "08088",
+   "type": "auto"
+  },
+  {
+   "id": "t-amateur-astronomers-association-of-princ",
+   "name": "Amateur Astronomers Association of Princeton",
+   "home": "https://www.princetonastronomy.org",
+   "c": "talks",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "t-wagner-free-institute-of-science",
+   "name": "Wagner Free Institute of Science",
+   "home": "https://www.wagnerfreeinstitute.org",
+   "c": "talks",
+   "zip": "19121",
+   "type": "auto"
+  },
+  {
+   "id": "t-science-on-tap-philadelphia",
+   "name": "Science on Tap Philadelphia",
+   "home": "https://www.scienceontapphilly.com",
+   "c": "talks",
+   "zip": "19106",
+   "type": "auto"
+  },
+  {
+   "id": "t-science-history-institute",
+   "name": "Science History Institute",
+   "home": "https://www.sciencehistory.org",
+   "c": "weird",
+   "zip": "19106",
+   "type": "auto"
+  },
+  {
+   "id": "t-m-tter-museum-meet-geek-talks",
+   "name": "M\u00fctter Museum \u2014 Meet & Geek talks",
+   "home": "https://muttermuseum.org",
+   "c": "weird",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "t-liberty-science-center-lsc-after-dark-21",
+   "name": "Liberty Science Center \u2014 LSC After Dark (21+)",
+   "home": "https://lsc.org",
+   "c": "talks",
+   "zip": "07305",
+   "type": "auto"
+  },
+  {
+   "id": "t-the-explorers-club",
+   "name": "The Explorers Club",
+   "home": "https://www.explorers.org",
+   "c": "talks",
+   "zip": "10065",
+   "type": "auto"
+  },
+  {
+   "id": "t-d-r-greenway-land-trust",
+   "name": "D&R Greenway Land Trust",
+   "home": "https://drgreenway.org",
+   "c": "talks",
+   "zip": "08540",
+   "type": "auto"
+  },
+  {
+   "id": "t-the-watershed-institute",
+   "name": "The Watershed Institute",
+   "home": "https://thewatershed.org",
+   "c": "volunteer",
+   "zip": "08534",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-monmouth-county-park-system-naturalist-p",
+   "name": "Monmouth County Park System \u2014 naturalist programs",
+   "home": "https://www.monmouthcountyparks.com",
+   "c": "nature",
+   "zip": "07738",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-pinelands-preservation-alliance",
+   "name": "Pinelands Preservation Alliance",
+   "home": "https://pinelandsalliance.org",
+   "c": "volunteer",
+   "zip": "08088",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-pinelands-short-course-stockton",
+   "name": "Pinelands Short Course (Stockton)",
+   "home": "https://www.stockton.edu",
+   "c": "skills",
+   "zip": "08205",
+   "type": "auto"
+  },
+  {
+   "id": "t-pnra-row-in-the-barge-learn-to-row",
+   "name": "PNRA \u2014 Row in the Barge / Learn to Row",
+   "home": "https://www.rowpnra.org",
+   "c": "outdoor",
+   "zip": "08550",
+   "type": "auto"
+  },
+  {
+   "id": "t-outdoor-club-of-south-jersey",
+   "name": "Outdoor Club of South Jersey",
+   "home": "https://ocsj.org",
+   "c": "outdoor",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-tracker-school",
+   "name": "Tracker School",
+   "home": "https://www.trackerschool.com",
+   "c": "outdoor",
+   "zip": "08758",
+   "type": "auto"
+  },
+  {
+   "id": "t-ny-nj-trail-conference-trail-crews-and-e",
+   "name": "NY-NJ Trail Conference \u2014 trail crews and ecology volunteers",
+   "home": "https://www.nynjtc.org",
+   "c": "volunteer",
+   "zip": "07430",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-woodford-cedar-run-wildlife-refuge",
+   "name": "Woodford Cedar Run Wildlife Refuge",
+   "home": "https://www.cedarrun.org",
+   "c": "volunteer",
+   "zip": "08055",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-the-raptor-trust",
+   "name": "The Raptor Trust",
+   "home": "https://theraptortrust.org",
+   "c": "volunteer",
+   "zip": "07946",
+   "type": "auto"
+  },
+  {
+   "id": "t-tri-state-bird-rescue-research",
+   "name": "Tri-State Bird Rescue & Research",
+   "home": "https://tristatebird.org",
+   "c": "volunteer",
+   "zip": "19711",
+   "type": "auto"
+  },
+  {
+   "id": "t-conserve-wildlife-foundation-of-nj",
+   "name": "Conserve Wildlife Foundation of NJ",
+   "home": "https://www.conservewildlifenj.org",
+   "c": "volunteer",
+   "zip": null,
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "t-mid-state-beekeepers-association",
+   "name": "Mid-State Beekeepers Association",
+   "home": "https://www.njbeekeepers.org",
+   "c": "homestead",
+   "zip": "08505",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-online-bee-ginner-s-beekeeping",
+   "name": "Rutgers online Bee-ginner's Beekeeping",
+   "home": "https://cpe.rutgers.edu/beekeeping/beginners-beekeeping",
+   "c": "homestead",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-environmental-stewards",
+   "name": "Rutgers Environmental Stewards",
+   "home": "https://envirostewards.rutgers.edu",
+   "c": "skills",
+   "zip": "08901",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-master-gardener-monmouth",
+   "name": "Rutgers Master Gardener \u2014 Monmouth",
+   "home": "https://monmouth.njaes.rutgers.edu/master-gardeners",
+   "c": "skills",
+   "zip": "07728",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-master-gardener-ocean",
+   "name": "Rutgers Master Gardener \u2014 Ocean",
+   "home": "https://ocean.njaes.rutgers.edu/master-gardeners",
+   "c": "skills",
+   "zip": "08755",
+   "type": "auto"
+  },
+  {
+   "id": "t-wilderness-first-aid-pinelands-adventure",
+   "name": "Wilderness First Aid (Pinelands Adventures / NOLS)",
+   "home": "https://www.pinelandsadventures.org",
+   "c": "skills",
+   "zip": "08088",
+   "type": "auto"
+  },
+  {
+   "id": "t-skywarn-storm-spotter-training-nws-mount",
+   "name": "SKYWARN storm spotter training (NWS Mount Holly)",
+   "home": "https://www.weather.gov/phi/Skywarn",
+   "c": "skills",
+   "zip": "08060",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-community-college-opportunity-grant",
+   "name": "NJ Community College Opportunity Grant",
+   "home": "https://www.hesaa.org/Pages/ccog.aspx",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-world-oddities-expo-philly",
+   "name": "World Oddities Expo Philly",
+   "home": "https://worldodditiesexpo.com",
+   "c": "weird",
+   "zip": "19107",
+   "type": "auto"
+  },
+  {
+   "id": "t-nanticoke-lenni-lenape-powwow",
+   "name": "Nanticoke Lenni-Lenape Powwow",
+   "home": "https://nanticoke-lenapetribalnation.org",
+   "c": "history",
+   "zip": "08098",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-astronomical-association-paul",
+   "name": "New Jersey Astronomical Association \u2014 Paul Robinson Observatory",
+   "home": "https://njaa.org",
+   "c": "talks",
+   "zip": "08829",
+   "type": "auto"
+  },
+  {
+   "id": "t-uacnj-observatory-jenny-jump",
+   "name": "UACNJ Observatory \u2014 Jenny Jump",
+   "home": "https://uacnj.org",
+   "c": "talks",
+   "zip": "07844",
+   "type": "auto"
+  },
+  {
+   "id": "t-amateur-astronomers-association-of-new-y",
+   "name": "Amateur Astronomers Association of New York",
+   "home": "https://aaa.org",
+   "c": "talks",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "t-princeton-country-dancers-weekly-contra",
+   "name": "Princeton Country Dancers \u2014 weekly contra",
+   "home": "https://cdss.org",
+   "c": "music",
+   "zip": "08542",
+   "type": "auto"
+  },
+  {
+   "id": "t-the-folk-project-swingin-tern-contra-dan",
+   "name": "The Folk Project \u2014 Swingin' Tern contra dance",
+   "home": "https://folkproject.org",
+   "c": "music",
+   "zip": "07928",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-folk-festival",
+   "name": "New Jersey Folk Festival",
+   "home": "https://njfolkfest.org",
+   "c": "music",
+   "zip": "08852",
+   "type": "auto"
+  },
+  {
+   "id": "t-chatsworth-cranberry-festival",
+   "name": "Chatsworth Cranberry Festival",
+   "home": "https://www.cranfest.info",
+   "c": "history",
+   "zip": "08019",
+   "type": "auto"
+  },
+  {
+   "id": "t-whitesbog-blueberry-summer-fest",
+   "name": "Whitesbog Blueberry Summer Fest",
+   "home": "https://whitesbog.org/blueberry-summer-fest",
+   "c": "homestead",
+   "zip": "08015",
+   "type": "auto"
+  },
+  {
+   "id": "t-hive76",
+   "name": "Hive76",
+   "home": "https://www.hive76.org",
+   "c": "tech",
+   "zip": "19125",
+   "type": "auto"
+  },
+  {
+   "id": "t-great-books-discussion-groups-shared-inq",
+   "name": "Great Books discussion groups (Shared Inquiry)",
+   "home": "https://www.greatbooks.org",
+   "c": "words",
+   "zip": "19087",
+   "type": "auto"
+  },
+  {
+   "id": "t-pppl-science-on-saturday",
+   "name": "PPPL Science on Saturday",
+   "home": "https://www.pppl.gov/events/science-saturday",
+   "c": "talks",
+   "zip": "08536",
+   "type": "auto"
+  },
+  {
+   "id": "t-princeton-university-public-lectures",
+   "name": "Princeton University Public Lectures",
+   "home": "https://www.princeton.edu",
+   "c": "talks",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "t-princeton-acm-ieee-computer-society-talk",
+   "name": "Princeton ACM / IEEE Computer Society talks",
+   "home": "https://princetonacm.acm.org",
+   "c": "tech",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "t-ieee-princeton-central-jersey-section",
+   "name": "IEEE Princeton Central Jersey Section",
+   "home": "https://site.ieee.org",
+   "c": "tech",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "t-pint-of-science-2027",
+   "name": "Pint of Science 2027",
+   "home": "https://pintofscience.com",
+   "c": "talks",
+   "zip": "19104",
+   "type": "auto"
+  },
+  {
+   "id": "t-nerd-nite-philadelphia",
+   "name": "Nerd Nite Philadelphia",
+   "home": "https://philadelphia.nerdnite.com",
+   "c": "talks",
+   "zip": "19107",
+   "type": "auto"
+  },
+  {
+   "id": "t-genspace-community-biology-lab",
+   "name": "Genspace community biology lab",
+   "home": "https://www.genspace.org",
+   "c": "tech",
+   "zip": "11232",
+   "type": "auto"
+  },
+  {
+   "id": "t-repair-caf-garden-state-network",
+   "name": "Repair Caf\u00e9 Garden State network",
+   "home": "https://www.repaircafegs.org",
+   "c": "craft",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-toool-philly-lockpicking-night",
+   "name": "TOOOL Philly lockpicking night",
+   "home": "https://iffybooks.net",
+   "c": "tech",
+   "zip": "19146",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-museum-of-transportation-pine",
+   "name": "New Jersey Museum of Transportation (Pine Creek Railroad)",
+   "home": "https://njmt.org",
+   "c": "history",
+   "zip": "07727",
+   "type": "auto"
+  },
+  {
+   "id": "t-delaware-valley-orienteering-association",
+   "name": "Delaware Valley Orienteering Association",
+   "home": "https://www.dvoa.org",
+   "c": "outdoor",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-monmouth-county-cert",
+   "name": "Monmouth County CERT",
+   "home": "https://mcsonj.org/cert",
+   "c": "skills",
+   "zip": "07728",
+   "type": "auto"
+  },
+  {
+   "id": "t-ocean-county-cert",
+   "name": "Ocean County CERT",
+   "home": "https://sheriff.co.ocean.nj.us",
+   "c": "skills",
+   "zip": "08087",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-search-and-rescue-njsar",
+   "name": "New Jersey Search and Rescue (NJSAR)",
+   "home": "https://www.njsar.org",
+   "c": "outdoor",
+   "zip": "07430",
+   "type": "auto"
+  },
+  {
+   "id": "t-civil-air-patrol-nj-wing-ground-search-r",
+   "name": "Civil Air Patrol NJ Wing \u2014 Ground Search & Rescue school",
+   "home": "https://njwg.cap.gov",
+   "c": "outdoor",
+   "zip": "08640",
+   "type": "auto"
+  },
+  {
+   "id": "t-wildman-steve-brill-foraging-tours",
+   "name": "\"Wildman\" Steve Brill foraging tours",
+   "home": "https://www.wildmanstevebrill.com",
+   "c": "nature",
+   "zip": "10025",
+   "type": "auto"
+  },
+  {
+   "id": "t-horn-farm-center-wilderness-and-survival",
+   "name": "Horn Farm Center \u2014 wilderness and survival skills",
+   "home": "https://hornfarmcenter.org/wildlands",
+   "c": "outdoor",
+   "zip": "17406",
+   "type": "auto"
+  },
+  {
+   "id": "t-south-jersey-guild-of-spinners-and-handw",
+   "name": "South Jersey Guild of Spinners and Handweavers",
+   "home": "https://www.sjgsh.org",
+   "c": "craft",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-sheep-and-fiber-festival",
+   "name": "New Jersey Sheep and Fiber Festival",
+   "home": "https://www.njsheep.net",
+   "c": "craft",
+   "zip": "08551",
+   "type": "auto"
+  },
+  {
+   "id": "t-hunterdon-county-rug-artisans-guild",
+   "name": "Hunterdon County Rug Artisans Guild",
+   "home": "http://hcrag.com",
+   "c": "craft",
+   "zip": "08822",
+   "type": "auto"
+  },
+  {
+   "id": "t-embroiderers-guild-of-america-monmouth-c",
+   "name": "Embroiderers' Guild of America \u2014 Monmouth Chapter",
+   "home": "https://egausa.org",
+   "c": "craft",
+   "zip": "07722",
+   "type": "auto"
+  },
+  {
+   "id": "t-middletown-library-makerspace",
+   "name": "Middletown Library makerspace",
+   "home": "https://www.mtpl.org",
+   "c": "tech",
+   "zip": "07748",
+   "type": "auto"
+  },
+  {
+   "id": "t-ocean-county-library-sparks-s-lab-makers",
+   "name": "Ocean County Library \u2014 Sparks's Lab makerspace",
+   "home": "https://theoceancountylibrary.org",
+   "c": "tech",
+   "zip": "08753",
+   "type": "auto"
+  },
+  {
+   "id": "t-nawcc-chapter-142-central-nj-clock-and-w",
+   "name": "NAWCC Chapter 142 (Central NJ clock and watch collectors)",
+   "home": "https://new.nawcc.org/index.php/chapter-142-central-new-jersey",
+   "c": "tech",
+   "zip": "07704",
+   "type": "auto"
+  },
+  {
+   "id": "t-nawcc-chapter-25-new-jersey",
+   "name": "NAWCC Chapter 25 (New Jersey)",
+   "home": "https://new.nawcc.org/index.php/chapter-25-new-jersey",
+   "c": "tech",
+   "zip": "08807",
+   "type": "auto"
+  },
+  {
+   "id": "t-jersey-shore-arts-center-jewelry-making",
+   "name": "Jersey Shore Arts Center \u2014 jewelry making",
+   "home": "https://jerseyshoreartscenter.coursestorm.com",
+   "c": "craft",
+   "zip": "07756",
+   "type": "auto"
+  },
+  {
+   "id": "t-second-life-bikes",
+   "name": "Second Life Bikes",
+   "home": "https://www.secondlifebikes.org",
+   "c": "tech",
+   "zip": "07712",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-bike-exchange-trenton-ewing",
+   "name": "NJ Bike Exchange (Trenton / Ewing)",
+   "home": "https://bikeexchangenj.artspan.com",
+   "c": "tech",
+   "zip": "08638",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-brunswick-bike-library-and-bike-exch",
+   "name": "New Brunswick Bike Library and Bike Exchange",
+   "home": "http://nbbikeexchange.org",
+   "c": "tech",
+   "zip": "08901",
+   "type": "auto"
+  },
+  {
+   "id": "t-guild-of-book-workers-delaware-valley-ch",
+   "name": "Guild of Book Workers \u2014 Delaware Valley Chapter",
+   "home": "https://guildofbookworkers.org",
+   "c": "craft",
+   "zip": "19107",
+   "type": "auto"
+  },
+  {
+   "id": "t-the-halide-project-community-darkroom",
+   "name": "The Halide Project community darkroom",
+   "home": "https://thehalideproject.org",
+   "c": "art",
+   "zip": "19122",
+   "type": "auto"
+  },
+  {
+   "id": "t-cranford-community-darkroom",
+   "name": "Cranford Community Darkroom",
+   "home": "https://cranfordlibrary.org",
+   "c": "art",
+   "zip": "07016",
+   "type": "auto"
+  },
+  {
+   "id": "t-independence-seaport-museum-seaport-boat",
+   "name": "Independence Seaport Museum \u2014 Seaport Boat Shop",
+   "home": "https://www.phillyseaport.org/seaport-boat-shop",
+   "c": "craft",
+   "zip": "19106",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-hunter-education-firearm-and-bow",
+   "name": "NJ Hunter Education (firearm and bow)",
+   "home": "https://www.nj.gov/dep/fgw/huntstrt.htm",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-griffin-howe-3d-archery-shoots-and-leagu",
+   "name": "Griffin & Howe 3D archery shoots and league",
+   "home": "https://griffinhowe.com",
+   "c": "outdoor",
+   "zip": "07821",
+   "type": "auto"
+  },
+  {
+   "id": "t-central-new-jersey-grotto-nss",
+   "name": "Central New Jersey Grotto (NSS)",
+   "home": "https://cnjg.caves.org",
+   "c": "outdoor",
+   "zip": "08690",
+   "type": "auto"
+  },
+  {
+   "id": "t-middletown-library-genealogy-club",
+   "name": "Middletown Library Genealogy Club",
+   "home": "https://mtpl.libcal.com",
+   "c": "history",
+   "zip": "07748",
+   "type": "auto"
+  },
+  {
+   "id": "t-martin-guitar-foundation-luthier-lab-ncc",
+   "name": "Martin Guitar Foundation Luthier Lab (NCC Fab Lab)",
+   "home": "https://www.northampton.edu/student-experience-and-support/fab-lab/luthier-program.html",
+   "c": "music",
+   "zip": "18015",
+   "type": "auto"
+  },
+  {
+   "id": "t-nazareth-guitar-institute",
+   "name": "Nazareth Guitar Institute",
+   "home": "https://americanarchtop.com/pages/nazareth-guitar-institute",
+   "c": "music",
+   "zip": "18064",
+   "type": "auto"
+  },
+  {
+   "id": "t-wilderness-first-responder-nols-at-amc-m",
+   "name": "Wilderness First Responder (NOLS at AMC Mohican)",
+   "home": "https://www.nols.edu/courses/wm",
+   "c": "skills",
+   "zip": "07825",
+   "type": "auto"
+  },
+  {
+   "id": "t-wilderness-first-responder-wilderness-me",
+   "name": "Wilderness First Responder (Wilderness Medical Associates, Princeton-Blairstown Center)",
+   "home": "https://wildmed.com",
+   "c": "skills",
+   "zip": "07825",
+   "type": "auto"
+  },
+  {
+   "id": "t-ocean-county-ems-academy-free-emt-basic",
+   "name": "Ocean County EMS Academy \u2014 free EMT-Basic",
+   "home": "https://co.ocean.nj.us/OC/TrainingCenter/frmEMSTraining.aspx",
+   "c": "skills",
+   "zip": "08758",
+   "type": "auto"
+  },
+  {
+   "id": "t-mercer-county-fire-academy-emt-basic-mcc",
+   "name": "Mercer County Fire Academy EMT-Basic (MCCC)",
+   "home": "https://www.mccc.edu/workforce/we-cs-public-safety.shtml",
+   "c": "skills",
+   "zip": "08648",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-forest-fire-service-part-time-wildlan",
+   "name": "NJ Forest Fire Service \u2014 part-time wildland firefighter",
+   "home": "https://nj.gov/dep/parksandforests/fire",
+   "c": "skills",
+   "zip": "08527",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-wetland-delineation-certificate",
+   "name": "Rutgers Wetland Delineation Certificate",
+   "home": "https://cpe.rutgers.edu/wetlands/wetland-delineation-certificate",
+   "c": "skills",
+   "zip": "08901",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-introduction-to-wetland-identifi",
+   "name": "Rutgers \u2014 Introduction to Wetland Identification",
+   "home": "https://cpe.rutgers.edu/wetlands/introduction-to-wetland-identification",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-identification-of-wetland-plants",
+   "name": "Rutgers \u2014 Identification of Wetland Plants in Winter",
+   "home": "https://cpe.rutgers.edu/wetlands/identification-of-wetland-plants-in-winter",
+   "c": "skills",
+   "zip": "07920",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-gis-for-wetland-professionals",
+   "name": "Rutgers \u2014 GIS for Wetland Professionals",
+   "home": "https://cpe.rutgers.edu/gis/gis-for-wetland-professionals",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-school-of-public-health-40-hour-",
+   "name": "Rutgers School of Public Health \u2014 40-hour HAZWOPER",
+   "home": "https://rutgerstraining.sph.rutgers.edu",
+   "c": "skills",
+   "zip": "08854",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-ocpe-tree-courses-hazard-trees-c",
+   "name": "Rutgers OCPE tree courses (hazard trees, chainsaw safety, climbing and rigging)",
+   "home": "https://cpe.rutgers.edu/landscape",
+   "c": "skills",
+   "zip": "08901",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-licensed-tree-expert-exam-prep-nj-soc",
+   "name": "NJ Licensed Tree Expert exam prep (NJ Society of Licensed Tree Experts)",
+   "home": "https://www.nj.gov/njbte/licensing/exam/exam-prep-courses",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nai-certified-interpretive-guide",
+   "name": "NAI Certified Interpretive Guide",
+   "home": "https://www.interpnet.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-project-learning-tree-workshops-nj-schoo",
+   "name": "Project Learning Tree workshops (NJ School of Conservation)",
+   "home": "https://www.nj.gov/dep/parksandforests/forest/plt.html",
+   "c": "skills",
+   "zip": "07851",
+   "type": "auto"
+  },
+  {
+   "id": "t-project-wet-and-project-wild-educator-wo",
+   "name": "Project WET and Project WILD educator workshops",
+   "home": "https://www.state.nj.us/dep/fgw/pwsched.htm",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-leave-no-trace-trainer-level-1-instructo",
+   "name": "Leave No Trace Trainer / Level 1 Instructor",
+   "home": "https://lnt.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-boating-safety-certificate-coast-guar",
+   "name": "NJ Boating Safety Certificate (Coast Guard Auxiliary at RCBC)",
+   "home": "https://rcbc.edu/ppd/boating-skills",
+   "c": "skills",
+   "zip": "08060",
+   "type": "auto"
+  },
+  {
+   "id": "t-tcf-canada-exam-l-alliance-new-york-mont",
+   "name": "TCF Canada exam (L'Alliance New York, Montclair campus)",
+   "home": "https://lallianceny.org/exams/tcf-canada",
+   "c": "skills",
+   "zip": "07042",
+   "type": "auto"
+  },
+  {
+   "id": "t-modern-states-clep-free-college-credit-b",
+   "name": "Modern States + CLEP (free college credit by exam)",
+   "home": "https://modernstates.org",
+   "c": "skills",
+   "zip": "08550",
+   "type": "auto"
+  },
+  {
+   "id": "t-saylor-academy-direct-credit",
+   "name": "Saylor Academy Direct Credit",
+   "home": "https://saylor.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-mccc-funeral-service-certificate-mortuar",
+   "name": "MCCC Funeral Service certificate (mortuary science)",
+   "home": "https://mccc.edu",
+   "c": "skills",
+   "zip": "08550",
+   "type": "auto"
+  },
+  {
+   "id": "t-inelda-end-of-life-doula-training",
+   "name": "INELDA end-of-life doula training",
+   "home": "https://inelda.org",
+   "c": "skills",
+   "zip": "12572",
+   "type": "auto"
+  },
+  {
+   "id": "t-ocvts-adult-evening-welding-aws-certific",
+   "name": "OCVTS adult evening welding (AWS certification)",
+   "home": "https://www.ocvts.org",
+   "c": "skills",
+   "zip": "08723",
+   "type": "auto"
+  },
+  {
+   "id": "t-monmouth-county-vocational-adult-educati",
+   "name": "Monmouth County Vocational adult education",
+   "home": "https://www.mcvsd.org/programs/adult-education",
+   "c": "skills",
+   "zip": "07728",
+   "type": "auto"
+  },
+  {
+   "id": "t-faa-part-107-remote-pilot-certificate",
+   "name": "FAA Part 107 remote pilot certificate",
+   "home": "https://www.faa.gov",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-amateur-radio-license-exams",
+   "name": "Amateur radio license exams",
+   "home": "https://www.arrl.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-cpr-aed-and-first-aid-american-red-cross",
+   "name": "CPR, AED and First Aid (American Red Cross)",
+   "home": "https://www.redcross.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-bls-provider-and-heartsaver-american-hea",
+   "name": "BLS Provider and Heartsaver (American Heart Association)",
+   "home": "https://cpr.heart.org/en/course-catalog-search",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-mental-health-first-aid",
+   "name": "Mental Health First Aid",
+   "home": "https://www.mentalhealthfirstaid.org/take-a-course/find-a-course",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-stop-the-bleed",
+   "name": "Stop the Bleed",
+   "home": "https://www.stopthebleed.org/training",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-outdoor-emergency-care-national-ski-patr",
+   "name": "Outdoor Emergency Care (National Ski Patrol)",
+   "home": "https://www.nsp.org",
+   "c": "skills",
+   "zip": "07462",
+   "type": "auto"
+  },
+  {
+   "id": "t-wilderness-first-aid-solo-nols-wma-red-c",
+   "name": "Wilderness First Aid (SOLO, NOLS, WMA, Red Cross)",
+   "home": "https://soloschools.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-lifeguard-and-water-safety-instructor-re",
+   "name": "Lifeguard and Water Safety Instructor (Red Cross)",
+   "home": "https://www.redcross.org/take-a-class/lifeguarding",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-firefighter-i-nj-division-of-fire-safety",
+   "name": "Firefighter I (NJ Division of Fire Safety)",
+   "home": "https://www.nj.gov/dca/dfs",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-police-and-fire-dispatcher-9-1-1-tele",
+   "name": "NJ Police and fire dispatcher (9-1-1 Telecommunicator)",
+   "home": "https://www.nj.gov/nj911",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-fema-independent-study-courses-ics-100-2",
+   "name": "FEMA Independent Study courses (ICS-100, 200, 700, 800)",
+   "home": "https://training.fema.gov/is",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-motorcycle-safety-education-program-b",
+   "name": "NJ Motorcycle Safety Education Program \u2014 Basic RiderCourse",
+   "home": "https://www.nj.gov/mvc/license/njridesafe",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-commercial-driver-license-cdl-training",
+   "name": "Commercial Driver License (CDL) training",
+   "home": "https://www.nj.gov/mvc/license/cdl.htm",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-ase-certification-exams",
+   "name": "ASE certification exams",
+   "home": "https://www.ase.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-american-canoe-association-instructor-an",
+   "name": "American Canoe Association instructor and skills courses",
+   "home": "https://americancanoe.org/find-a-course",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-us-sailing-basic-keelboat-and-instructor",
+   "name": "US Sailing Basic Keelboat and instructor courses",
+   "home": "https://www.ussailing.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-scuba-open-water-diver-padi-ssi-naui",
+   "name": "Scuba Open Water Diver (PADI, SSI, NAUI)",
+   "home": "https://www.padi.com/dive-shops",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-amga-single-pitch-instructor-and-climbin",
+   "name": "AMGA Single Pitch Instructor and climbing courses",
+   "home": "https://amga.com/programs",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-appalachian-mountain-club-leadership-tra",
+   "name": "Appalachian Mountain Club Leadership Training",
+   "home": "https://www.amc-ny.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-leave-no-trace-master-educator",
+   "name": "Leave No Trace Master Educator",
+   "home": "https://lnt.org/get-involved/training-courses",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-isa-certified-arborist",
+   "name": "ISA Certified Arborist",
+   "home": "https://www.isa-arbor.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-certified-pesticide-applicator",
+   "name": "NJ Certified Pesticide Applicator",
+   "home": "https://www.nj.gov/dep/enforcement/pcp",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-saf-certified-forester",
+   "name": "SAF Certified Forester",
+   "home": "https://www.eforester.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-associate-wildlife-biologist-the-wildlif",
+   "name": "Associate Wildlife Biologist (The Wildlife Society)",
+   "home": "https://wildlife.org/certification",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-wetland-professional-in-training-and-pws",
+   "name": "Wetland Professional in Training and PWS (Society of Wetland Scientists)",
+   "home": "https://www.wetlandcert.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-certified-ecologist-ecological-society-o",
+   "name": "Certified Ecologist (Ecological Society of America)",
+   "home": "https://www.esa.org/certification",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-gis-professional-gisp",
+   "name": "GIS Professional (GISP)",
+   "home": "https://www.gisci.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-water-and-wastewater-operator-license",
+   "name": "NJ Water and Wastewater Operator licenses",
+   "home": "https://www.nj.gov/dep/exams",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-pennsylvania-master-naturalist",
+   "name": "Pennsylvania Master Naturalist",
+   "home": "https://pamasternaturalist.org",
+   "c": "skills",
+   "zip": "18054",
+   "type": "auto"
+  },
+  {
+   "id": "t-rutgers-master-gardener-other-counties",
+   "name": "Rutgers Master Gardener (other counties)",
+   "home": "https://njaes.rutgers.edu/master-gardeners",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-certified-nursing-assistant-cna",
+   "name": "Certified Nursing Assistant (CNA)",
+   "home": "https://www.nj.gov/health/healthfacilities/certification-licensing",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-phlebotomy-technician",
+   "name": "Phlebotomy technician",
+   "home": "https://www.nhanow.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-pharmacy-technician-ptcb",
+   "name": "Pharmacy technician (PTCB)",
+   "home": "https://www.ptcb.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-certified-personal-trainer-nasm-ace-acsm",
+   "name": "Certified Personal Trainer (NASM, ACE, ACSM, NSCA)",
+   "home": "https://www.acefitness.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-yoga-teacher-training-200-hour",
+   "name": "Yoga teacher training (200-hour)",
+   "home": "https://www.yogaalliance.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-licensed-massage-and-bodywork-therapist",
+   "name": "Licensed Massage and Bodywork Therapist",
+   "home": "https://www.njconsumeraffairs.gov/mbt",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-servsafe-food-protection-manager",
+   "name": "ServSafe Food Protection Manager",
+   "home": "https://www.servsafe.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-wset-wine-and-spirits-courses",
+   "name": "WSET wine and spirits courses",
+   "home": "https://www.wsetglobal.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-cicerone-certified-beer-server",
+   "name": "Cicerone Certified Beer Server",
+   "home": "https://www.cicerone.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-comptia-a-network-and-security",
+   "name": "CompTIA A+, Network+ and Security+",
+   "home": "https://www.comptia.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-linux-professional-institute-and-red-hat",
+   "name": "Linux Professional Institute and Red Hat exams",
+   "home": "https://www.lpi.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-cisco-ccna",
+   "name": "Cisco CCNA",
+   "home": "https://www.netacad.com",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-aws-azure-and-google-cloud-certification",
+   "name": "AWS, Azure and Google Cloud certifications",
+   "home": "https://aws.amazon.com/certification",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-google-and-ibm-career-certificates-cours",
+   "name": "Google and IBM career certificates (Coursera)",
+   "home": "https://www.coursera.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-epa-section-608-refrigerant-certificatio",
+   "name": "EPA Section 608 refrigerant certification",
+   "home": "https://www.epa.gov",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-osha-10-and-osha-30-construction-and-gen",
+   "name": "OSHA 10 and OSHA 30 (construction and general industry)",
+   "home": "https://www.osha.gov/training/outreach",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-aws-certified-welder",
+   "name": "AWS Certified Welder",
+   "home": "https://www.aws.org/certification",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-registered-apprenticeships-electrical",
+   "name": "NJ registered apprenticeships (electrical, plumbing, carpentry and others)",
+   "home": "https://www.nj.gov/labor/career-services/apprenticeship",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-private-pilot-certificate",
+   "name": "Private Pilot certificate",
+   "home": "https://www.faa.gov/pilots/become",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-glider-pilot-training-soaring-clubs",
+   "name": "Glider pilot training (soaring clubs)",
+   "home": "https://www.ssa.org",
+   "c": "skills",
+   "zip": "07825",
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-notary-public-commission",
+   "name": "NJ Notary Public commission",
+   "home": "https://www.nj.gov/treasury/revenue/dcr/programs/notary.shtml",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-nj-real-estate-salesperson-license",
+   "name": "NJ real estate salesperson license",
+   "home": "https://www.nj.gov/dobi/division_rec",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-project-management-capm-and-pmp",
+   "name": "Project Management (CAPM and PMP)",
+   "home": "https://www.pmi.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-quickbooks-and-bookkeeping-certificates",
+   "name": "QuickBooks and bookkeeping certificates",
+   "home": "https://quickbooks.intuit.com/accountants/training-certification",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-dele-spanish-exams-instituto-cervantes",
+   "name": "DELE Spanish exams (Instituto Cervantes)",
+   "home": "https://nuevayork.cervantes.es",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-goethe-zertifikat-german-exams",
+   "name": "Goethe-Zertifikat German exams",
+   "home": "https://www.goethe.de/ins/us/en/sta/new.html",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-jlpt-japanese-exam",
+   "name": "JLPT Japanese exam",
+   "home": "https://www.aatj.org",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-hsk-chinese-exam",
+   "name": "HSK Chinese exam",
+   "home": "https://www.chinesetest.cn",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-tefl-and-celta-teaching-certificates",
+   "name": "TEFL and CELTA teaching certificates",
+   "home": "https://www.cambridgeenglish.org/teaching-english/teaching-qualifications/celta",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-american-sign-language-classes",
+   "name": "American Sign Language classes",
+   "home": "https://www.nj.gov/humanservices/ddhh",
+   "c": "skills",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-franklin-mineral-museum-buckwheat-dump-c",
+   "name": "Franklin Mineral Museum \u2014 Buckwheat Dump collecting",
+   "home": "https://franklinmineralmuseum.com",
+   "c": "earth",
+   "zip": "07416",
+   "type": "auto"
+  },
+  {
+   "id": "t-sterling-hill-mining-museum-mine-tours-a",
+   "name": "Sterling Hill Mining Museum \u2014 mine tours and Mine Run Dump collecting",
+   "home": "https://www.sterlinghillminingmuseum.org",
+   "c": "earth",
+   "zip": "07439",
+   "type": "auto"
+  },
+  {
+   "id": "t-edelman-fossil-park-museum-quarry-dig",
+   "name": "Edelman Fossil Park & Museum \u2014 Quarry Dig",
+   "home": "https://www.efm.org/learn/quarry-dig",
+   "c": "earth",
+   "zip": "08051",
+   "type": "auto"
+  },
+  {
+   "id": "t-monmouth-museum-guided-fossil-hunts",
+   "name": "Monmouth Museum guided fossil hunts",
+   "home": "https://www.monmouthmuseum.org",
+   "c": "earth",
+   "zip": "07733",
+   "type": "auto"
+  },
+  {
+   "id": "t-american-museum-of-natural-history-migno",
+   "name": "American Museum of Natural History \u2014 Mignone Halls of Gems and Minerals",
+   "home": "https://www.amnh.org",
+   "c": "earth",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "t-academy-of-natural-sciences-of-drexel-un",
+   "name": "Academy of Natural Sciences of Drexel University",
+   "home": "https://ansp.org",
+   "c": "earth",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "t-university-of-delaware-mineralogical-mus",
+   "name": "University of Delaware Mineralogical Museum",
+   "home": "https://www.udel.edu/academics/colleges/cas/units/mineralogical-museum",
+   "c": "earth",
+   "zip": "19716",
+   "type": "auto"
+  },
+  {
+   "id": "t-valley-forge-fossil-day",
+   "name": "Valley Forge Fossil Day",
+   "home": "https://www.nps.gov",
+   "c": "earth",
+   "zip": "19406",
+   "type": "auto"
+  },
+  {
+   "id": "t-spring-nj-gem-show-nj-mineral-fossil-gem",
+   "name": "Spring NJ Gem Show (NJ Mineral, Fossil, Gem & Jewelry Show)",
+   "home": "https://www.hartgem.show",
+   "c": "earth",
+   "zip": "08837",
+   "type": "auto"
+  },
+  {
+   "id": "t-mineral-treasures-fossil-fair",
+   "name": "Mineral Treasures & Fossil Fair",
+   "home": "https://www.philamineralsociety.org",
+   "c": "earth",
+   "zip": "19462",
+   "type": "auto"
+  },
+  {
+   "id": "t-delaware-mineralogical-society-gem-miner",
+   "name": "Delaware Mineralogical Society Gem, Mineral & Fossil Show",
+   "home": "https://www.delminsociety.net",
+   "c": "earth",
+   "zip": "19803",
+   "type": "auto"
+  },
+  {
+   "id": "t-njesa-gem-mineral-show-and-outdoor-swap-",
+   "name": "NJESA Gem & Mineral Show and Outdoor Swap & Sell",
+   "home": "https://www.njesa.org",
+   "c": "earth",
+   "zip": "07416",
+   "type": "auto"
+  },
+  {
+   "id": "t-north-jersey-gem-mineral-fossil-show",
+   "name": "North Jersey Gem, Mineral & Fossil Show",
+   "home": "https://morrismuseum.org",
+   "c": "earth",
+   "zip": "07960",
+   "type": "auto"
+  },
+  {
+   "id": "t-cape-atlantic-rockhounds-spring-and-fall",
+   "name": "Cape-Atlantic Rockhounds spring and fall shows",
+   "home": "https://www.capeatlanticrockhounds.com",
+   "c": "earth",
+   "zip": "08330",
+   "type": "auto"
+  },
+  {
+   "id": "t-orange-county-mineral-society-gem-fossil",
+   "name": "Orange County Mineral Society Gem, Fossil, Mineral & Jewelry Show",
+   "home": "https://www.orangecountymineralsocietynewyork.com",
+   "c": "earth",
+   "zip": "10950",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-york-paleontological-society",
+   "name": "New York Paleontological Society",
+   "home": "https://www.nyps.org",
+   "c": "earth",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-york-mineralogical-club",
+   "name": "New York Mineralogical Club",
+   "home": "https://www.newyorkmineralogicalclub.org",
+   "c": "earth",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "t-society-for-pennsylvania-archaeology-loc",
+   "name": "Society for Pennsylvania Archaeology \u2014 local chapters",
+   "home": "https://pennsylvaniaarchaeology.com",
+   "c": "earth",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-archaeological-society-of-delaware",
+   "name": "Archaeological Society of Delaware",
+   "home": "https://www.delawarearchaeology.org",
+   "c": "earth",
+   "zip": "19901",
+   "type": "auto"
+  },
+  {
+   "id": "t-roebling-chapter-society-for-industrial-",
+   "name": "Roebling Chapter, Society for Industrial Archeology",
+   "home": "https://www.sia-web.org",
+   "c": "earth",
+   "zip": "08625",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-york-state-archaeological-associatio",
+   "name": "New York State Archaeological Association \u2014 Metropolitan Chapter",
+   "home": "https://nysaa-web.org",
+   "c": "earth",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "c-bayshore-center-at-bivalve",
+   "name": "Bayshore Center at Bivalve",
+   "home": "https://bayshorecenter.org",
+   "c": "nature",
+   "zip": "08349",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "lib-princeton-events",
+   "name": "Princeton Public Library events",
+   "home": "https://princetonlibrary.libnet.info",
+   "c": "words",
+   "zip": "08542",
+   "type": "auto"
+  },
+  {
+   "id": "lib-monmouth",
+   "name": "Monmouth County Library",
+   "home": "https://monmouthcountylib.org",
+   "c": "words",
+   "zip": "07728",
+   "type": "auto"
+  },
+  {
+   "id": "lib-burlington",
+   "name": "Burlington County Library System",
+   "home": "https://bcls.lib.nj.us",
+   "c": "words",
+   "zip": "08060",
+   "type": "auto"
+  },
+  {
+   "id": "lib-camden",
+   "name": "Camden County Library System",
+   "home": "https://camdencountylibrary.org",
+   "c": "words",
+   "zip": "08043",
+   "type": "auto"
+  },
+  {
+   "id": "lib-gloucester",
+   "name": "Gloucester County Library System",
+   "home": "https://gcls.org",
+   "c": "words",
+   "zip": "08062",
+   "type": "auto"
+  },
+  {
+   "id": "lib-somerset",
+   "name": "Somerset County Library System",
+   "home": "https://sclsnj.org",
+   "c": "words",
+   "zip": "08807",
+   "type": "auto"
+  },
+  {
+   "id": "lib-hunterdon",
+   "name": "Hunterdon County Library",
+   "home": "https://hclibrary.us",
+   "c": "words",
+   "zip": "08822",
+   "type": "auto"
+  },
+  {
+   "id": "lib-atlantic",
+   "name": "Atlantic County Library System",
+   "home": "https://aclsys.org",
+   "c": "words",
+   "zip": "08330",
+   "type": "auto"
+  },
+  {
+   "id": "lib-capemay",
+   "name": "Cape May County Library",
+   "home": "https://cmclibrary.org",
+   "c": "words",
+   "zip": "08210",
+   "type": "auto"
+  },
+  {
+   "id": "lib-philly",
+   "name": "Free Library of Philadelphia",
+   "home": "https://libwww.freelibrary.org",
+   "c": "words",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "park-mercer",
+   "name": "Mercer County Park Commission",
+   "home": "https://mercercountyparks.org",
+   "c": "nature",
+   "zip": "08550",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "park-somerset",
+   "name": "Somerset County Park Commission",
+   "home": "https://www.somersetcountyparks.org",
+   "c": "nature",
+   "zip": "07920",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "park-morris",
+   "name": "Morris County Park Commission",
+   "home": "https://www.morrisparks.net",
+   "c": "nature",
+   "zip": "07960",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "park-ocean",
+   "name": "Ocean County Parks",
+   "home": "https://www.co.ocean.nj.us/OC/parks",
+   "c": "nature",
+   "zip": "08753",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "park-burlington",
+   "name": "Burlington County Parks",
+   "home": "https://www.co.burlington.nj.us/158/Parks",
+   "c": "nature",
+   "zip": "08060",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "park-camden",
+   "name": "Camden County Parks",
+   "home": "https://www.camdencounty.com/service/parks",
+   "c": "nature",
+   "zip": "08043",
+   "type": "auto"
+  },
+  {
+   "id": "uni-rutgers",
+   "name": "Rutgers events",
+   "home": "https://events.rutgers.edu",
+   "c": "talks",
+   "zip": "08901",
+   "type": "auto"
+  },
+  {
+   "id": "uni-princeton",
+   "name": "Princeton University events",
+   "home": "https://events.princeton.edu",
+   "c": "talks",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "uni-ias",
+   "name": "Institute for Advanced Study events",
+   "home": "https://www.ias.edu",
+   "c": "talks",
+   "zip": "08540",
+   "type": "auto"
+  },
+  {
+   "id": "uni-tcnj",
+   "name": "TCNJ events",
+   "home": "https://tcnj.edu",
+   "c": "talks",
+   "zip": "08628",
+   "type": "auto"
+  },
+  {
+   "id": "uni-stockton",
+   "name": "Stockton University events",
+   "home": "https://stockton.edu",
+   "c": "talks",
+   "zip": "08205",
+   "type": "auto"
+  },
+  {
+   "id": "uni-monmouth",
+   "name": "Monmouth University events",
+   "home": "https://www.monmouth.edu",
+   "c": "talks",
+   "zip": "07764",
+   "type": "auto"
+  },
+  {
+   "id": "uni-rowan",
+   "name": "Rowan University events",
+   "home": "https://events.rowan.edu",
+   "c": "talks",
+   "zip": "08028",
+   "type": "auto"
+  },
+  {
+   "id": "uni-rider",
+   "name": "Rider University events",
+   "home": "https://www.rider.edu",
+   "c": "talks",
+   "zip": "08648",
+   "type": "auto"
+  },
+  {
+   "id": "agg-visitnj",
+   "name": "Visit NJ events",
+   "home": "https://visitnj.org/nj-events",
+   "c": "talks",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "agg-njpb",
+   "name": "NJ Pine Barrens community site",
+   "home": "https://www.njpinebarrens.com",
+   "c": "history",
+   "zip": "08088",
+   "type": "auto"
+  },
+  {
+   "id": "agg-weirdnj",
+   "name": "Weird NJ",
+   "home": "https://weirdnj.com",
+   "c": "weird",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "agg-njstage",
+   "name": "New Jersey Stage events",
+   "home": "https://www.newjerseystage.com",
+   "c": "music",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "agg-princetoninfo",
+   "name": "Princeton Info events",
+   "home": "https://princetoninfo.com",
+   "c": "talks",
+   "zip": "08540",
+   "type": "auto"
+  },
+  {
+   "id": "agg-anjee",
+   "name": "ANJEE",
+   "home": "https://anjee.org",
+   "c": "nature",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "agg-njba",
+   "name": "NJ Beekeepers Association events",
+   "home": "https://njba38.wildapricot.org/events",
+   "c": "homestead",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "agg-cdss",
+   "name": "CDSS dance events",
+   "home": "https://cdss.org/events",
+   "c": "music",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "nsn-uacnj",
+   "name": "UACNJ (Night Sky Network)",
+   "home": "https://nightsky.jpl.nasa.gov/events/uacnj",
+   "c": "talks",
+   "zip": "07844",
+   "type": "auto"
+  },
+  {
+   "id": "nsn-aaap",
+   "name": "AAAP (Night Sky Network)",
+   "home": "https://nightsky.jpl.nasa.gov/events/aaap1996",
+   "c": "talks",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "fi",
+   "name": "Franklin Institute events",
+   "home": "https://fi.edu/en/events-calendar",
+   "c": "talks",
+   "zip": "19103",
+   "type": "auto"
+  },
+  {
+   "id": "whitesbog",
+   "name": "Whitesbog Village",
+   "home": "https://whitesbog.org",
+   "c": "history",
+   "zip": "08015",
+   "type": "auto"
+  },
+  {
+   "id": "pppl",
+   "name": "PPPL events",
+   "home": "https://www.pppl.gov/events",
+   "c": "talks",
+   "zip": "08536",
+   "type": "auto"
+  },
+  {
+   "id": "pu-events",
+   "name": "Princeton University events",
+   "home": "https://www.princeton.edu/events",
+   "c": "talks",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "ieee-pcjs",
+   "name": "IEEE Princeton Central Jersey Section",
+   "home": "https://site.ieee.org/pcjs",
+   "c": "tech",
+   "zip": "08544",
+   "type": "auto"
+  },
+  {
+   "id": "mu-princetonbgc",
+   "name": "Princeton Board Games on the Casual (Meetup)",
+   "home": "https://www.meetup.com/princetonbgc",
+   "c": "games",
+   "zip": "08540",
+   "type": "meetup",
+   "group": "princetonbgc"
+  },
+  {
+   "id": "mu-princeton-meeple-society",
+   "name": "Princeton Meeple Society (Meetup)",
+   "home": "https://www.meetup.com/princeton-meeple-society",
+   "c": "games",
+   "zip": "08540",
+   "type": "meetup",
+   "group": "princeton-meeple-society"
+  },
+  {
+   "id": "mu-nj-acoustic-music-in-the-park",
+   "name": "NJ Acoustic Music in the Park (Meetup)",
+   "home": "https://www.meetup.com/nj-acoustic-music-in-the-park",
+   "c": "music",
+   "zip": "08542",
+   "type": "meetup",
+   "group": "nj-acoustic-music-in-the-park"
+  },
+  {
+   "id": "mu-north-jersey-contra-dance",
+   "name": "North Jersey Contra Dance (Meetup)",
+   "home": "https://www.meetup.com/north-jersey-contra-dance",
+   "c": "music",
+   "zip": "07928",
+   "type": "meetup",
+   "group": "north-jersey-contra-dance"
+  },
+  {
+   "id": "mu-east-hanover-contra-dance",
+   "name": "East Hanover Contra Dance (Meetup)",
+   "home": "https://www.meetup.com/East-Hanover-Contra-Dance",
+   "c": "music",
+   "zip": "07936",
+   "type": "meetup",
+   "group": "East-Hanover-Contra-Dance"
+  },
+  {
+   "id": "mu-batona-hiking-club",
+   "name": "Batona Hiking Club (Meetup)",
+   "home": "https://www.meetup.com/Batona-Hiking-Club",
+   "c": "outdoor",
+   "zip": "19103",
+   "type": "meetup",
+   "group": "Batona-Hiking-Club"
+  },
+  {
+   "id": "mu-ieee-princeton-central-jersey-section",
+   "name": "IEEE Princeton Central Jersey Section (Meetup)",
+   "home": "https://www.meetup.com/ieee-princeton-central-jersey-section",
+   "c": "tech",
+   "zip": "08544",
+   "type": "meetup",
+   "group": "ieee-princeton-central-jersey-section"
+  },
+  {
+   "id": "mu-nj-dug",
+   "name": "NJ Drone User Group (Meetup)",
+   "home": "https://www.meetup.com/NJ-DUG",
+   "c": "tech",
+   "zip": null,
+   "type": "meetup",
+   "group": "NJ-DUG"
+  },
+  {
+   "id": "mu-safetythirdracing-fpv-drone-racing",
+   "name": "Safety Third Racing (Meetup)",
+   "home": "https://www.meetup.com/safetythirdracing-fpv-drone-racing",
+   "c": "tech",
+   "zip": "07830",
+   "type": "meetup",
+   "group": "safetythirdracing-fpv-drone-racing"
+  },
+  {
+   "id": "r-newjersey",
+   "name": "r/newjersey",
+   "home": "https://www.reddit.com/r/newjersey",
+   "c": null,
+   "zip": null,
+   "type": "reddit",
+   "sub": "newjersey",
+   "q": "event OR festival OR meetup"
+  },
+  {
+   "id": "r-princeton",
+   "name": "r/princeton",
+   "home": "https://www.reddit.com/r/princeton",
+   "c": null,
+   "zip": null,
+   "type": "reddit",
+   "sub": "princeton",
+   "q": "event OR talk OR meetup"
+  },
+  {
+   "id": "r-philadelphia",
+   "name": "r/philadelphia",
+   "home": "https://www.reddit.com/r/philadelphia",
+   "c": null,
+   "zip": null,
+   "type": "reddit",
+   "sub": "philadelphia",
+   "q": "free event OR festival OR meetup"
+  },
+  {
+   "id": "r-jerseyshore",
+   "name": "r/jerseyshore",
+   "home": "https://www.reddit.com/r/jerseyshore",
+   "c": null,
+   "zip": null,
+   "type": "reddit",
+   "sub": "jerseyshore",
+   "q": "event OR festival"
+  },
+  {
+   "id": "r-newbrunswicknj",
+   "name": "r/NewBrunswickNJ",
+   "home": "https://www.reddit.com/r/NewBrunswickNJ",
+   "c": null,
+   "zip": null,
+   "type": "reddit",
+   "sub": "NewBrunswickNJ",
+   "q": "event OR show"
+  },
+  {
+   "id": "r-urbexnj",
+   "name": "r/urbexnj",
+   "home": "https://www.reddit.com/r/urbexnj",
+   "c": null,
+   "zip": null,
+   "type": "reddit",
+   "sub": "urbexnj",
+   "q": "meetup OR event"
+  },
+  {
+   "id": "m-uacnj-discord",
+   "name": "UACNJ Discord",
+   "home": "https://discord.uacnj.org",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Discord server run by the United Astronomy Clubs of New Jersey."
+  },
+  {
+   "id": "m-disboard-nj",
+   "name": "Discord servers tagged New Jersey (Disboard)",
+   "home": "https://disboard.org/servers/tag/new-jersey",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Public directory of Discord servers; search by tag."
+  },
+  {
+   "id": "m-disboard-philly",
+   "name": "Discord servers tagged Philadelphia (Disboard)",
+   "home": "https://disboard.org/servers/tag/philadelphia",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": ""
+  },
+  {
+   "id": "m-fb-events",
+   "name": "Facebook events search",
+   "home": "https://www.facebook.com/events/search/?q=Pine%20Barrens",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Needs a Facebook login. Change the search words."
+  },
+  {
+   "id": "m-fb-groups",
+   "name": "Facebook groups search",
+   "home": "https://www.facebook.com/search/groups/?q=New%20Jersey%20mushroom",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Needs a Facebook login. Many NJ clubs post events only here."
+  },
+  {
+   "id": "m-ig-deathcafe",
+   "name": "NJ Death Caf\u00e9 on Instagram",
+   "home": "https://www.instagram.com/njdeathcafe/",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Posts the next roaming meeting."
+  },
+  {
+   "id": "m-eventbrite",
+   "name": "Eventbrite search, Central NJ",
+   "home": "https://www.eventbrite.com/d/nj--princeton/science--events/",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Change the town and topic in the address."
+  },
+  {
+   "id": "m-allevents",
+   "name": "AllEvents, Toms River",
+   "home": "https://allevents.in/toms%20river",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Aggregator that copies many Facebook events."
+  },
+  {
+   "id": "m-meetup-search",
+   "name": "Meetup search near Cream Ridge",
+   "home": "https://www.meetup.com/find/?location=us--nj--Cream%20Ridge&source=EVENTS&distance=fiftyMiles",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": ""
+  },
+  {
+   "id": "m-patch",
+   "name": "Patch local calendars",
+   "home": "https://patch.com/new-jersey",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Town-by-town calendars."
+  },
+  {
+   "id": "m-reddit-search",
+   "name": "Reddit search",
+   "home": "https://www.reddit.com/search/?q=new%20jersey%20meetup&t=month",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": ""
+  },
+  {
+   "id": "mindat-nj",
+   "name": "Mindat \u2014 New Jersey mineral localities",
+   "home": "https://www.mindat.org/search.php?search=New+Jersey",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Search for any NJ mine, quarry or town. Each locality page lists its minerals, references and the nearest clubs. Check access and permission before visiting any site."
+  },
+  {
+   "id": "mindat-pa",
+   "name": "Mindat \u2014 Pennsylvania mineral localities",
+   "home": "https://www.mindat.org/search.php?search=Pennsylvania",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Localities in PA."
+  },
+  {
+   "id": "mindat-ny",
+   "name": "Mindat \u2014 New York mineral localities",
+   "home": "https://www.mindat.org/search.php?search=New+York",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Localities in NY."
+  },
+  {
+   "id": "mindat-shows",
+   "name": "Mindat \u2014 mineral shows and events",
+   "home": "https://www.mindat.org/eventlist.php",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Worldwide show calendar; the harvester keeps the ones in this region."
+  },
+  {
+   "id": "efmls",
+   "name": "Eastern Federation of Mineralogical and Lapidary Societies",
+   "home": "https://efmls.org",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Regional federation; member club list and show dates."
+  },
+  {
+   "id": "ganj",
+   "name": "Geological Association of New Jersey",
+   "home": "https://ganj.org",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Annual conference and field trip with published guidebooks."
+  },
+  {
+   "id": "njgws",
+   "name": "NJ Geological and Water Survey",
+   "home": "https://dep.nj.gov/njgws/",
+   "c": null,
+   "zip": null,
+   "type": "manual",
+   "note": "Free geologic maps and reports for NJ."
+  },
+  {
+   "id": "e-flatrock",
+   "name": "Flat Rock Brook Nature Center",
+   "home": "https://www.flatrockbrook.org",
+   "c": "nature",
+   "zip": "07631",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "e-reevesreed",
+   "name": "Reeves-Reed Arboretum",
+   "home": "https://www.reeves-reedarboretum.org",
+   "c": "nature",
+   "zip": "07901",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "e-littoral",
+   "name": "American Littoral Society",
+   "home": "https://www.littoralsociety.org",
+   "c": "nature",
+   "zip": "07732",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "e-essex",
+   "name": "Essex County Environmental Center",
+   "home": "https://essexcountyparks.org",
+   "c": "nature",
+   "zip": "07068",
+   "type": "auto",
+   "enved": true
+  },
+  {
+   "id": "e-trailside",
+   "name": "Trailside Nature & Science Center",
+   "home": "https://ucnj.org/trailside",
+   "c": "nature",
+   "zip": "07092",
+   "type": "auto",
+   "enved": true
+  }
+ ]
+}

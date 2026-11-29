@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Things — me</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-page="me">
+<header>
+  <p class="crumbs"><a href="../">← All things</a></p>
+  <h1>Things: my layer</h1>
+  <p class="sub">Sorted by what I'm working on <span>·</span> weekly pick, layers, goals, deadlines</p>
+</header>
+<nav class="tabs" aria-label="Views"><a href="#week">This week</a><a href="#calendar">Calendar</a><a href="#map">Map</a><a href="#skills">Skills</a><a href="#certs">Certs</a><a href="#layers">Layers</a><a href="#goals">Goals</a><a href="#deadlines">Deadlines</a><a href="#centers">Env-ed centers</a><a href="#saved">Saved</a></nav>
+<main>
+  <section class="filters" id="filters" aria-label="Filters"></section>
+  <section id="v-week" hidden>
+    <h2>This week</h2><p class="note">One pick each from the comfort zone, a stretch, and something social, within the next seven days. Items marked Skip are left out.</p>
+    <button class="btn" id="shuffle">Shuffle picks</button><div id="week"></div>
+  </section>
+  <section id="v-certs" hidden>
+    <h2>Certifications and credentials</h2><div id="certs"></div>
+  </section>
+  <section id="v-skills" hidden>
+    <h2>Skills index</h2><div id="skills"></div>
+  </section>
+  <section id="v-map" hidden>
+    <div class="row" style="margin-bottom:8px"><button class="chip" id="toggleCen" aria-pressed="true"><span class="sq"></span>Environmental education centers</button></div>
+    <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Map of groups, events and centers"></svg>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zre" aria-label="Reset view">⟲</button></div>
+      <div class="legend">dots = things · squares = env-ed centers</div></div>
+    <div id="pick"><p class="note">Tap a pin or square for details.</p></div>
+  </section>
+  <section id="v-layers" hidden><h2>By function layer</h2><p class="note">Socionics ILE stack: the lead and creative functions are the comfort zone, Se is the stretch, Si is what helps, and Fe and Fi cover the two kinds of social setting.</p><div id="layers"></div></section>
+  <section id="v-goals" hidden><h2>By goal</h2><div id="goals"></div></section>
+  <section id="v-deadlines" hidden><h2>Deadlines and start dates</h2><div id="deadlines"></div></section>
+  <section id="v-centers" hidden>
+    <h2>Environmental education centers in New Jersey</h2>
+    <p class="note">Nature and environmental education centers statewide, for programs, volunteering, networking and seasonal jobs. Sorted by county.</p>
+    <div class="row"><select id="cop" aria-label="Operator"><option value="">All operators</option><option>County</option><option>State</option><option>NJ Audubon</option><option>Nonprofit</option><option>Municipal</option></select></div>
+    <h3 style="margin-top:16px">Upcoming events at these centers</h3><p class="note">From the centers' own calendars, collected by the crawler.</p><div class="agenda" id="envev"></div>
+    <h3 style="margin-top:20px">All centers</h3><div class="grid" id="centers"></div>
+    <h3 style="margin-top:20px">Networks for environmental educators</h3><ul class="ways" id="nets"></ul>
+  </section>
+  <section id="v-calendar" hidden>
+    <div class="monthbar"><button class="navbtn" id="prev" aria-label="Previous month">‹</button><h2 id="mtitle"></h2><button class="navbtn" id="next" aria-label="Next month">›</button></div>
+    <div class="row" style="margin-top:8px"><button class="chip" id="specials" aria-pressed="false">One-off events only</button></div>
+    <div class="cal" id="cal"></div><div class="agenda" id="agenda"></div>
+  </section>
+  <section id="v-saved" hidden>
+    <h2>Saved</h2><div id="saved"></div>
+    <details style="margin-top:20px"><summary>Move saved items to another device</summary>
+      <p class="note">Saved items live in this browser only. Copy them here, then paste on the other device and press Load.</p>
+      <textarea id="io" aria-label="Saved items as JSON"></textarea>
+      <div class="row"><button class="btn" id="exp">Copy saved items</button><button class="btn" id="imp">Load pasted items</button><span class="note" id="iomsg"></span></div></details>
+  </section>
+</main>
+<footer><div class="ring">&laquo; <b>myceliation webring</b>: <a href="https://myceliation.github.io/">Decay Atlas</a> | <a href="https://myceliation.github.io/ethno/">Ethno</a> | <a href="https://myceliation.github.io/shows/">Shows</a> | <b>Things</b> &raquo;</div><br>Shares data with the main page. Released under the <a href="../LICENSE">Viral Public License</a>.<span class="upd" id="upd"></span></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

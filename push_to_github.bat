@@ -1,0 +1,87 @@
+@echo off
+setlocal EnableExtensions
+title Push "things" to GitHub
+cd /d "%~dp0"
+set "OWNER=myceliation"
+set "REPO=things"
+set "SITE=https://%OWNER%.github.io/%REPO%/"
+echo.
+echo  Push "things" to github.com/%OWNER%/%REPO%
+echo  Folder: %CD%
+echo  ------------------------------------------------------------
+
+echo [1/7] Checking for git...
+where git >nul 2>nul || (echo   [FAIL] git is not installed. Install it with:  winget install --id Git.Git -e & goto :fail)
+echo   [OK]
+
+echo [2/7] Checking for the GitHub CLI (gh)...
+where gh >nul 2>nul || (echo   [FAIL] gh is not installed. Install it with:  winget install --id GitHub.cli -e   then reopen this window. & goto :fail)
+echo   [OK]
+
+echo [3/7] Checking GitHub sign-in...
+gh auth status >nul 2>nul
+if errorlevel 1 (
+  echo   Not signed in. A browser window will open.
+  gh auth login --hostname github.com --git-protocol https --web || (echo   [FAIL] Sign-in did not finish. & goto :fail)
+)
+gh auth setup-git >nul 2>nul
+echo   [OK]
+
+echo [4/7] Preparing the local repository...
+if exist "setup\crawl.yml" (
+  if not exist ".github\workflows" mkdir ".github\workflows"
+  copy /Y "setup\crawl.yml" ".github\workflows\crawl.yml" >nul
+  copy /Y "setup\links.yml" ".github\workflows\links.yml" >nul
+  echo   [OK] Installed the crawler and link-check workflows from the setup folder.
+)
+if not exist ".git" (
+  git init -b main >nul || (echo   [FAIL] git init failed. & goto :fail)
+)
+git config user.name >nul 2>nul || git config user.name "%OWNER%"
+git config user.email >nul 2>nul || git config user.email "%OWNER%@users.noreply.github.com"
+git add -A
+git diff --cached --quiet
+if errorlevel 1 (
+  git commit -q -m "Update things site" || (echo   [FAIL] Commit failed. & goto :fail)
+  echo   [OK] Changes committed.
+) else (
+  echo   [OK] Nothing new to commit.
+)
+
+echo [5/7] Creating or updating github.com/%OWNER%/%REPO%...
+gh repo view %OWNER%/%REPO% >nul 2>nul
+if errorlevel 1 (
+  gh repo create %OWNER%/%REPO% --public --description "Events, meetups, classes and clubs around New Jersey" --source . --remote origin --push || (echo   [FAIL] Could not create the repository. & goto :fail)
+  echo   [OK] Repository created and pushed.
+) else (
+  git remote get-url origin >nul 2>nul || git remote add origin https://github.com/%OWNER%/%REPO%.git
+  git pull --rebase -q origin main 2>nul
+  git push -u origin main || (echo   [FAIL] Push failed. If the crawler changed files at the same time, run this again. & goto :fail)
+  echo   [OK] Pushed.
+)
+
+echo [6/7] Turning on GitHub Pages (main branch, root folder)...
+gh api -X POST repos/%OWNER%/%REPO%/pages -f "source[branch]=main" -f "source[path]=/" >nul 2>nul
+gh api repos/%OWNER%/%REPO%/pages >nul 2>nul || (echo   [WARN] Pages is not on yet. Turn it on in Settings ^> Pages: branch main, folder /root. & goto :step7)
+echo   [OK] Pages is on. The first build takes a minute or two.
+
+:step7
+echo [7/7] Starting the event crawler and link check...
+gh workflow run crawl.yml -R %OWNER%/%REPO% >nul 2>nul && (echo   [OK] Crawler started. Results appear on the site in a few minutes.) || (echo   [WARN] Could not start the crawler yet. It runs on its own every day, or start it from the Actions tab.)
+gh workflow run links.yml -R %OWNER%/%REPO% >nul 2>nul
+
+echo  ------------------------------------------------------------
+echo  Done.
+echo  Site:     %SITE%
+echo  Personal: %SITE%me/
+echo  Repo:     https://github.com/%OWNER%/%REPO%
+echo.
+pause
+exit /b 0
+
+:fail
+echo  ------------------------------------------------------------
+echo  Stopped. Fix the step marked [FAIL] and run this file again.
+echo.
+pause
+exit /b 1
