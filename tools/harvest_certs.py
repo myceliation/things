@@ -36,7 +36,7 @@ STATES = r"\b(N\.?J\.?|New Jersey|PA|Pennsylvania|NY|New York|DE|Delaware|MD|Mar
 RX_STATE = re.compile(STATES)
 RX_ONLINE = re.compile(r"\b(online|virtual|zoom|livestream|webinar|remote(?:ly)?|hybrid)\b", re.I)
 RX_COURSE = re.compile(r"(certif|course|training|workshop|class\b|exam|licen[cs]|instructor|responder|first aid|cpr|guide|academy|school|seminar|module|program)", re.I)
-RX_JUNK = re.compile(r"^(home|menu|search|log ?in|register|share|print|back|next|previous|skip|donate|cart|subscribe|contact|facebook|twitter|instagram|youtube)\b", re.I)
+RX_JUNK = re.compile(r"^(call|tickets?|check|click|visit|please|see|note|home|menu|search|log ?in|register|share|print|back|next|previous|skip|donate|cart|subscribe|contact|facebook|twitter|instagram|youtube)\b", re.I)
 
 def mkdate(y, m, d):
     try:
@@ -68,7 +68,9 @@ def dates_in(line):
         d2 = int(m.group(4)) if m.group(4) else None
         y = m.group(5)
         if not y:  # a year later in the same phrase ("July 28, 29, and 30, 2026")
-            ly = re.search(r"\b(20\d\d)\b", line[m.end():m.end() + 30])
+            tail = line[m.end():m.end() + 30]
+            nm = re.search(MON, tail, re.I)  # stop at the next month name ("Dec 5; Jan 2, 2027")
+            ly = re.search(r"\b(20\d\d)\b", tail[:nm.start()] if nm else tail)
             y = ly.group(1) if ly else None
         a = mkdate(y, mo, d1) if y else infer_year(mo, d1)
         if not a:
@@ -160,9 +162,14 @@ def harvest_text(src):
             if not (TODAY <= (b or a) and a <= END):
                 continue
             title = link = None
-            for t, l in rec:
+            if src.get("title_link"):  # listing sites: the first outside link names the event or host
+                host = urllib.parse.urlparse(url).netloc
+                for t, l in rec:
+                    if l and urllib.parse.urlparse(l).netloc not in ("", host) and is_title(t):
+                        title, link = t + src.get("suffix", ""), l; break
+            for t, l in ([] if title else rec):
                 if is_title(t) and (not kw or kw.search(t)):
-                    title, link = t, l; break
+                    title, link = t + (src.get("suffix", "") if src.get("title_link") else ""), l; break
             if not title:
                 continue
             if src.get("region") and not (RX_STATE.search(ctx) or RX_ONLINE.search(ctx)):
@@ -208,6 +215,37 @@ def harvest_feed(src):
     return []
 
 AREAS = [(re.compile(rx, re.I), area) for rx, area in CFG["areas"]]
+
+# region check by county: counties.json ids are county FIPS codes; the first two digits give the state
+FIPS_ST = {"34": "NJ", "42": "PA", "36": "NY", "10": "DE", "24": "MD", "09": "CT"}
+STNAME = {"new jersey": "NJ", "pennsylvania": "PA", "new york": "NY", "delaware": "DE", "maryland": "MD", "connecticut": "CT"}
+try:
+    REGION = {(FIPS_ST.get(f["id"][:2]), f["properties"]["name"].lower()) for f in json.loads((ROOT / "data/counties.json").read_text())["c"]["features"]}
+except Exception:
+    REGION = set()
+RX_TOWN = re.compile(r"([A-Z][A-Za-z.' -]{1,40}?)\s*(?:\([^)]*\))?,\s*(NJ|PA|NY|DE|MD|CT|New Jersey|Pennsylvania|New York|Delaware|Maryland|Connecticut)\b")
+def town_zip(text):
+    try:
+        import zipcodes
+    except ImportError:
+        return None
+    for m in RX_TOWN.finditer(text or ""):
+        city, st = m.group(1).strip(), STNAME.get(m.group(2).lower(), m.group(2))
+        for c in (city, city.replace("Twp", "").replace("Township", "").strip(), city.split(" (")[0]):
+            try:
+                hit = zipcodes.filter_by(city=c, state=st)
+            except Exception:
+                hit = []
+            if hit:
+                return hit[0]["zip_code"]
+    return None
+def in_region(it):
+    if it.get("online"):
+        return True
+    st, co = it.get("st"), (it.get("co") or "").lower().replace(" county", "").strip()
+    if co:
+        return (st, co) in REGION
+    return st == "NJ" or it.get("st_hint") == "NJ"
 def area_for(text, default):
     for rx, a in AREAS:
         if rx.search(text):
@@ -221,11 +259,24 @@ def main():
         try:
             its = harvest_feed(src) if src["type"] == "feed" else harvest_text(src)
             st.update(ok=True, count=len(its))
+            kept = []
             for it in its:
-                loc = place(it.pop("zip")) or place(src.get("zip"))
+                z = it.pop("zip") or (town_zip(it.get("loc", "") + " " + it["n"]) if CFG.get("region_counties") else None)
+                hint = it.pop("st", None)
+                loc = place(z) or place(src.get("zip"))
+                if CFG.get("region_counties"):
+                    probe = dict(loc, online=it.get("online"), st_hint=(STNAME.get((hint or "").lower(), hint) if hint else None))
+                    if not loc and src.get("zip") is None and not in_region(probe):
+                        continue
+                    if loc and not in_region(probe):
+                        continue
+                kept.append(it)
+                if hint and not loc.get("st"):
+                    it["st"] = STNAME.get(hint.lower(), hint)
                 it.update(src=src["name"], sid=src["id"], cg=area_for(it["n"], src.get("cg", "Other courses and credentials")) if AREAS or src.get("cg") else None, **loc)
                 it["id"] = "c" + hashlib.md5((src["id"] + it["n"] + it["d"]).encode()).hexdigest()[:10]
                 allitems.append(it)
+            st["count"] = len(kept)
         except Exception as e:
             st["error"] = f"{type(e).__name__}: {str(e)[:140]}"
         status[src["id"]] = st

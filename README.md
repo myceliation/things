@@ -62,6 +62,16 @@ Each source is either `feed` (an iCal, WordPress Events Calendar or Localist fee
 
 The same script runs a second time with `data/earth-sources.json` (`python tools/harvest_certs.py data/earth-sources.json`). It reads the Mindat show list, the Rock & Gem and XpoPress state show calendars, and the event pages of the Franklin and Sterling Hill museums, Edelman Fossil Park, the Rutgers Geology Museum, the Monmouth Museum, the University of Delaware Mineralogical Museum and the regional paleontology and archaeology societies. It writes `data/earth-feed.json` and `data/earth-status.json`; the page lists the results under "Rocks, fossils & digs". To add a source, edit `tools/make_earth_sources.py` and run it, or edit the JSON file.
 
+### Library book sales and flea markets
+
+A third run of the same script uses `data/market-sources.json` (built by `tools/make_market_sources.py`). It reads the BookSaleFinder pages for New Jersey, Pennsylvania and Delaware, the FleaMapKet event list and the New Jersey Punk Rock Flea Market site, and writes `data/market-feed.json` and `data/market-status.json`. Sales outside the site's counties are dropped: the script looks up the town's ZIP code and county, and keeps an item only if that county is in `data/counties.json`. Estate sales, auctions and yard sales are not scraped; the site links to the services that list them (EstateSales.NET, EstateSales.org, AuctionZip, HiBid, gsalr).
+
+## Trail map
+
+`tools/trails.py` builds `data/trails.json` from OpenStreetMap: hiking, horse, mountain-bike and paddling route relations, bike routes that are trails rather than roads, and named paths and bridleways that are not part of a route. One trail mapped as separate hiking, bike and horse routes over the same ground is kept once, with the other uses listed. Geometry is simplified to about 25 m and stored as delta-encoded integers. The map's Trails button loads the file only when it is turned on.
+
+The workflow `.github/workflows/trails.yml` (installed from `setup/trails.yml`) runs the script on the 3rd of each month, whenever `tools/trails.py` changes, and on demand from the Actions tab. A full download takes from several minutes to over an hour, depending on how busy the public Overpass servers are; `--cache FOLDER` saves each answer so a stopped run can resume. Trail data © OpenStreetMap contributors, under the Open Database License.
+
 ## Skills index
 
 `data/skills.json` lists 170 skills in 18 families (crafts, trades, field skills, sciences and other pursuits). It draws on Wikipedia's Outline of crafts and the Heritage Crafts Red List of Endangered Crafts; `rl: true` marks Red List crafts. Each skill has `kw`, lowercase text fragments. The page tags every entry, including crawled feed events, by matching these against its name, description and notes; entries can also carry an explicit `sk` list. The Skills tab shows how many listings each skill has and lists the skills with none, which are the gaps to search for next.

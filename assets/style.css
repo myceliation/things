@@ -132,3 +132,6 @@ footer{border-top:1px solid var(--line);padding-top:10px;font-size:12px;text-ali
 .ring a{margin:0 4px}
 .ring b{font-family:Georgia,serif}
 .upd{display:block;margin-top:4px}
+
+.trrow{margin-bottom:8px;gap:8px;align-items:center;flex-wrap:wrap}.trrow input{flex:1 1 14em;min-height:40px;padding:0 8px}
+#trleg span{font-weight:700}

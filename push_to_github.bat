@@ -32,7 +32,8 @@ if exist "setup\crawl.yml" (
   if not exist ".github\workflows" mkdir ".github\workflows"
   copy /Y "setup\crawl.yml" ".github\workflows\crawl.yml" >nul
   copy /Y "setup\links.yml" ".github\workflows\links.yml" >nul
-  echo   [OK] Installed the crawler and link-check workflows from the setup folder.
+  if exist "setup\trails.yml" copy /Y "setup\trails.yml" ".github\workflows\trails.yml" >nul
+  echo   [OK] Installed the crawler, trail-map and link-check workflows from the setup folder.
 )
 if not exist ".git" (
   git init -b main >nul || (echo   [FAIL] git init failed. & goto :fail)

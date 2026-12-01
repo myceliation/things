@@ -23,6 +23,6 @@ add("spa", "Society for Pennsylvania Archaeology events", "text", kw=r"meeting|a
 add("dvps", "Delaware Valley Paleontological Society meetings", "text", zip="08051", kw=r"meeting|program|fair|trip|fossil", urls=["https://sites.google.com/site/dvpspaleo/home/monthly-meetings"])
 add("nyps", "New York Paleontological Society", "text", zip="10024", kw=r"meeting|trip|fossil|lecture", urls=["https://www.nyps.org"])
 json.dump({"note": "Sources for rocks, minerals, fossils, digs and amateur archaeology. Run: python tools/harvest_certs.py data/earth-sources.json. "
-           "Same source format as cert-sources.json.", "out": "earth-feed.json", "status": "earth-status.json", "areas": [], "sources": S},
+           "Same source format as cert-sources.json.", "out": "earth-feed.json", "status": "earth-status.json", "region_counties": True, "areas": [], "sources": S},
           open(__import__("pathlib").Path(__file__).resolve().parent.parent / "data/earth-sources.json", "w"), indent=1)
 print(len(S), "earth sources")

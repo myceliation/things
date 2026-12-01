@@ -23,12 +23,15 @@ jobs:
       - name: Harvest mineral shows, fossil digs and archaeology events
         run: python tools/harvest_certs.py data/earth-sources.json
         continue-on-error: true
+      - name: Harvest library book sales and flea-market events
+        run: python tools/harvest_certs.py data/market-sources.json
+        continue-on-error: true
       - name: Commit results
         run: |
           git config user.name "crawler"
           git config user.email "actions@users.noreply.github.com"
           git add data/events.json data/mentions.json data/sources-status.json
-          git add data/certs-feed.json data/certs-status.json data/earth-feed.json data/earth-status.json 2>/dev/null || true
+          git add data/certs-feed.json data/certs-status.json data/earth-feed.json data/earth-status.json data/market-feed.json data/market-status.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Update crawled events"
           git pull --rebase
           git push

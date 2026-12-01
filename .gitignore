@@ -1,0 +1,4 @@
+.trail-cache/
+tools/_sample_*
+__pycache__/
+_offline/

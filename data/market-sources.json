@@ -1,0 +1,73 @@
+{
+ "note": "Library book sales and flea-market events. Same format as cert-sources.json.",
+ "out": "market-feed.json",
+ "status": "market-status.json",
+ "region_counties": true,
+ "areas": [],
+ "sources": [
+  {
+   "id": "bsf-nj",
+   "name": "BookSaleFinder \u2014 New Jersey",
+   "type": "text",
+   "region": true,
+   "title_link": true,
+   "suffix": " \u2014 book sale",
+   "urls": [
+    "https://www.booksalefinder.com/NJ.html"
+   ]
+  },
+  {
+   "id": "bsf-pa",
+   "name": "BookSaleFinder \u2014 Pennsylvania",
+   "type": "text",
+   "region": true,
+   "title_link": true,
+   "suffix": " \u2014 book sale",
+   "urls": [
+    "https://www.booksalefinder.com/PA.html"
+   ]
+  },
+  {
+   "id": "bsf-ny",
+   "name": "BookSaleFinder \u2014 New York",
+   "type": "text",
+   "region": true,
+   "title_link": true,
+   "suffix": " \u2014 book sale",
+   "urls": [
+    "https://www.booksalefinder.com/NY.html"
+   ]
+  },
+  {
+   "id": "bsf-de",
+   "name": "BookSaleFinder \u2014 Delaware",
+   "type": "text",
+   "region": true,
+   "title_link": true,
+   "suffix": " \u2014 book sale",
+   "urls": [
+    "https://www.booksalefinder.com/DE.html"
+   ]
+  },
+  {
+   "id": "fleamapket",
+   "name": "FleaMapKet \u2014 flea market events",
+   "type": "text",
+   "region": true,
+   "kw": "flea|market|bazaar|swap|vintage|antique|show",
+   "urls": [
+    "https://www.fleamapket.com/events/"
+   ]
+  },
+  {
+   "id": "njprfm",
+   "name": "New Jersey Punk Rock Flea Market",
+   "type": "text",
+   "zip": "08611",
+   "kw": "flea|market|fling|expo|holiday",
+   "urls": [
+    "https://www.punkmarket.com"
+   ]
+  }
+ ]
+}

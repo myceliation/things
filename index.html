@@ -24,10 +24,11 @@
     <h2>Skills index</h2><div id="skills"></div>
   </section>
   <section id="v-map" hidden>
+    <div class="row trrow"><button class="chip" id="toggleTr" aria-pressed="false">Trails</button><input type="search" id="trq" list="trlist" placeholder="Find a trail by name" aria-label="Find a trail by name" hidden><datalist id="trlist"></datalist><span class="note" id="trnote"></span></div>
     <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Map of groups and events"></svg>
       <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zre" aria-label="Reset view">⟲</button></div>
-      <div class="legend">dots = things · darker = NJ</div></div>
-    <div id="pick"><p class="note">Tap a pin for details. Pins sit at the ZIP code's center, not the exact building.</p></div>
+      <div class="legend">dots = things · darker = NJ<span id="trleg"></span></div></div>
+    <div id="pick"><p class="note">Tap a pin or trail for details. Pins sit at the ZIP code's center, not the exact building.</p></div>
   </section>
   <section id="v-list" hidden>
     <div class="row"><label for="sort" class="note">Sort</label><select id="sort"><option value="soon">Soonest first</option><option value="kind">By type</option><option value="cat">By topic</option><option value="name">A to Z</option></select></div>

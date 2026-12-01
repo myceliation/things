@@ -2083,6 +2083,246 @@
    "type": "auto"
   },
   {
+   "id": "t-englishtown-auction-sales-flea-market",
+   "name": "Englishtown Auction Sales (flea market)",
+   "home": "https://www.englishtownauction.com",
+   "c": "shops",
+   "zip": "07726",
+   "type": "auto"
+  },
+  {
+   "id": "t-golden-nugget-antique-flea-market",
+   "name": "Golden Nugget Antique Flea Market",
+   "home": "https://www.gnflea.com",
+   "c": "shops",
+   "zip": "08530",
+   "type": "auto"
+  },
+  {
+   "id": "t-collingwood-auction-flea-market",
+   "name": "Collingwood Auction & Flea Market",
+   "home": "https://www.collingwoodfleamarket.com",
+   "c": "shops",
+   "zip": "07727",
+   "type": "auto"
+  },
+  {
+   "id": "t-columbus-farmers-market",
+   "name": "Columbus Farmers Market",
+   "home": "https://www.columbusfarmersmarket.com",
+   "c": "shops",
+   "zip": "08022",
+   "type": "auto"
+  },
+  {
+   "id": "t-berlin-farmers-market",
+   "name": "Berlin Farmers Market",
+   "home": "https://www.berlinfarmersmarket.com",
+   "c": "shops",
+   "zip": "08009",
+   "type": "auto"
+  },
+  {
+   "id": "t-cowtown-farmers-market",
+   "name": "Cowtown Farmers Market",
+   "home": "https://www.cowtownfarmersmarket.com",
+   "c": "shops",
+   "zip": "08098",
+   "type": "auto"
+  },
+  {
+   "id": "t-rice-s-market",
+   "name": "Rice's Market",
+   "home": "https://www.ricesmarket.com",
+   "c": "shops",
+   "zip": "18938",
+   "type": "auto"
+  },
+  {
+   "id": "t-chelsea-flea",
+   "name": "Chelsea Flea",
+   "home": "https://brooklynflea.com",
+   "c": "shops",
+   "zip": "10001",
+   "type": "auto"
+  },
+  {
+   "id": "t-grand-bazaar-nyc",
+   "name": "Grand Bazaar NYC",
+   "home": "https://grandbazaarnyc.org",
+   "c": "shops",
+   "zip": "10024",
+   "type": "auto"
+  },
+  {
+   "id": "t-new-jersey-punk-rock-flea-market",
+   "name": "New Jersey Punk Rock Flea Market",
+   "home": "https://www.punkmarket.com",
+   "c": "shops",
+   "zip": "08611",
+   "type": "auto"
+  },
+  {
+   "id": "t-habitat-for-humanity-restores",
+   "name": "Habitat for Humanity ReStores",
+   "home": "https://www.habitat.org",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-goodwill-nynj-stores-northern-nj",
+   "name": "Goodwill NYNJ stores (northern NJ)",
+   "home": "https://goodwillnynj.org/goodwill-stores",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-savers-and-2nd-ave-thrift-stores",
+   "name": "Savers and 2nd Ave thrift stores",
+   "home": "https://stores.savers.com/nj",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-salvation-army-family-stores",
+   "name": "Salvation Army Family Stores",
+   "home": "https://satruck.org",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-buy-nothing-and-freecycle-groups",
+   "name": "Buy Nothing and Freecycle groups",
+   "home": "https://www.freecycle.org",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-estate-sales-estatesales-net-and-estates",
+   "name": "Estate sales (EstateSales.NET and EstateSales.org)",
+   "home": "https://www.estatesales.net",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-public-auctions-auctionzip-and-hibid",
+   "name": "Public auctions (AuctionZip and HiBid)",
+   "home": "https://www.auctionzip.com",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-yard-and-garage-sales-gsalr",
+   "name": "Yard and garage sales (gsalr)",
+   "home": "https://gsalr.com",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-friends-of-the-library-book-sales",
+   "name": "Friends of the Library book sales",
+   "home": "https://www.booksalefinder.com",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-east-brunswick-friends-bargain-book-and-",
+   "name": "East Brunswick Friends Bargain Book and Media Sale",
+   "home": "https://ebpl.org/friends/friends-bargain-book-and-media-sale",
+   "c": "shops",
+   "zip": "08816",
+   "type": "auto"
+  },
+  {
+   "id": "t-independent-bookstore-day",
+   "name": "Independent Bookstore Day",
+   "home": "https://www.indiebound.org",
+   "c": "shops",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "t-montclair-book-center",
+   "name": "Montclair Book Center",
+   "home": "https://www.montclairbookcenter.com",
+   "c": "shops",
+   "zip": "07042",
+   "type": "auto"
+  },
+  {
+   "id": "t-labyrinth-books",
+   "name": "Labyrinth Books",
+   "home": "https://www.labyrinthbooks.com",
+   "c": "shops",
+   "zip": "08542",
+   "type": "auto"
+  },
+  {
+   "id": "t-word-bookstore",
+   "name": "WORD Bookstore",
+   "home": "https://www.wordbookstores.com",
+   "c": "shops",
+   "zip": "07302",
+   "type": "auto"
+  },
+  {
+   "id": "t-kinokuniya-new-jersey",
+   "name": "Kinokuniya New Jersey",
+   "home": "https://usa.kinokuniya.com",
+   "c": "shops",
+   "zip": "07020",
+   "type": "auto"
+  },
+  {
+   "id": "t-doylestown-bookshop-and-lahaska-bookshop",
+   "name": "Doylestown Bookshop and Lahaska Bookshop",
+   "home": "https://www.doylestownbookshop.com",
+   "c": "shops",
+   "zip": "18901",
+   "type": "auto"
+  },
+  {
+   "id": "t-farley-s-bookshop",
+   "name": "Farley's Bookshop",
+   "home": "https://www.farleysbookshop.com",
+   "c": "shops",
+   "zip": "18938",
+   "type": "auto"
+  },
+  {
+   "id": "t-baldwin-s-book-barn",
+   "name": "Baldwin's Book Barn",
+   "home": "https://www.bookbarn.com",
+   "c": "shops",
+   "zip": "19382",
+   "type": "auto"
+  },
+  {
+   "id": "t-bindlestiff-books",
+   "name": "Bindlestiff Books",
+   "home": "https://www.bindlestiffbooks.com",
+   "c": "shops",
+   "zip": "19143",
+   "type": "auto"
+  },
+  {
+   "id": "t-strand-book-store",
+   "name": "Strand Book Store",
+   "home": "https://www.strandbooks.com",
+   "c": "shops",
+   "zip": "10003",
+   "type": "auto"
+  },
+  {
    "id": "c-bayshore-center-at-bivalve",
    "name": "Bayshore Center at Bivalve",
    "home": "https://bayshorecenter.org",

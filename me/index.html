@@ -30,9 +30,10 @@
   </section>
   <section id="v-map" hidden>
     <div class="row" style="margin-bottom:8px"><button class="chip" id="toggleCen" aria-pressed="true"><span class="sq"></span>Environmental education centers</button></div>
+    <div class="row trrow"><button class="chip" id="toggleTr" aria-pressed="false">Trails</button><input type="search" id="trq" list="trlist" placeholder="Find a trail by name" aria-label="Find a trail by name" hidden><datalist id="trlist"></datalist><span class="note" id="trnote"></span></div>
     <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Map of groups, events and centers"></svg>
       <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zre" aria-label="Reset view">⟲</button></div>
-      <div class="legend">dots = things · squares = env-ed centers</div></div>
+      <div class="legend">dots = things · squares = env-ed centers<span id="trleg"></span></div></div>
     <div id="pick"><p class="note">Tap a pin or square for details.</p></div>
   </section>
   <section id="v-layers" hidden><h2>By function layer</h2><p class="note">Socionics ILE stack: the lead and creative functions are the comfort zone, Se is the stretch, Si is what helps, and Fe and Fi cover the two kinds of social setting.</p><div id="layers"></div></section>
