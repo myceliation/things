@@ -1,0 +1,40 @@
+name: Build places, trails and notable places
+on:
+  schedule:
+    - cron: "17 5 * * *"   # daily 05:17 UTC: fetch the next batch of one-degree squares from OpenStreetMap
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Minutes to spend fetching squares"
+        default: "50"
+permissions:
+  contents: write
+concurrency: places
+jobs:
+  places:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Places and trails from OpenStreetMap (next squares)
+        run: python tools/places.py --minutes ${{ github.event.inputs.minutes || '50' }}
+        continue-on-error: true
+      - name: Notable, odd and deep-time places from Wikidata (1st of the month, or by hand)
+        run: |
+          if [ "$(date -u +%d)" = "01" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ ! -f data/notable-weird.json ]; then python tools/notable.py; fi
+        continue-on-error: true
+      - name: What employers ask for (1st of the month)
+        run: |
+          if [ "$(date -u +%d)" = "01" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python tools/cert_demand.py; fi
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name "crawler"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/cells data/notable-*.json data/cert-demand.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -q -m "Update places and trails"
+          git pull --rebase
+          git push

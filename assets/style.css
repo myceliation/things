@@ -135,3 +135,36 @@ footer{border-top:1px solid var(--line);padding-top:10px;font-size:12px;text-ali
 
 .trrow{margin-bottom:8px;gap:8px;align-items:center;flex-wrap:wrap}.trrow input{flex:1 1 14em;min-height:40px;padding:0 8px}
 #trleg span{font-weight:700}
+
+/* ---------- Leaflet map, fan-out, layers (Dec 2026) ---------- */
+#lmap{position:absolute;inset:0;z-index:1;background:var(--card)}
+.fig .zoom{z-index:1000}
+.leaflet-container{font:inherit}
+.stack{display:grid;place-items:center;font:700 11px/1 Verdana,Geneva,sans-serif;color:#fff;background:#222;border:2px solid #fff;border-radius:50%;box-shadow:0 1px 3px rgba(0,0,0,.4);margin:-16px 0 0 4px}
+.cen{background:var(--bg);border:3px solid var(--acc);box-sizing:border-box}
+.nring{width:9px;height:9px;border-radius:50%;border:2.5px solid;display:inline-block;flex:none}
+.spider{position:absolute;inset:0;z-index:900;pointer-events:none}
+.spider svg.strings{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.spider path{fill:none;stroke-width:2.4;stroke-linecap:round;filter:drop-shadow(0 0 1.5px rgba(255,255,255,.9))}
+.sp-ring{position:absolute;inset:0}
+.sp-ring .pill{position:absolute}
+.sp-col{position:absolute;width:220px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:5px;padding:2px;pointer-events:auto;scrollbar-width:thin}
+.pill{pointer-events:auto;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:6px;align-items:center;max-width:210px;text-align:left;font:inherit;font-size:13px;line-height:1.25;
+ padding:5px 9px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.25);will-change:transform;transform-origin:center}
+.pill .dot{grid-row:span 2}
+.pill .pn{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill .ps{font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill.on{outline:3px solid #ff3d00;outline-offset:0}
+.wxchip{font:11px/1.35 Verdana,Geneva,sans-serif;background:color-mix(in srgb,var(--bg) 88%,transparent);color:var(--ink);border:1px solid var(--line);padding:3px 5px;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.wxl{display:block;margin-top:4px}.wxd{display:block}.wxd.on{font-weight:700}.wxd.bad{color:var(--new,#c0392b)}
+#layerbox{margin-bottom:8px}#lbox{border:1px solid var(--line);padding:2px 12px}
+@media(max-width:600px){.sp-col{width:180px}.pill{max-width:175px}}
+.tiles{filter:saturate(.55) contrast(.92) brightness(1.04)}.tiles-dark{filter:invert(1) hue-rotate(180deg) saturate(.4) brightness(.85) contrast(.9)}
+.leaflet-control-attribution{font-size:10px!important;line-height:1.3}
+table.dem{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0 10px}table.dem th,table.dem td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}table.dem th{background:var(--head,var(--card))}
+
+/* Get moving tab */
+.tw{overflow-x:auto}
+table.move td{vertical-align:top}
+table.move td.num{text-align:right;white-space:nowrap}
+table.move td .note{margin:.2em 0 0}

@@ -3,7 +3,7 @@ const PAGE=document.body.dataset.page, ROOT=PAGE==="me"?"../":"./";
 const CATS={nature:["Nature & field science","#2e7d32"],earth:["Rocks, fossils & digs","#a0522d"],history:["History, collecting & decay","#607d8b"],
 art:["Art: painting, drawing, sculpture","#d81b60"],craft:["Craft & trades","#ef6c00"],music:["Music & dance","#1e88e5"],words:["Writing, language & ideas","#c49000"],
 games:["Games","#e53935"],tech:["Tech, radio & making","#3949ab"],talks:["Talks, astronomy & science nights","#00897b"],weird:["Weird, death & esoteric","#8e24aa"],
-outdoor:["Outdoors & fitness","#7cb342"],volunteer:["Volunteer & stewardship","#00acc1"],homestead:["Bees, homestead & food","#ff8f00"],skills:["Courses & credentials","#5d4037"],shops:["Books, thrift & flea markets","#546e7a"]};
+outdoor:["Outdoors & fitness","#7cb342"],social:["Social: cafés, leagues, people your age","#f06292"],volunteer:["Volunteer & stewardship","#00acc1"],homestead:["Bees, homestead & food","#ff8f00"],skills:["Courses & credentials","#5d4037"],shops:["Books, thrift & flea markets","#546e7a"],food:["Food: notable, old and extreme","#c62828"]};
 const KINDS={club:"Club or society",meetup:"Meetup, jam or open session",class:"Class or course",workshop:"Workshop",talk:"Talk or lecture series",
 event:"Event night",place:"Shop, museum or site",market:"Market or sale",festival:"Festival, fair, show or conference",volunteer:"Volunteer program",credential:"Credential or certificate",freeday:"Free or pay-what-you-wish day"};
 const TIERS=["free","under $20","$20–$99","$100+","unknown"],CADS=["weekly","twice monthly","monthly","annual","dated","self-paced","ongoing"];
@@ -12,18 +12,20 @@ const ST={v:["confirmed","b-v"],a:["active",""],k:["listed",""],u:["uncertain","
 const MARKS=["","want","going","been","skip"],MLAB={"":"＋ Save",want:"Want",going:"Going",been:"Been",skip:"Skip"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
-const WSTART="2026-11-28",REND="2027-06-30";
-let SK=null,SKRX=[],SKN={};
-let E=[],OCC=[],G=null,TAGS={},CEN={centers:[],networks:[]},LINKS={},SRC={sources:[]},SSTAT={},MENT=[],FEEDBUILT="",sel=null;
+const _iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const WSTART=(()=>{const d=new Date();d.setDate(d.getDate()-60);return _iso(d)})(),REND=(()=>{const d=new Date();d.setFullYear(d.getFullYear()+1);return _iso(d)})(); // rolling: 60 days back, one year ahead
+const WHEN={upcoming:"Upcoming and ongoing",today:"Today",d4:"Next 4 days",week:"Next 7 days",month:"Next 30 days",q:"Next 90 days",past:"Already happened",any:"Any time, past included"};
+let SK=null,SKRX=[],SKN={},CDEM=null,CDEM_ME=null;
+let OCCBY={},E=[],OCC=[],G=null,TAGS={},CEN={centers:[],networks:[]},LINKS={},SRC={sources:[]},SSTAT={},MENT=[],FEEDBUILT="",sel=null;
 const mk=e=>String(e.xid||e.id);
 const st={q:"",drive:999,area:"",base:0,free:false,unc:false,cats:new Set(Object.keys(CATS)),kinds:new Set(Object.keys(KINDS)),tier:"",cad:"",fmt:"",phys:"",
-  spec:false,mine:false,skill:"",feeds:true,centers:PAGE==="me",month:null,day:null,seed:1};
+  spec:false,mine:false,skill:"",feeds:true,campus:true,centers:PAGE==="me",month:null,day:null,seed:1,when:"upcoming"};
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let marks=load("things.marks",{});
-{const f=load("things.f."+PAGE,null);if(f){Object.assign(st,{drive:999,area:f.area??"",base:f.base??0,free:!!f.free,unc:!!f.unc,tier:f.tier??"",cad:f.cad??"",fmt:f.fmt??"",phys:f.phys??""});
+{const f=load("things.f."+PAGE,null);if(f){Object.assign(st,{drive:999,area:f.area??"",base:f.base??0,free:!!f.free,unc:!!f.unc,tier:f.tier??"",cad:f.cad??"",fmt:f.fmt??"",phys:f.phys??"",when:WHEN[f.when]?f.when:"upcoming"});
   if(f.cats)st.cats=new Set(f.cats);if(f.kinds)st.kinds=new Set(f.kinds);}}
-const saveF=()=>save("things.f."+PAGE,{drive:st.drive,area:st.area,base:st.base,free:st.free,unc:st.unc,tier:st.tier,cad:st.cad,fmt:st.fmt,phys:st.phys,cats:[...st.cats],kinds:[...st.kinds]});
+const saveF=()=>save("things.f."+PAGE,{when:st.when,drive:st.drive,area:st.area,base:st.base,free:st.free,unc:st.unc,tier:st.tier,cad:st.cad,fmt:st.fmt,phys:st.phys,cats:[...st.cats],kinds:[...st.kinds]});
 const todayISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
 const addDays=(s,n)=>{const d=new Date(s+"T12:00");d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
 const fmtT=t=>{let [h,m]=t.split(":").map(Number);const ap=h>=12?"PM":"AM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`};
@@ -44,7 +46,14 @@ function expand(e){
 }
 let NXT=null;const nextD=e=>{if(!NXT){NXT={};const t=todayISO();for(const o of OCC)if((o.d2||o.d)>=t&&(!NXT[o.e]||o.d<NXT[o.e]))NXT[o.e]=o.d}return NXT[e.id]||"9999"};
 const mins=o=>null,dmin=e=>null,fromL=()=>"";
-function pass(e,ig){
+function inWhen(e){
+  if(st.when==="any")return true;const o=OCCBY[e.id],t=todayISO();
+  if(!o||!o.length)return st.when==="upcoming";
+  const [a,b]={upcoming:[t,"9999"],today:[t,t],d4:[t,addDays(t,3)],week:[t,addDays(t,6)],month:[t,addDays(t,29)],q:[t,addDays(t,89)],past:["0000",addDays(t,-1)]}[st.when];
+  return st.when==="past"?o.some(x=>x.d<=b)&&!o.some(x=>(x.d2||x.d)>=t):o.some(x=>(x.d2||x.d)>=a&&x.d<=b);
+}
+function pass(e,ig,noWhen){
+  if(noWhen!==true&&!inWhen(e))return false;
   if(ig!==true&&st.skill&&!(e.sk||[]).includes(st.skill))return false;
   if(!st.cats.has(e.c)||!st.kinds.has(e.k))return false;
   if(st.free&&!(e.f>0))return false; if(st.unc&&e.s==="u")return false;
@@ -52,7 +61,7 @@ function pass(e,ig){
   if(st.area==="none"&&e.st)return false; if(st.area&&st.area!=="none"&&e.st!==st.area)return false;
   if(st.tier&&e.tier!==st.tier)return false; if(st.cad&&e.cad!==st.cad)return false; if(st.fmt&&e.fmt!==st.fmt)return false; if(st.phys&&e.phys!==st.phys)return false;
   if(st.mine&&!marks[mk(e)])return false;
-  if(e.crawled&&!st.feeds)return false;
+  if(e.crawled&&!st.feeds)return false; if(e.campus&&!st.campus)return false;
   const q=st.q.trim().toLowerCase();
   if(q&&!(e.n+" "+e.t+" "+e.w+" "+e.note+" "+CATS[e.c][0]+" "+KINDS[e.k]+" "+(e.co||"")).toLowerCase().includes(q))return false;
   return true;
@@ -66,7 +75,7 @@ function card(e,extra=""){
   ${e.cost?`<div class="freeline">Cost: ${esc(e.cost)}</div>`:""}
   ${e.free?`<div class="freeline"><b>Free or cheaper:</b> ${esc(e.free)}</div>`:""}
   ${e.note?`<div class="note" style="margin-top:6px">${esc(e.note)}</div>`:""}
-  <div class="tags"><span class="tag ${s[1]}">${s[0]}${e.crawled?": "+esc(e.src):""}</span><span class="tag">${esc(c[0])}</span><span class="tag">${esc(e.cad)}</span><span class="tag">${esc(e.fmt)}</span><span class="tag">${esc(e.tier)}</span><span class="tag">effort: ${esc(e.phys)}</span><span class="tag">${esc(e.commit)}</span>${e.u&&LINKS[e.u]&&!LINKS[e.u].ok?`<span class="tag b-u">link failed ${esc(LINKS[e.u].checked)}</span>`:""}</div>
+  <div class="tags"><span class="tag ${s[1]}">${s[0]}${e.crawled?": "+esc(e.src):""}</span>${e.campus?`<span class="tag">campus event: check that it is open to visitors</span>`:""}<span class="tag">${esc(c[0])}</span><span class="tag">${esc(e.cad)}</span><span class="tag">${esc(e.fmt)}</span><span class="tag">${esc(e.tier)}</span><span class="tag">effort: ${esc(e.phys)}</span><span class="tag">${esc(e.commit)}</span>${e.u&&LINKS[e.u]&&!LINKS[e.u].ok?`<span class="tag b-u">link failed ${esc(LINKS[e.u].checked)}</span>`:""}</div>
   ${extra}
   ${e.u?`<div style="margin-top:8px"><a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.u.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a></div>`:""}</article>`;
 }
@@ -82,11 +91,11 @@ function nextFor(e){const t=todayISO();const n=OCC.filter(o=>o.e===e.id&&(o.d2||
 function opt(v,l,cur){return `<option value="${esc(v)}"${v===cur?" selected":""}>${esc(l)}</option>`}
 function renderFilters(){
   const act=(Object.keys(CATS).length-st.cats.size?1:0)+(Object.keys(KINDS).length-st.kinds.size?1:0)+[st.free,st.unc,st.mine,st.area,st.tier,st.cad,st.fmt,st.phys,st.base].filter(Boolean).length;
-  $("filters").innerHTML=`<div class="row"><input id="q" type="search" placeholder="Search names, towns, topics" aria-label="Search" value="${esc(st.q)}"></div>${st.skill?`<div class="row"><button class="chip" id="skClear" aria-pressed="true">Skill: ${esc(SKN[st.skill]||st.skill)} ✕</button></div>`:""}
+  $("filters").innerHTML=`<div class="row"><input id="q" type="search" placeholder="Search names, towns, topics" aria-label="Search" value="${esc(st.q)}"><select id="when" aria-label="When">${Object.entries(WHEN).map(([v,l])=>opt(v,l,st.when)).join("")}</select></div>${st.skill?`<div class="row"><button class="chip" id="skClear" aria-pressed="true">Skill: ${esc(SKN[st.skill]||st.skill)} ✕</button></div>`:""}
   <details id="fbox"><summary>Filters${act?` <span class="count">(${act} set)</span>`:""}</summary><div class="filters" style="margin-top:4px"><div class="row">
 </div>
   <div class="row"><button class="chip" id="freeOnly" aria-pressed="${st.free}">Free or cheap only</button><button class="chip" id="hideUnc" aria-pressed="${st.unc}">Hide uncertain</button>
-  <button class="chip" id="feedsOn" aria-pressed="${st.feeds}">Include feed events</button>${PAGE==="me"?`<button class="chip" id="mineOnly" aria-pressed="${st.mine}">Saved only</button>`:""}</div>
+  <button class="chip" id="feedsOn" aria-pressed="${st.feeds}">Include feed events</button><button class="chip" id="campusOn" aria-pressed="${st.campus}">Include campus events</button>${PAGE==="me"?`<button class="chip" id="mineOnly" aria-pressed="${st.mine}">Saved only</button>`:""}</div>
   <details><summary>Topics <span class="count">(${st.cats.size} of ${Object.keys(CATS).length})</span></summary>
    <div class="row" style="margin:6px 0"><button class="chip" data-all="cats">All</button><button class="chip" data-none="cats">None</button></div>
    <div class="row">${Object.entries(CATS).map(([k,v])=>`<button class="chip" data-cat="${k}" aria-pressed="${st.cats.has(k)}"><span class="dot" style="background:${v[1]}"></span>${esc(v[0])}</button>`).join("")}</div></details>
@@ -101,7 +110,7 @@ function renderFilters(){
    <select id="phys" aria-label="Physical effort">${[["","Any effort"],["low","Low effort"],["moderate","Moderate effort"],["high","High effort"]].map(([v,l])=>opt(v,l,st.phys)).join("")}</select>
   </div></details></div></details><div class="count" id="count"></div>`;
 }
-document.addEventListener("input",ev=>{const id=ev.target.id;if(!["q","base","drive","area","tier","cad","fmt","phys"].includes(id))return;
+document.addEventListener("input",ev=>{const id=ev.target.id;if(!["q","base","drive","area","tier","cad","fmt","phys","when"].includes(id))return;
   const v=ev.target.value;if(id==="q")st.q=v;else if(id==="base"||id==="drive")st[id]=+v;else st[id]=v;saveF();renderAll(id!=="q");});
 document.addEventListener("click",ev=>{
   const t=ev.target.closest("button");if(!t)return;
@@ -113,90 +122,279 @@ document.addEventListener("click",ev=>{
   else if(t.dataset.kind){const k=t.dataset.kind;st.kinds.has(k)?st.kinds.delete(k):st.kinds.add(k);}
   else if(t.dataset.all){st[t.dataset.all]=new Set(Object.keys(t.dataset.all==="cats"?CATS:KINDS));}
   else if(t.dataset.none){st[t.dataset.none]=new Set();}
-  else if(t.id==="freeOnly")st.free=!st.free; else if(t.id==="hideUnc")st.unc=!st.unc; else if(t.id==="mineOnly")st.mine=!st.mine; else if(t.id==="feedsOn")st.feeds=!st.feeds;
+  else if(t.id==="freeOnly")st.free=!st.free; else if(t.id==="hideUnc")st.unc=!st.unc; else if(t.id==="mineOnly")st.mine=!st.mine; else if(t.id==="feedsOn")st.feeds=!st.feeds; else if(t.id==="campusOn")st.campus=!st.campus;
   else return;
   saveF();const open=[...document.querySelectorAll("#filters details")].map(d=>d.open);renderFilters();document.querySelectorAll("#filters details").forEach((d,i)=>d.open=open[i]);renderAll(true);
 });
 
-/* ---------- map ---------- */
-let svg,gMap,gPts,gCen,gTr,zoom,proj,k=1,lastW=0,TR=null,trSel=null;
+/* ---------- map: Leaflet, North America. Things from the lists, places and trails from OpenStreetMap cells,
+   notable places from Wikidata. Tapping where several pins overlap fans them out on elastic strings. ---------- */
+const PLC={park:["Parks and preserves","#3f8f3a","out"],trailhead:["Trailheads","#6b8e23","out"],climb:["Climbing","#c17900","out"],gym:["Gyms and fitness","#8d6e63","out"],
+ sport:["Sports: rinks, archery, fencing, disc golf, rowing","#00897b","out"],paddle:["Boat and paddle launches","#0277bd","out"],camp:["Campgrounds","#558b2f","out"],
+ view:["Viewpoints, waterfalls, caves, springs","#00796b","out"],garden:["Gardens","#7cb342","out"],geo:["Outcrops and fossil sites","#a0522d","earth"],arch:["Archaeological sites","#795548","earth"],
+ museum:["Museums and galleries","#6a1b9a","see"],zoo:["Zoos and aquariums","#2e7d32","see"],sight:["Attractions","#8e24aa","see"],obs:["Observatories and planetariums","#283593","see"],
+ cafe:["Cafés","#a1887f","nook"],catcafe:["Cat, board-game and book cafés","#d81b60","nook"],lib:["Libraries","#1565c0","nook"],archive:["Archives","#37474f","nook"],
+ seed:["Seed banks, seed and tool libraries","#827717","nook"],bookcase:["Little free libraries","#90a4ae","nook"],hack:["Hackerspaces and makerspaces","#3949ab","nook"],comm:["Community and arts centres","#ef6c00","nook"],
+ books:["Bookshops","#546e7a","shop"],thrift:["Thrift, charity and antique shops","#78909c","shop"],hobby:["Game, comic, record and hobby shops","#e53935","shop"],coop:["Co-ops","#f9a825","shop"],market:["Markets","#ff8f00","shop"]};
+const PGRP={out:"Outdoors, sport and fitness",earth:"Rocks and archaeology",see:"Day visits",nook:"Cafés, libraries and other nooks",shop:"Shops and markets"};
+const NOT={weird:["Odd and unusual places","#6a1b9a"],found:["Atlas Obscura, Roadside America, Weird NJ (from the grabber)","#ad1457"],gone:["Ghost towns and drive-in theaters","#78909c"],deep:["Deep time: craters, caves, stones, mounds","#5d4037"],repo:["Archives, collections, seed banks, observatories","#263238"],food:["Notable food places (with a Wikipedia article)","#c62828"]};
+const PZ=9,TZ=10,HIT=16,NA=[45,-96,3];
+const PL_DEF=PAGE==="me"?["park","trailhead","climb","view","geo","arch","museum","sight","obs","catcafe","lib","archive","seed","hack","books","thrift","hobby","coop","market","comm","camp","paddle","sport","garden","zoo"]:Object.keys(PLC).filter(k=>k!=="bookcase");
+st.pl=new Set(load("things.pl."+PAGE,PL_DEF));st.nt=new Set(load("things.nt."+PAGE,PAGE==="me"?["weird","found","deep","repo","food"]:["weird","found","deep"]));
+st.trails=load("things.trails2",true);st.wx=false;
+let MAP=null,RND=null,LY={},CIDX=null,CELLS={},CLOAD={},CLY={},NOTD={},SP=null,WX={},WXP={},HL=null;
+const saveLayers=()=>{save("things.pl."+PAGE,[...st.pl]);save("things.nt."+PAGE,[...st.nt]);save("things.trails2",st.trails)};
+
 function initMap(){
-  const fig=$("fig");if(!fig||!G||fig.clientWidth===0)return;lastW=fig.clientWidth;
-  svg=d3.select("#svg");svg.selectAll("*").remove();gMap=svg.append("g");
-  const W=fig.clientWidth,H=fig.clientHeight;proj=d3.geoMercator().fitExtent([[12,12],[W-12,H-12]],G.c);const path=d3.geoPath(proj);
-  const fill={0:"var(--nj)",1:"var(--r1)",2:"var(--r2)"};
-  gMap.append("g").selectAll("path").data(G.c.features).join("path").attr("d",path).attr("fill",d=>fill[d.properties.ring]).attr("stroke","var(--edge)").attr("stroke-width",.6).attr("vector-effect","non-scaling-stroke");
-  gMap.append("path").datum(G.s).attr("d",path).attr("fill","none").attr("stroke","var(--mute)").attr("stroke-width",1.6).attr("vector-effect","non-scaling-stroke");
-  gTr=gMap.append("g").attr("class","trails");gCen=gMap.append("g");gPts=gMap.append("g");
-  zoom=d3.zoom().scaleExtent([1,40]).on("zoom",ev=>{k=ev.transform.k;gMap.attr("transform",ev.transform);sizeMarks();});
-  svg.call(zoom);
-  $("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);$("zout").onclick=()=>svg.transition().call(zoom.scaleBy,1/1.8);
-  $("zre").onclick=()=>svg.transition().call(zoom.transform,d3.zoomIdentity);
-  const h=proj([-74.55,40.15]);svg.call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(1.8).translate(-h[0],-h[1]));
-  renderMap();drawTrails();
-}
-function sizeMarks(){if(!gMap)return;const s=Math.sqrt(k);gPts.selectAll("circle").attr("r",d=>(d.id===sel?8:5.5)/s).attr("stroke-width",1.2/s);
-  gCen.selectAll("rect").attr("width",9/s).attr("height",9/s).attr("x",d=>proj([d.lon,d.lat])[0]-4.5/s).attr("y",d=>proj([d.lon,d.lat])[1]-4.5/s).attr("stroke-width",2/s);}
-function renderMap(){
-  if(!svg)return;
-  const jit=e=>{const a=(e.id*137.5)%360*Math.PI/180,r=(e.id%5)*0.006;return [e.lon+Math.cos(a)*r,e.lat+Math.sin(a)*r]};
-  const P=E.filter(e=>e.lat!=null&&pass(e));
-  gPts.selectAll("circle").data(P,d=>d.id).join("circle").attr("cx",d=>proj(jit(d))[0]).attr("cy",d=>proj(jit(d))[1])
-    .attr("fill",d=>CATS[d.c][1]).attr("stroke","var(--bg)").style("cursor","pointer")
-    .on("click",(ev,d)=>{sel=d.id;$("pick").innerHTML=card(d,nextFor(d));sizeMarks();});
-  const C=st.centers?CEN.centers.filter(c=>st.drive>=999||(mins(c)??0)<=st.drive):[];
-  gCen.selectAll("rect").data(C,d=>d.n).join("rect").attr("fill","var(--bg)").attr("stroke","var(--acc)").style("cursor","pointer")
-    .on("click",(ev,d)=>{$("pick").innerHTML=centerCard(d);});
-  sizeMarks();
+  const box=$("lmap");if(!box||MAP||box.clientWidth===0)return;
+  MAP=L.map(box,{preferCanvas:true,zoomControl:false,minZoom:2,worldCopyJump:true});RND=L.canvas({padding:.4,tolerance:4});
+  const dark=matchMedia("(prefers-color-scheme: dark)").matches;
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,className:dark?"tiles-dark":"tiles",
+    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (map, places and trails, ODbL) · notable places: <a href="https://www.wikidata.org/">Wikidata</a>'}).addTo(MAP);
+  for(const k of ["cov","trails","places","notable","things","stacks","centers","wx","hl"])LY[k]=L.layerGroup().addTo(MAP);
+  const v=load("things.view."+PAGE,null);v?MAP.setView([v[0],v[1]],v[2]):MAP.setView([NA[0],NA[1]],NA[2]);
+  MAP.on("movestart zoomstart",()=>closeSpider(true));
+  MAP.on("moveend",()=>{const c=MAP.getCenter();save("things.view."+PAGE,[+c.lat.toFixed(4),+c.lng.toFixed(4),MAP.getZoom()]);loadCells();if(st.wx)loadWxGrid();});
+  MAP.on("click",onMapClick);
+  MAP.on("zoomend",()=>{const r=notR();LY.notable.eachLayer(l=>l.setRadius&&l.setRadius(r))});
+  $("zin").onclick=()=>MAP.zoomIn();$("zout").onclick=()=>MAP.zoomOut();$("zre").onclick=()=>MAP.setView([NA[0],NA[1]],NA[2]);
+  $("zme").onclick=()=>navigator.geolocation?.getCurrentPosition(p=>MAP.setView([p.coords.latitude,p.coords.longitude],11),()=>{$("mapnote").textContent="Location not available."},{maximumAge:6e5,timeout:8000});
+  window.thingsMap=MAP;renderLayerPanel();renderMap();opt2("data/cells/index.json").then(j=>{CIDX=j||{cells:{},q:1e4};loadCells()});loadNotable();
 }
 
-/* ---------- trails (OpenStreetMap, built monthly by tools/trails.py) ---------- */
+/* things (curated + crawled) and env-ed centers */
+const thingPts=()=>E.filter(e=>e.lat!=null&&e.fmt!=="online"&&pass(e)); // online courses have no real place; they stay in the List
+function renderMap(){
+  if(!MAP)return;closeSpider(true);LY.things.clearLayers();LY.stacks.clearLayers();LY.centers.clearLayers();
+  const P=thingPts(),grp={};
+  for(const e of P){const k=e.lat.toFixed(4)+","+e.lon.toFixed(4);(grp[k]=grp[k]||[]).push(e)}
+  for(const L_ of Object.values(grp)){const e=L_[0];
+    L.circleMarker([e.lat,e.lon],{renderer:RND,radius:6,color:"#fff",weight:1.4,fillColor:CATS[e.c][1],fillOpacity:.95,interactive:false}).addTo(LY.things);
+    if(L_.length>1)L.marker([e.lat,e.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stack",html:String(L_.length),iconSize:[22,22]})}).addTo(LY.stacks);}
+  if(st.centers)for(const c of CEN.centers)if(c.lat!=null)L.marker([c.lat,c.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"cen",iconSize:[12,12]})}).addTo(LY.centers);
+  const onl=E.filter(e=>e.fmt==="online"&&pass(e)).length;
+  $("mapnote").textContent=`${P.length} listed things on the map${st.when!=="any"?" ("+WHEN[st.when].toLowerCase()+")":""}.${onl?` ${onl} online courses and events are in the List, not on the map.`:""}`;
+}
+
+/* OpenStreetMap cells: places and trails, loaded for the part of the map in view */
+function cellsInView(){const b=MAP.getBounds(),o=[];for(let a=Math.floor(b.getSouth());a<=Math.floor(b.getNorth());a++)for(let w=Math.floor(b.getWest());w<=Math.floor(b.getEast());w++)o.push(a+"_"+w);return o}
+function decodeCell(j){const q=(CIDX&&CIDX.q)||1e4;j.t=(j.t||[]).map(f=>({...f,lines:f.g.map(a=>{let x=0,y=0;const p=[];for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];p.push([y/q,x/q])}return p})}));j.p=j.p||[];return j}
+async function loadCells(){
+  if(!MAP||!CIDX)return;const z=MAP.getZoom(),anyPl=st.pl.size>0||st.trails;
+  LY.cov.clearLayers();
+  if(z<PZ){for(const k in CLY)detachCell(k);
+    if(anyPl){for(const [k,v] of Object.entries(CIDX.cells)){if(!(v[1]||v[2]))continue;const [a,w]=k.split("_").map(Number);
+      L.rectangle([[a,w],[a+1,w+1]],{renderer:RND,weight:0,fillColor:"#3f8f3a",fillOpacity:Math.min(.35,.05+Math.log10(1+v[1]+v[2])/12),interactive:false}).addTo(LY.cov)}}
+    const n=Object.values(CIDX.cells).filter(v=>v[1]||v[2]).length;
+    $("plnote").textContent=n?`Zoom in to see places and trails. Shaded squares have them (${n} one-degree squares so far; the robot adds more each day).`:"Places and trails appear here once the robot has fetched the first squares.";return}
+  const vis=cellsInView().filter(k=>CIDX.cells[k]&&(CIDX.cells[k][1]||CIDX.cells[k][2]));
+  for(const k in CLY)if(!vis.includes(k))detachCell(k);
+  if(vis.length>16){$("plnote").textContent="Zoom in a little more to load places.";return}
+  $("plnote").textContent=vis.some(k=>!CELLS[k])?"Loading places…":"";
+  await Promise.all(vis.map(k=>CLOAD[k]||(CLOAD[k]=fetch(ROOT+"data/cells/"+k+".json").then(r=>r.ok?r.json():{}).then(j=>{CELLS[k]=decodeCell(j)}).catch(()=>{CELLS[k]={p:[],t:[]}}))));
+  if(MAP.getZoom()<PZ)return;
+  for(const k of cellsInView())if(CELLS[k])attachCell(k);
+  const np=vis.reduce((s,k)=>s+(CELLS[k]?CELLS[k].p.filter(p=>st.pl.has(p[0])).length:0),0);
+  $("plnote").textContent=`${np.toLocaleString()} places in the squares in view${MAP.getZoom()<TZ&&st.trails?"; zoom in once more for trails":""}.`;
+}
+function attachCell(k){
+  const z=MAP.getZoom();if(!CLY[k]){const c=CELLS[k],pg=L.layerGroup(),tg=L.layerGroup();
+    for(const p of c.p)if(st.pl.has(p[0]))L.circleMarker([p[1],p[2]],{renderer:RND,radius:4.2,stroke:true,color:"#fff",weight:.8,fillColor:PLC[p[0]][1],fillOpacity:.9,interactive:false}).addTo(pg);
+    if(st.trails)for(const f of c.t)L.polyline(f.lines,{renderer:RND,color:TRK[f.t][1],weight:f.r?2.4:1.6,opacity:.85,dashArray:f.t==="path"?"4 3":null,interactive:false}).addTo(tg);
+    CLY[k]={pg,tg,on:false,ton:false}}
+  const l=CLY[k];if(!l.on){l.pg.addTo(LY.places);l.on=true}
+  if(z>=TZ&&!l.ton){l.tg.addTo(LY.trails);l.ton=true}else if(z<TZ&&l.ton){LY.trails.removeLayer(l.tg);l.ton=false}
+}
+function detachCell(k){const l=CLY[k];if(!l)return;if(l.on)LY.places.removeLayer(l.pg);if(l.ton)LY.trails.removeLayer(l.tg);l.on=l.ton=false}
+function rebuildCells(){for(const k in CLY)detachCell(k);CLY={};loadCells()}
+
+/* Wikidata layers */
+const notR=()=>MAP&&MAP.getZoom()<5?2.6:MAP&&MAP.getZoom()<8?3.6:4.8;
+async function loadNotable(){
+  LY.notable.clearLayers();
+  for(const g of Object.keys(NOT)){if(!st.nt.has(g))continue;
+    if(!NOTD[g])NOTD[g]=await opt2(`data/notable-${g}.json`)||{items:[]};
+    for(const it of NOTD[g].items)L.circleMarker([it[1],it[2]],{renderer:RND,radius:notR(),color:NOT[g][1],weight:2,fillColor:"#fff",fillOpacity:.9,interactive:false}).addTo(LY.notable);}
+}
+
+/* tap: one item opens its card; several within reach fan out */
+function itemsNear(cp){
+  const out=[],b=MAP.getBounds().pad(.05),d=ll=>MAP.latLngToContainerPoint(ll).distanceTo(cp);
+  const add=(k,o,ll,col,n,sub)=>{const x=d(ll);if(x<=HIT)out.push({k,o,ll,col,n,sub,d:x})};
+  for(const e of thingPts())if(b.contains([e.lat,e.lon]))add("t",e,[e.lat,e.lon],CATS[e.c][1],e.n,KINDS[e.k]);
+  if(st.centers)for(const c of CEN.centers)if(c.lat!=null)add("c",c,[c.lat,c.lon],"var(--acc)",c.n,"Environmental education center");
+  if(MAP.getZoom()>=PZ)for(const k of cellsInView()){const c=CELLS[k];if(!c||!CLY[k]?.on)continue;for(const p of c.p)if(st.pl.has(p[0]))add("p",p,[p[1],p[2]],PLC[p[0]][1],p[3],PLC[p[0]][0])}
+  for(const g of st.nt)for(const it of (NOTD[g]?.items||[]))if(b.contains([it[1],it[2]]))add("n",{g,it},[it[1],it[2]],NOT[g][1],it[3],it[0]+(it[6]?", since "+it[6]:""));
+  return out.sort((a,b)=>a.d-b.d);
+}
+function nearestTrail(cp){
+  if(!st.trails||MAP.getZoom()<TZ)return null;let best=null,bd=9;
+  for(const k of cellsInView()){const c=CELLS[k];if(!c)continue;
+    for(const f of c.t)for(const ln of f.lines){let pp=null;for(const ll of ln){const p=MAP.latLngToContainerPoint(ll);
+      if(pp){const dx=p.x-pp.x,dy=p.y-pp.y,L2=dx*dx+dy*dy||1,t=Math.max(0,Math.min(1,((cp.x-pp.x)*dx+(cp.y-pp.y)*dy)/L2)),dd=Math.hypot(pp.x+t*dx-cp.x,pp.y+t*dy-cp.y);if(dd<bd){bd=dd;best=f}}pp=p}}}
+  return best;
+}
+function onMapClick(ev){
+  if(SP){closeSpider();return}
+  const near=itemsNear(ev.containerPoint);
+  if(!near.length){const t=nearestTrail(ev.containerPoint);if(t){highlight(t.lines,true);$("pick").innerHTML=trailCard(t)}return}
+  if(near.length===1){showItem(near[0]);return}
+  openSpider(near);
+}
+function highlight(ll,line){LY.hl.clearLayers();if(!ll)return;
+  if(line)L.polyline(ll,{renderer:RND,color:"#ff3d00",weight:5,opacity:.9,interactive:false}).addTo(LY.hl);
+  else L.circleMarker(ll,{renderer:RND,radius:11,color:"#ff3d00",weight:3,fill:false,interactive:false}).addTo(LY.hl);}
+function showItem(it){
+  highlight(it.ll);
+  if(it.k==="t"){sel=it.o.id;$("pick").innerHTML=card(it.o,nextFor(it.o)+effortLine(EFF_T(it.o),it.ll,it.o))}
+  else if(it.k==="c")$("pick").innerHTML=centerCard(it.o);
+  else if(it.k==="p")$("pick").innerHTML=placeCard(it.o);
+  else $("pick").innerHTML=notableCard(it.o.g,it.o.it);
+  fillWx();
+}
+
+/* the fan-out ("spider"): pills fly out on springs; strings tie each pill to its true spot */
+function openSpider(items){
+  closeSpider(true);const fig=$("fig"),W=fig.clientWidth,H=fig.clientHeight,n=items.length;
+  const pts=items.map(it=>MAP.latLngToContainerPoint(it.ll)),ax=pts.reduce((s,p)=>s+p.x,0)/n,ay=pts.reduce((s,p)=>s+p.y,0)/n;
+  const box=document.createElement("div");box.className="spider";
+  const NS="http://www.w3.org/2000/svg",sv=document.createElementNS(NS,"svg");sv.setAttribute("class","strings");box.appendChild(sv);
+  const ring=n<=8,col=document.createElement("div");col.className=ring?"sp-ring":"sp-col";box.appendChild(col);
+  if(!ring){const right=ax<W/2;const cw=W<=600?186:226;col.style.cssText=`${right?"left":"right"}:${right?Math.max(8,Math.min(ax+48,W-cw-64)):Math.max(8,Math.min(W-ax+48,W-cw-8))}px;top:10px;max-height:${H-20}px`}
+  const P=items.map((it,i)=>{
+    const b=document.createElement("button");b.className="pill";b.type="button";
+    b.innerHTML=`<span class="dot" style="background:${it.col}"></span><span class="pn">${esc(it.n)}</span><span class="ps">${esc(it.sub||"")}</span>`;
+    col.appendChild(b);b.onclick=e=>{e.stopPropagation();col.querySelectorAll(".pill").forEach(x=>x.classList.remove("on"));b.classList.add("on");showItem(it)};
+    const s=document.createElementNS(NS,"path");s.setAttribute("stroke",it.col);sv.appendChild(s);
+    const dot=document.createElementNS(NS,"circle");dot.setAttribute("r","3.5");dot.setAttribute("fill",it.col);sv.appendChild(dot);
+    return {it,b,s,dot,p:pts[i],x:0,y:0,vx:0,vy:0,delay:i*(ring?28:14)};});
+  fig.appendChild(box);
+  if(ring){const r=Math.max(74,30+n*12);P.forEach((q,i)=>{const a=-Math.PI/2+i/n*2*Math.PI,bw=q.b.offsetWidth,bh=q.b.offsetHeight;
+    let l=ax+Math.cos(a)*r-(Math.cos(a)<-.3?bw:Math.cos(a)>.3?0:bw/2),t=ay+Math.sin(a)*r-bh/2;
+    l=Math.max(6,Math.min(W-bw-6,l));t=Math.max(6,Math.min(H-bh-6,t));q.b.style.left=l+"px";q.b.style.top=t+"px"})}
+  const fr=fig.getBoundingClientRect();
+  for(const q of P){const r=q.b.getBoundingClientRect();q.x=ax-(r.left-fr.left+r.width/2);q.y=ay-(r.top-fr.top+r.height/2);q.b.style.transform=`translate(${q.x}px,${q.y}px) scale(.3)`}
+  const K=210,C=15;let last=performance.now(),t0=last,settled=false;
+  SP={box,P,raf:0,closing:false};
+  const step=now=>{const dt=Math.min(.033,(now-last)/1000);last=now;let moving=false;const cr=ring?null:col.getBoundingClientRect();
+    for(const q of P){const live=now-t0>=q.delay;
+      if(live&&!settled){const tx=SP.closing?q.cx:0,ty=SP.closing?q.cy:0;q.vx+=(-K*(q.x-tx)-C*q.vx)*dt;q.vy+=(-K*(q.y-ty)-C*q.vy)*dt;q.x+=q.vx*dt;q.y+=q.vy*dt;
+        if(Math.abs(q.x-tx)+Math.abs(q.y-ty)+Math.abs(q.vx)+Math.abs(q.vy)>.4)moving=true;}
+      else if(!live)moving=true;
+      const sc=live?Math.min(1,.3+.7*Math.min(1,(now-t0-q.delay)/180)):.3;
+      q.b.style.transform=`translate(${q.x.toFixed(1)}px,${q.y.toFixed(1)}px) scale(${sc.toFixed(2)})`;
+      const r=q.b.getBoundingClientRect(),cx=r.left-fr.left+r.width/2,cy=r.top-fr.top+r.height/2;
+      const ex=Math.abs(cx-q.p.x)>r.width/2?(cx>q.p.x?r.left-fr.left:r.right-fr.left):cx,ey=ex===cx?(cy>q.p.y?r.top-fr.top:r.bottom-fr.top):cy;
+      const mx=(ex+q.p.x)/2,my=(ey+q.p.y)/2,len=Math.hypot(ex-q.p.x,ey-q.p.y)||1,nx=-(ey-q.p.y)/len,ny=(ex-q.p.x)/len;
+      const sag=Math.max(-40,Math.min(40,(q.vx*nx+q.vy*ny)*-.06))+len*.06;
+      q.s.setAttribute("d",`M${q.p.x.toFixed(1)},${q.p.y.toFixed(1)}Q${(mx+nx*sag).toFixed(1)},${(my+ny*sag+len*.04).toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`);
+      q.dot.setAttribute("cx",q.p.x.toFixed(1));q.dot.setAttribute("cy",q.p.y.toFixed(1));
+      q.s.style.opacity=cr&&(r.bottom<cr.top+4||r.top>cr.bottom-4)?"0":"";}
+    if(SP&&SP.closing&&!moving){box.remove();SP=null;return}
+    if(!moving&&!SP.closing){settled=true}
+    if(SP)SP.raf=requestAnimationFrame(step);};
+  col.addEventListener("scroll",()=>{settled=false;last=performance.now()},{passive:true});
+  SP.raf=requestAnimationFrame(step);
+  SP.wake=()=>{settled=false;last=performance.now()};
+}
+function closeSpider(now){
+  if(!SP)return;
+  if(now){cancelAnimationFrame(SP.raf);SP.box.remove();SP=null;return}
+  SP.closing=true;const fr=$("fig").getBoundingClientRect();
+  for(const q of SP.P){const r=q.b.getBoundingClientRect();q.cx=q.x+(q.p.x-(r.left-fr.left+r.width/2));q.cy=q.y+(q.p.y-(r.top-fr.top+r.height/2));q.b.style.opacity=".0";q.b.style.transition="opacity .25s"}
+  SP.wake();setTimeout(()=>{if(SP&&SP.closing){cancelAnimationFrame(SP.raf);SP.box.remove();SP=null}},420);
+}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSpider()});
+
+/* cards for places, notable places and trails */
 const TRK={hike:["Hiking trail","#b0412e"],bike:["Bike trail","#1565c0"],horse:["Horse trail","#795548"],paddle:["Water trail","#0277bd"],path:["Named path","#6d6d6d"]};
-st.trails=(()=>{try{return localStorage.getItem("things.trails")==="1"}catch(e){return false}})();
-function trMi(km){return (km*0.621371).toFixed(km<16?1:0)}
-async function loadTrails(){
-  if(TR)return TR;
-  $("trnote").textContent="Loading trails…";
-  try{const d=await fetch(ROOT+"data/trails.json").then(r=>{if(!r.ok)throw 0;return r.json()});
-    const q=d.q||1e4;
-    TR=d.f.map((f,i)=>({...f,i,lines:f.g.map(a=>{let x=0,y=0;const p=[];for(let j=0;j<a.length;j+=2){x+=a[j];y+=a[j+1];p.push([x/q,y/q])}return p})}));
-    TR.built=d.built;$("trnote").textContent=`${TR.length.toLocaleString()} trails · OpenStreetMap, ${d.built}`;
-    const names=[...new Set(TR.map(f=>f.n))].sort((a,b)=>a.localeCompare(b));$("trlist").innerHTML=names.map(n=>`<option value="${esc(n)}">`).join("");
-  }catch(e){TR=[];$("trnote").textContent="Trail map not built yet; it is added by the next monthly run."}
-  return TR;
-}
-function trPath(f){return f.lines.map(l=>"M"+l.map(p=>proj(p).map(v=>v.toFixed(1)).join(",")).join("L")).join("")}
-async function drawTrails(){
-  if(!gTr)return;
-  if($("toggleTr"))$("toggleTr").setAttribute("aria-pressed",st.trails);
-  if($("trq"))$("trq").hidden=!st.trails;
-  if(!st.trails){gTr.selectAll("*").remove();if($("trleg"))$("trleg").textContent="";if($("trnote"))$("trnote").textContent="";return}
-  const T=await loadTrails();if(!st.trails||!T.length)return;
-  if($("trleg"))$("trleg").innerHTML=" · "+Object.entries(TRK).map(([k,v])=>`<span style="color:${v[1]}">━</span> ${v[0].toLowerCase()}`).join(" ");
-  gTr.selectAll("g").data(T,d=>d.i).join(enter=>{const g=enter.append("g").style("cursor","pointer").on("click",(ev,d)=>{ev.stopPropagation();trSel=d.i;$("pick").innerHTML=trailCard(d);styleTrails()});
-      g.append("path").attr("class","trv").attr("fill","none").attr("vector-effect","non-scaling-stroke").attr("stroke-linecap","round").attr("d",trPath);
-      g.append("path").attr("class","trh").attr("fill","none").attr("stroke","transparent").attr("stroke-width",10).attr("vector-effect","non-scaling-stroke").attr("d",trPath);
-      g.append("title").text(d=>d.n);return g});
-  styleTrails();
-}
-function styleTrails(){gTr.selectAll("path.trv").attr("stroke",d=>d.i===trSel?"var(--new)":TRK[d.t][1]).attr("stroke-width",d=>d.i===trSel?3.5:(d.r?1.8:1.1))
-  .attr("stroke-dasharray",d=>d.t==="path"?"3 2":null).attr("opacity",d=>d.i===trSel?1:.85)}
-function trailCard(f){
-  const osm=f.r?`https://www.openstreetmap.org/relation/${f.r}`:`https://www.openstreetmap.org/way/${f.w}`;
+const osmUrl=id=>`https://www.openstreetmap.org/${{n:"node",w:"way",r:"relation"}[id[0]]}/${id.slice(1)}`;
+const hostOf=u=>esc(String(u).replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"").slice(0,60));
+function placeCard(p){const [c,la,lo,n,id,x={}]=p,web=x.w&&!/^https?:/.test(x.w)?"https://"+x.w:x.w;
+  return `<div class="card"><h3><span class="dot" style="background:${PLC[c][1]}"></span> ${esc(n)}</h3><p class="meta">${esc(PLC[c][0])}${x.s?" · "+esc(x.s.replace(/;/g,", ").replace(/_/g," ")):""}${x.o?" · run by "+esc(x.o):""}</p>
+  ${x.h?`<p class="meta">Hours (as mapped): ${esc(x.h)}</p>`:""}${x.f?`<p class="meta">Fee: ${esc(x.f)}</p>`:""}
+  ${effortLine(EFF_P[c],[la,lo])}
+  <p class="meta">${web?`<a href="${esc(web)}" target="_blank" rel="noopener">${hostOf(web)}</a> · `:""}<a href="${osmUrl(id)}" target="_blank" rel="noopener">OpenStreetMap</a></p>
+  <p class="note">From OpenStreetMap. Hours and details are what volunteers mapped; check before going.</p></div>`}
+function notableCard(g,it){const [cls,la,lo,n,q,art,yr,d]=it;
+  if(g==="found")return `<div class="card"><h3><span class="dot" style="background:${NOT[g][1]}"></span> ${esc(n)}</h3><p class="meta">${esc(cls)}${art?" · "+esc(art):""}</p><p class="meta"><a href="${esc(q)}" target="_blank" rel="noopener">Read about it on ${esc(cls)}</a></p><p class="note">Collected by the Things Grabber. Places without exact coordinates sit at their town's center.</p></div>`;
+  return `<div class="card"><h3><span class="dot" style="background:${NOT[g][1]}"></span> ${esc(n)}</h3><p class="meta">${esc(cls)}${yr?` · since ${yr}`:""}</p>${d?`<p>${esc(d)}</p>`:""}
+  ${g==="deep"?effortLine(3.5,[la,lo]):""}
+  <p class="meta">${art?`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(art.replace(/ /g,"_"))}" target="_blank" rel="noopener">Wikipedia</a> · `:""}<a href="https://www.wikidata.org/wiki/${q}" target="_blank" rel="noopener">Wikidata</a> · <a href="https://www.atlasobscura.com/search?q=${encodeURIComponent(n)}" target="_blank" rel="noopener">Atlas Obscura</a></p>
+  <p class="note">${esc(NOT[g][0])}. Some entries (drive-ins, ghost towns) may be long gone; that is part of the point.</p></div>`}
+function trailCard(f){const u=f.r?`https://www.openstreetmap.org/relation/${f.r}`:`https://www.openstreetmap.org/way/${f.w}`;
   const wm=f.r?` · <a href="https://${f.t==="bike"?"cycling":f.t==="horse"?"riding":"hiking"}.waymarkedtrails.org/#route?id=${f.r}" target="_blank" rel="noopener">Waymarked Trails</a>`:"";
-  return `<div class="card"><h3>${esc(f.n)}</h3><p class="meta">${esc(TRK[f.t][0])}${f.also?` · also mapped as ${f.also.map(a=>TRK[a][0].toLowerCase()).join(" and ")}`:""}${f.c?` · blaze or color: ${esc(f.c)}`:""} · about ${f.km} km (${trMi(f.km)} mi) mapped</p>
-  ${f.o?`<p class="meta">Managed by ${esc(f.o)}</p>`:""}${f.d?`<p>${esc(f.d)}</p>`:""}
-  <p class="meta"><a href="${osm}" target="_blank" rel="noopener">OpenStreetMap</a>${wm} · <a href="#" data-trzoom="${f.i}">Zoom to trail</a></p>
-  <p class="note">Mapped length is what volunteers have drawn in OpenStreetMap; check the land manager for closures and permits.</p></div>`}
-function zoomToTrail(f){const P=f.lines.flat().map(p=>proj(p)),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]);
-  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),fig=$("fig"),W=fig.clientWidth,H=fig.clientHeight;
-  const sc=Math.max(1,Math.min(40,.85/Math.max((x1-x0)/W,(y1-y0)/H,1e-6)));
-  svg.transition().duration(600).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(sc).translate(-(x0+x1)/2,-(y0+y1)/2));}
-document.addEventListener("click",ev=>{
-  if(ev.target.id==="toggleTr"){st.trails=!st.trails;try{localStorage.setItem("things.trails",st.trails?"1":"0")}catch(e){}drawTrails();return}
-  const z=ev.target.closest&&ev.target.closest("[data-trzoom]");if(z&&TR){ev.preventDefault();zoomToTrail(TR[+z.dataset.trzoom]);}});
-document.addEventListener("change",ev=>{if(ev.target.id!=="trq"||!TR)return;const v=ev.target.value.trim().toLowerCase();if(!v)return;
-  const hits=TR.filter(f=>f.n.toLowerCase()===v);if(!hits.length)return;const f=hits.sort((a,b)=>b.km-a.km)[0];trSel=f.i;styleTrails();$("pick").innerHTML=trailCard(f)+(hits.length>1?`<p class="note">${hits.length} trails share this name; showing the longest. Tap others on the map.</p>`:"");zoomToTrail(f);});
+  return `<div class="card"><h3>${esc(f.n)}</h3><p class="meta">${esc(TRK[f.t][0])}${f.c?` · blaze or color: ${esc(f.c)}`:""} · about ${f.km} km (${(f.km*.621371).toFixed(1)} mi) mapped in this one-degree square</p>
+  ${f.o?`<p class="meta">Managed by ${esc(f.o)}</p>`:""}${effortLine(EFF_P.trailhead,f.lines[0][Math.floor(f.lines[0].length/2)])}
+  <p class="meta"><a href="${u}" target="_blank" rel="noopener">OpenStreetMap</a>${wm}</p><p class="note">Trails are what volunteers have drawn in OpenStreetMap; check the land manager for closures and permits.</p></div>`}
+
+/* layer panel */
+function renderLayerPanel(){
+  const box=$("layerbox");if(!box)return;
+  const grp=Object.entries(PGRP).map(([g,t])=>{const ks=Object.keys(PLC).filter(k=>PLC[k][2]===g),on=ks.filter(k=>st.pl.has(k)).length;
+    return `<details><summary>${esc(t)} <span class="count">(${on} of ${ks.length})</span></summary><div class="row" style="margin:6px 0"><button class="chip" data-plall="${g}">All</button><button class="chip" data-plnone="${g}">None</button></div><div class="row">${ks.map(k=>`<button class="chip" data-pl="${k}" aria-pressed="${st.pl.has(k)}"><span class="dot" style="background:${PLC[k][1]}"></span>${esc(PLC[k][0])}</button>`).join("")}</div></details>`}).join("");
+  box.innerHTML=`<details id="lbox"><summary>Map layers <span class="count">(${st.pl.size} place types, ${st.nt.size} notable sets${st.trails?", trails":""})</span></summary>
+   <div class="row" style="margin-top:6px"><button class="chip" id="trOn" aria-pressed="${st.trails}">Trails</button><button class="chip" id="wxOn" aria-pressed="${st.wx}">Weather, next 4 days</button></div>
+   <p class="note" style="margin:6px 0 2px">Notable places (Wikidata), shown at every zoom:</p><div class="row">${Object.entries(NOT).map(([k,v])=>`<button class="chip" data-nt="${k}" aria-pressed="${st.nt.has(k)}"><span class="nring" style="border-color:${v[1]}"></span>${esc(v[0])}</button>`).join("")}</div>
+   <p class="note" style="margin:8px 0 2px">Places from OpenStreetMap, shown when zoomed in:</p>${grp}
+   ${PAGE==="me"?`<p class="row" style="margin-top:8px"><label class="note" for="kg">Body weight for calorie figures (kept in this browser only)</label><input id="kg" type="number" inputmode="decimal" min="60" max="500" placeholder="lb" value="${esc(load("things.lb",""))}" style="width:6em"></p>`:""}
+  </details>`;
+}
+document.addEventListener("click",ev=>{const t=ev.target.closest("button");if(!t||!MAP)return;
+  const reopen=()=>{const o=$("lbox")?.open,dd=[...document.querySelectorAll("#layerbox details details")].map(d=>d.open);renderLayerPanel();if($("lbox"))$("lbox").open=o;document.querySelectorAll("#layerbox details details").forEach((d,i)=>d.open=dd[i]);saveLayers()};
+  if(t.dataset.pl){const k=t.dataset.pl;st.pl.has(k)?st.pl.delete(k):st.pl.add(k);reopen();rebuildCells()}
+  else if(t.dataset.plall||t.dataset.plnone){const g=t.dataset.plall||t.dataset.plnone;for(const k of Object.keys(PLC))if(PLC[k][2]===g)t.dataset.plall?st.pl.add(k):st.pl.delete(k);reopen();rebuildCells()}
+  else if(t.dataset.nt){const k=t.dataset.nt;st.nt.has(k)?st.nt.delete(k):st.nt.add(k);reopen();loadNotable()}
+  else if(t.id==="trOn"){st.trails=!st.trails;reopen();rebuildCells()}
+  else if(t.id==="wxOn"){st.wx=!st.wx;reopen();st.wx?loadWxGrid():LY.wx.clearLayers()}
+  else if(t.id==="toggleCen"){st.centers=!st.centers;t.setAttribute("aria-pressed",st.centers);renderMap()}});
+document.addEventListener("input",ev=>{if(ev.target.id==="kg"){save("things.lb",ev.target.value);}});
+
+/* effort: mile-walk equivalents from MET values (2011 Compendium of Physical Activities), adjusted for the forecast */
+const EFF_P={trailhead:6.0,park:3.5,climb:5.8,gym:3.5,sport:5.0,paddle:5.0,camp:2.5,view:3.5,garden:3.8,geo:3.5,arch:3.5};
+const EFF_T=e=>({outdoor:6.0,volunteer:3.8,earth:3.5,nature:3.5,homestead:3.8}[e.c]||(e.phys==="high"?6:e.phys==="moderate"?3.8:null));
+const MILE_MET_MIN=70; // walking 1 mile at 3 mph: 3.5 MET for 20 minutes
+function wxMult(f){if(!f)return [1,""];let m=1,why=[];const t=f.t;
+  if(t<=14){m+=.15;why.push("deep cold")}else if(t<=32){m+=.10;why.push("freezing")}else if(t<=50){m+=.05;why.push("cool")}
+  if(f.pop>=50){m+=.05;why.push("wet")}if(f.wind>=15){m+=.03;why.push("windy")}return [m,why.join(", ")]}
+function effortLine(met,ll,e){
+  if(!met)return "";const per=met*60/MILE_MET_MIN,lb=parseFloat(load("things.lb",""));
+  const kcal=lb>0?` (about ${Math.round(met*(lb*.4536))} kcal an hour at your weight)`:"";
+  const key=wxKey(ll),day=e?firstDayIn4(e):null;
+  return `<p class="meta eff" data-wx="${key}" data-met="${met}" data-day="${day||""}">Effort: about ${per.toFixed(1)} mile-walks an hour (${met} MET)${kcal}.<span class="wxl"></span></p>`;
+}
+function firstDayIn4(e){const t=todayISO(),end=addDays(t,3);const o=OCC.find(o=>o.e===e.id&&(o.d2||o.d)>=t&&o.d<=end);return o?(o.d<t?t:o.d):null}
+
+/* weather: National Weather Service point forecasts (US only), cached per tenth of a degree */
+const wxKey=ll=>ll?`${(+ll[0]).toFixed(1)},${(+ll[1]).toFixed(1)}`:"";
+async function nws(key){
+  if(WXP[key])return WXP[key];
+  WXP[key]=(async()=>{try{const p=await fetch(`https://api.weather.gov/points/${key}`).then(r=>{if(!r.ok)throw 0;return r.json()});
+    const f=await fetch(p.properties.forecast).then(r=>{if(!r.ok)throw 0;return r.json()});
+    return f.properties.periods.map(x=>({d:x.startTime.slice(0,10),day:x.isDaytime,name:x.name,t:x.temperatureUnit==="C"?x.temperature*9/5+32:x.temperature,pop:x.probabilityOfPrecipitation?.value||0,wind:Math.max(...((x.windSpeed||"").match(/\d+/g)||[0]).map(Number)),txt:x.shortForecast}))}
+    catch(e){return null}})();
+  return WXP[key];
+}
+async function fillWx(){
+  for(const el of document.querySelectorAll("#pick .eff[data-wx]")){const key=el.dataset.wx;if(!key)continue;
+    const F=await nws(key),out=el.querySelector(".wxl");if(!out)continue;
+    if(!F){out.textContent=" No National Weather Service forecast here (outside the US).";continue}
+    const days=[...new Set(F.map(p=>p.d))].slice(0,4),want=el.dataset.day;
+    out.innerHTML=" "+days.map(d=>{const dp=F.find(p=>p.d===d&&p.day)||F.find(p=>p.d===d),np=F.find(p=>p.d===d&&!p.day);const [m,why]=wxMult(dp);
+      const cd=dp.t<=45&&dp.pop>=40,camp=np&&np.t<=40&&np.pop>=40;
+      return `<span class="wxd${d===want?" on":""}${cd?" bad":""}">${esc(fmtD(d).replace(/, \d{4}$/,""))}: ${Math.round(dp.t)}°F, ${dp.pop}% rain${np?`, night ${Math.round(np.t)}°F`:""} → ×${m.toFixed(2)}${why?" ("+why+")":""}${cd?" · cold and damp":""}${camp?" · poor night for camping":""}</span>`}).join("");}
+}
+async function loadWxGrid(){
+  LY.wx.clearLayers();if(!st.wx||!MAP)return;const b=MAP.getBounds(),pts=[];
+  const g=$("fig").clientWidth<600?2:3;
+  for(let i=1;i<=g;i++)for(let j=1;j<=g;j++)pts.push([b.getSouth()+(b.getNorth()-b.getSouth())*i/(g+1),b.getWest()+(b.getEast()-b.getWest())*j/(g+1)]);
+  $("mapnote").textContent="Loading forecasts from the National Weather Service…";let ok=0;
+  await Promise.all(pts.map(async ll=>{const F=await nws(wxKey(ll));if(!F||!st.wx)return;ok++;
+    const days=[...new Set(F.map(p=>p.d))].slice(0,4);
+    const html=days.map(d=>{const dp=F.find(p=>p.d===d&&p.day)||F.find(p=>p.d===d);const [m]=wxMult(dp);return `<b>${esc(fmtD(d).slice(0,3))}</b> ${Math.round(dp.t)}° ${dp.pop}% ×${m.toFixed(2)}`}).join("<br>");
+    L.marker(ll,{interactive:false,keyboard:false,icon:L.divIcon({className:"wxchip",html,iconSize:[118,70]})}).addTo(LY.wx)}));
+  $("mapnote").textContent=ok?"Forecast boxes: daytime high (°F), chance of rain, and the effort multiplier for outdoor activity. Tap any outdoor pin for its own forecast.":"No National Weather Service forecasts for this view (it covers the US only).";
+}
 
 /* ---------- list ---------- */
 function renderList(){
@@ -209,7 +407,7 @@ function renderList(){
 
 /* ---------- calendar ---------- */
 const MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
-function occOn(day){return OCC.filter(o=>{const e=E[o.e];if(!pass(e))return false;if(st.spec&&o.rec)return false;return day>=o.d&&day<=(o.d2||o.d)})}
+function occOn(day){return OCC.filter(o=>{const e=E[o.e];if(!pass(e,false,true))return false;if(st.spec&&o.rec)return false;return day>=o.d&&day<=(o.d2||o.d)})}
 function evRow(o){const e=E[o.e],mn=dmin(e);return `<div class="ev ${o.rec?"":"sp"}"><div class="tm">${o.tm?esc(fmtT(o.tm)):(o.d2?"All days":"Any time")}</div><div><span class="dot" style="background:${CATS[e.c][1]}"></span> <span class="nm">${esc(o.ti||e.n)}</span><div class="meta">${o.ti?esc(e.n)+" · ":""}${esc(e.t)}${e.f===1?" · free":""}${o.rec?" · usual pattern, confirm":""}</div>${e.u?`<a class="meta" href="${esc(e.u)}" target="_blank" rel="noopener">details</a>`:""}</div></div>`}
 function renderCal(){
   if(!$("cal")||!st.month)return;const [y,m]=st.month;$("mtitle").textContent=`${MN[m]} ${y}`;
@@ -220,31 +418,31 @@ function renderCal(){
   $("cal").innerHTML=h;
   const days=st.day?[st.day]:Array.from({length:dim},(_,i)=>`${y}-${pad(m+1)}-${pad(i+1)}`).filter(s=>s>=today);
   let a="";for(const ds of days){const L=occOn(ds);if(L.length)a+=`<div class="day">${esc(fmtD(ds))}</div>`+L.map(evRow).join("");}
-  $("agenda").innerHTML=(st.day?`<p><button class="btn" id="clr">Show whole month</button></p>`:"")+(a||`<p class="note">Nothing in this view. Repeating meetings are shown through June 2027; one-off events through 2027.</p>`);
+  $("agenda").innerHTML=(st.day?`<p><button class="btn" id="clr">Show whole month</button></p>`:"")+(a||`<p class="note">Nothing in this view. Repeating meetings are shown a year ahead; one-off events as far ahead as their organizers post them.</p>`);
 }
 document.addEventListener("click",ev=>{const b=ev.target.closest("#cal [data-d]");if(b){st.day=st.day===b.dataset.d?null:b.dataset.d;renderCal();}
   if(ev.target.id==="clr"){st.day=null;renderCal();}
   if(ev.target.id==="prev"||ev.target.id==="next"){let [y,m]=st.month;m+=ev.target.id==="next"?1:-1;if(m<0){m=11;y--}if(m>11){m=0;y++}
-    if(y*12+m<2026*12+10||y*12+m>2027*12+11)return;st.month=[y,m];st.day=null;renderCal();}
+    {const n=new Date(),c=n.getFullYear()*12+n.getMonth();if(y*12+m<c-2||y*12+m>c+12)return;}st.month=[y,m];st.day=null;renderCal();}
   if(ev.target.id==="specials"){st.spec=!st.spec;ev.target.setAttribute("aria-pressed",st.spec);renderCal();}});
 
 /* ---------- personal views ---------- */
 const LAYERS={ne:["Ne — new ideas and possibilities","Talks, festivals, oddities and anything with many new inputs."],ti:["Ti — systems and logic","Design, radio, code, astronomy and close reading."],
 se:["Se — physical stretch","Things that ask the body to do more: rowing, hikes, digs, dancing, animal care."],si:["Si — craft, comfort and the senses","Hands-on making and calm routines: clay, forge, wood, bees, farms."],
 fe:["Fe — group energy","Lively rooms: jams, contra dances, game nights, science bars."],fi:["Fi — small trusted groups","Small circles where people get to know each other slowly."]};
-const TRACKS={creds:"Credentials and certificates",forage:"Botany, fungi and foraging",insects:"Insects",decay:"Decay Atlas sources: digs, collectors, ruins",guitar:"Guitar, music and dance",
+const TRACKS={creds:"Credentials and certificates",ecosystems:"Every kind of ecosystem: forests, grasslands, mountains, caves, coasts, soils",body:"Moving more: hikes, climbing, rowing, dance, varied effort",cold:"Cold-weather, rescue and survival skills",people:"Rooms with people around my age or younger",visit:"Day visits: odd places, museums, food",forage:"Botany, fungi and foraging",insects:"Insects",decay:"Decay Atlas sources: digs, collectors, ruins",guitar:"Guitar, music and dance",
 french:"French",writing:"Writing",gamedev:"Game design and playtesting",teach:"Places you could teach or give a talk"};
-const DEADLINES=[["2026-12-01","Ocean County free EMT academy: applications close","Ocean County EMS Academy — free EMT-Basic"],["2027-01-06","Rutgers winter wetland plant ID: early-bird price ends","Rutgers — Identification of Wetland Plants in Winter"],
-["2027-01-12","TCF Canada (Jan 25 exam): registration closes","TCF Canada exam (L'Alliance New York, Montclair campus)"],["2027-02-03","Rutgers Intro to Wetland Identification: early-bird price ends","Rutgers — Introduction to Wetland Identification"],
-["2027-02-26","Rutgers GIS for Wetland Professionals: online registration closes","Rutgers — GIS for Wetland Professionals"],["2026-12-14","ASNJ conference call for papers and posters closes","Archaeological Society of New Jersey"],["2026-12-14","Christmas Bird Count season opens; contact a compiler first","Christmas Bird Count — Assunpink circle"],
+const DEADLINES=[["2026-12-01","Ocean County free EMT academy: applications close","Ocean County EMS Academy — free EMT-Basic"],["2027-01-19","Rutgers Environmental Stewards class starts (2027 registration open)","Rutgers Environmental Stewards"],
+["2027-01-12","TCF Canada (Jan 25 exam): registration closes","TCF Canada exam (L'Alliance New York, Montclair campus)"],
+["2026-12-14","ASNJ conference call for papers and posters closes","Archaeological Society of New Jersey"],["2026-12-14","Christmas Bird Count season opens; contact a compiler first","Christmas Bird Count — Assunpink circle"],
 ["2026-12-14","Alliance Française Adult Beginner 2 (A1.2) starts","Alliance Française de Princeton — conversation group"],["2026-12-20","Princeton Christmas Bird Count","Washington Crossing Audubon Society"],
 ["2027-01-02","Trenton Marsh Christmas Bird Count","Washington Crossing Audubon Society"],["2027-01-15","ASNJ conference at Lambert Castle (through Jan 17)","ASNJ Annual Conference 2027"],
-["2027-01-18","Rutgers online beekeeping course opens","Rutgers online Bee-ginner's Beekeeping"],["2027-01-19","Rutgers Environmental Stewards class starts; register before","Rutgers Environmental Stewards"],
+["2027-01-18","Rutgers online beekeeping course opens","Rutgers online Bee-ginner's Beekeeping"],
 ["2027-01-25","Catherine Project reading group starts","Catherine Project — Readings on Technology"],["2027-02-17","Registration closes for the Rutgers online beekeeping course","Rutgers online Bee-ginner's Beekeeping"],
 ["2027-03-06","Pinelands Short Course; South Jersey beekeeping course starts","Pinelands Short Course (Stockton)"],["2027-03-30","Rowing barge spring session (expected)","PNRA — Row in the Barge / Learn to Row"],
 ["2027-04-02","Vintage Computer Festival East (through Apr 4)","InfoAge Science & History Museums (Camp Evans)"]];
 const byName=n=>E.find(e=>e.n===n);
-const CL={nature:["ne"],earth:["se","ne"],history:["ne"],art:["si"],craft:["si"],music:["fe"],words:["fi","ti"],games:["fe","ti"],tech:["ti"],talks:["ne"],weird:["ne"],outdoor:["se"],volunteer:["se"],homestead:["si"],skills:["ti"],shops:["se","si"]};
+const CL={nature:["ne"],earth:["se","ne"],history:["ne"],art:["si"],craft:["si"],music:["fe"],words:["fi","ti"],games:["fe","ti"],tech:["ti"],talks:["ne"],weird:["ne"],outdoor:["se"],volunteer:["se"],homestead:["si"],skills:["ti"],shops:["se","si"],food:["se","si"]};
 function layersOf(e){if(!e.crawled)return TAGS[e.id]?.l||[];const L=[...(CL[e.c]||[])];if(e.k==="meetup")L.push("fe");if(e.k==="festival")L.push("ne");return [...new Set(L)]}
 function shuffle(a,seed){a=a.slice();let s=seed;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function renderWeek(){
@@ -281,7 +479,6 @@ function renderSaved(){if(!$("saved"))return;
   $("saved").innerHTML=["going","want","been","skip"].map(s=>{const L=E.filter(e=>marks[mk(e)]===s);return L.length?`<h3 style="margin-top:16px">${MLAB[s]} (${L.length})</h3><div class="grid">${L.map(e=>card(e)).join("")}</div>`:""}).join("")||`<p class="note">Nothing saved yet. Tap “＋ Save” on any card; tap again to cycle Want, Going, Been, Skip.</p>`;}
 document.addEventListener("click",ev=>{
   if(ev.target.id==="shuffle"){st.seed=(st.seed*7+3)%233280||1;renderWeek();}
-  if(ev.target.id==="toggleCen"){st.centers=!st.centers;ev.target.setAttribute("aria-pressed",st.centers);renderMap();}
   if(ev.target.id==="exp"){const txt=JSON.stringify(Object.fromEntries(Object.entries(marks).map(([i,s])=>[(E.find(e=>mk(e)===i)||{}).n||i,s])),null,1);$("io").value=txt;
     navigator.clipboard?.writeText(txt).then(()=>{$("iomsg").textContent="Copied."},()=>{$("iomsg").textContent="Select the text above and copy it."});}
   if(ev.target.id==="imp"){try{const o=JSON.parse($("io").value);let n=0;for(const [name,s] of Object.entries(o)){const e=byName(name)||E[+name];if(e&&MARKS.includes(s)){marks[mk(e)]=s;n++}}save("things.marks",marks);$("iomsg").textContent=`Loaded ${n} marks.`;renderSaved();}catch(e){$("iomsg").textContent="That text isn't valid JSON."}}
@@ -309,19 +506,63 @@ function renderCerts(){
   const box=$("certs");if(!box)return;const L=E.filter(e=>e.cg&&pass(e)),t=todayISO();
   const nxt=e=>{const o=OCC.find(o=>o.e===e.id&&(o.d2||o.d)>=t&&!o.rec);return o?o.d:"9999"};
   const groups=[...CGO,...new Set(L.map(e=>e.cg).filter(g=>!CGO.includes(g)))];
-  box.innerHTML=`<p class="note">${L.length} certification courses, licenses and credit-by-exam routes under the current filters, grouped by field. Dated ones sort first; deadlines also appear in the calendar.</p>`+
+  const dem=CDEM&&CDEM.items?`<details class="skf"${PAGE==="me"?" open":""}><summary>${PAGE==="me"?"Priority certificates: what employers ask for":"What environmental-education employers ask for"} <span class="count">(${CDEM.postings} postings)</span></summary>
+   <p class="note">Share of ${CDEM.postings} recent postings on the NAAEE job board that name each certificate or check, and how many call it required. Collected ${esc(fmtD(CDEM.built))} by tools/cert_demand.py.</p>
+   <table class="dem"><thead><tr><th>Certificate</th><th>Postings</th><th>Required</th><th>Where to get it</th></tr></thead><tbody>${CDEM.items.filter(x=>x.postings>=3).map(x=>`<tr><td>${esc(x.cert)}</td><td>${x.share}%</td><td>${x.required}</td><td class="note">${esc(x.where)}</td></tr>`).join("")}</tbody></table></details>`:"";
+  const dme=PAGE==="me"&&CDEM_ME&&CDEM_ME.items?`<details class="skf" open><summary>From job postings I saved <span class="count">(${CDEM_ME.postings} postings)</span></summary>
+   <p class="note">${esc(CDEM_ME.note)} Scanned ${esc(fmtD(CDEM_ME.built))} by tools/my_cert_scan.py on the home PC. Counts only; no employers are named here.</p>
+   <table class="dem"><thead><tr><th>Certificate</th><th>Postings</th><th>Required</th><th>Preferred</th><th>Where to get it</th><th></th></tr></thead><tbody>${CDEM_ME.items.filter(x=>x.postings>=3).map(x=>`<tr><td>${esc(x.cert)}</td><td>${x.postings} (${x.share}%)</td><td>${x.required}</td><td>${x.preferred}</td><td class="note">${esc(x.where)}</td><td>${/background|driver|bear safety/i.test(x.cert)?"":`<a href="#certs" data-certq="${esc(x.cert.replace(/\s*\(.*$/,"").split(" / ")[0])}">Courses</a>`}</td></tr>`).join("")}</tbody></table></details>`:"";
+  box.innerHTML=dme+dem+`<p class="note">${L.length} certification courses, licenses and credit-by-exam routes under the current filters, grouped by field. Dated ones sort first; deadlines also appear in the calendar.</p>`+
    groups.map(g=>{const G=L.filter(e=>e.cg===g).sort((a,b)=>nxt(a).localeCompare(nxt(b))||(dmin(a)??999)-(dmin(b)??999));if(!G.length)return"";
      return `<details class="skf" open><summary>${esc(g)} <span class="count">(${G.length})</span></summary><div class="grid">${G.map(e=>card(e)).join("")}</div></details>`}).join("");
 }
 
+
+/* ---------- Get moving: outdoor and active things besides walking ---------- */
+let ACT=null,MOVEWX=null;
+const COSTL={free:"free",low:"cheap",mid:"some gear or fees",high:"costly"};
+function renderMove(){
+  const box=$("move");if(!box)return;if(!ACT){box.innerHTML='<p class="note">Loading…</p>';return}
+  const lb=parseFloat(load("things.lb","")),kg=lb>0?lb*.4536:null,mq=(st.mq||"").toLowerCase(),cold=!!st.mcold;
+  const A=ACT.activities.filter(a=>(!mq||(a.n+" "+a.g+" "+a.how+" "+(a.find||[]).join(" ")).toLowerCase().includes(mq))&&(!cold||a.cold));
+  const groups=[...new Set(ACT.activities.map(a=>a.g))];
+  const wxm=MOVEWX&&MOVEWX[0]?wxMult(MOVEWX[0])[0]:1;
+  const row=a=>{const per=a.met*60/MILE_MET_MIN,k=kg?Math.round(a.met*kg*wxm):null;
+    const lay=(a.layers||[]).filter(x=>PLC[x]);
+    return `<tr><td><b>${esc(a.n)}</b><div class="note">${esc(a.how)}</div>${a.find&&a.find.length?`<div class="note">Look for: ${a.find.map(esc).join("; ")}</div>`:""}${a.skill?`<div class="note">Tip: ${esc(a.skill)}</div>`:""}</td>
+      <td class="num">${a.met}</td><td class="num">${per.toFixed(1)}</td>${kg?`<td class="num">${k}</td>`:""}<td>${esc(COSTL[a.cost]||a.cost||"")}${a.cold?'<div class="note">good in cold</div>':""}</td>
+      <td>${lay.length?`<a href="#map" data-lay="${lay.join(",")}">Map: ${lay.map(x=>esc(PLC[x][0].split(/[:,]/)[0].toLowerCase())).join(", ")}</a><br>`:""}${a.q?`<a href="#list" data-q="${esc(a.q)}">Listings for “${esc(a.q)}”</a>`:""}</td></tr>`};
+  box.innerHTML=`<p>Ways to burn real energy outdoors and around other people, besides walking. Effort is in <b>mile-walks an hour</b>: one mile-walk is the energy of walking a mile at an easy 3 mph, so 2.0 means an hour of it burns about as much as walking two miles.</p>
+  <p class="row"><label class="note" for="kg2">Body weight in pounds, for calorie figures (kept in this browser only)</label> <input id="kg2" type="number" inputmode="decimal" min="60" max="600" style="width:6em" value="${lb>0?lb:""}">
+   <button type="button" class="btn" id="mwx">${MOVEWX?"Forecast loaded":"Use my location: 4-day weather multiplier"}</button></p>
+  ${MOVEWX?`<p class="note">${MOVEWX[0]===null?"No National Weather Service forecast for your location (it covers the US only).":"Next 4 days near you: "+MOVEWX.filter(Boolean).map(f=>{const [m,why]=wxMult(f);return `${esc(fmtD(f.d).replace(/, \d{4}$/,""))} ${Math.round(f.t)}°F, ${f.pop}% rain → ×${m.toFixed(2)}${why?" ("+esc(why)+")":""}`}).join(" · ")+". Calories below use today's multiplier. Cold, wet and wind make the body work harder; dress for it, since being chilled is a risk, not a bonus."}</p>`:""}
+  <p class="row"><input id="mq" type="search" placeholder="Filter activities (wood, water, snow…)" value="${esc(st.mq||"")}" aria-label="Filter activities"> <label><input type="checkbox" id="mcold"${cold?" checked":""}> Good in cold weather only</label></p>
+  <p class="note">${A.length} of ${ACT.activities.length} activities. ${esc(ACT.note)}</p>
+  ${groups.map(g=>{const G=A.filter(a=>a.g===g).sort((a,b)=>b.met-a.met);if(!G.length)return"";
+    return `<details class="skf" open><summary>${esc(g)} <span class="count">(${G.length})</span></summary><div class="tw"><table class="dem move"><thead><tr><th>Activity</th><th>MET</th><th>Mile-walks an hour</th>${kg?"<th>kcal an hour</th>":""}<th>Cost</th><th>Where</th></tr></thead><tbody>${G.map(row).join("")}</tbody></table></div></details>`}).join("")}`;
+}
+document.addEventListener("input",ev=>{
+  if(ev.target.id==="kg2"){save("things.lb",ev.target.value);clearTimeout(renderMove.t);renderMove.t=setTimeout(()=>{renderMove();$("kg2")?.focus()},600)}
+  if(ev.target.id==="mq"){st.mq=ev.target.value;const p=ev.target.selectionStart;renderMove();const m=$("mq");m.focus();m.setSelectionRange(p,p)}});
+document.addEventListener("change",ev=>{if(ev.target.id==="mcold"){st.mcold=ev.target.checked;renderMove()}});
+document.addEventListener("click",ev=>{
+  const t=ev.target.closest&&ev.target.closest("#move a[data-lay],#move a[data-q],#mwx");if(!t)return;
+  if(t.id==="mwx"){navigator.geolocation?.getCurrentPosition(async p=>{const F=await nws(wxKey([p.coords.latitude,p.coords.longitude]));
+      MOVEWX=F?[...new Set(F.map(x=>x.d))].slice(0,4).map(d=>F.find(x=>x.d===d&&x.day)||F.find(x=>x.d===d)):[null];renderMove()},
+    ()=>{t.textContent="Location not available"},{maximumAge:6e5,timeout:8000});return}
+  if(t.dataset.lay){st.pl=new Set(t.dataset.lay.split(","));saveLayers();if(MAP){renderLayerPanel();rebuildCells()}}
+  if(t.dataset.q){st.q=t.dataset.q;renderFilters();renderAll()}
+});
+document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("a[data-certq]");if(!t)return;ev.preventDefault();st.q=t.dataset.certq;renderFilters();renderAll();$("certs").scrollIntoView()});
+
 /* ---------- routing ---------- */
-const VIEWS=PAGE==="me"?["week","calendar","map","skills","certs","layers","goals","deadlines","centers","saved"]:["calendar","map","list","skills","certs","free","sources"];
+const VIEWS=PAGE==="me"?["week","calendar","map","move","skills","certs","layers","goals","deadlines","centers","saved"]:["calendar","map","list","move","skills","certs","free","sources"];
 function renderAll(full){renderList();renderSkills();renderCerts();renderMap();renderCal();renderSources();if(PAGE==="me"){renderWeek();renderLayers();renderGoals();renderDeadlines();renderCenters();renderSaved();}}
 function route(){
   const v=(location.hash||"#"+VIEWS[0]).slice(1),ok=VIEWS.includes(v)?v:VIEWS[0];
   for(const s of VIEWS)$("v-"+s).hidden=s!==ok;
   document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.getAttribute("href")==="#"+ok)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  if(ok==="map"&&!svg)initMap();
+  if(ok==="map"){if(!MAP)initMap();else setTimeout(()=>MAP.invalidateSize(),0)}
 }
 window.addEventListener("hashchange",route);
 renderFilters();
@@ -329,12 +570,12 @@ const want=[fetch(ROOT+"data/things.json").then(r=>r.json()),fetch(ROOT+"data/co
 if(PAGE==="me")want.push(fetch(ROOT+"data/me-tags.json").then(r=>r.json()),fetch(ROOT+"data/centers.json").then(r=>r.json()));
 fetch(ROOT+"data/links.json").then(r=>r.ok?r.json():{}).then(j=>{LINKS=j||{}}).catch(()=>{});
 const opt2=u=>fetch(ROOT+u).then(r=>r.ok?r.json():null).catch(()=>null);
-Promise.all([Promise.all(want),opt2("data/events.json"),opt2("data/sources.json"),opt2("data/sources-status.json"),opt2("data/mentions.json"),opt2("data/skills.json"),opt2("data/certs-feed.json"),opt2("data/cert-sources.json"),opt2("data/earth-feed.json"),opt2("data/market-feed.json")]).then(([[d,g,t,c],ev,so,ss,me,sk,cf,cs,ef,mf])=>{
+Promise.all([Promise.all(want),opt2("data/events.json"),opt2("data/sources.json"),opt2("data/sources-status.json"),opt2("data/mentions.json"),opt2("data/skills.json"),opt2("data/certs-feed.json"),opt2("data/cert-sources.json"),opt2("data/earth-feed.json"),opt2("data/market-feed.json"),opt2("data/grabbed.json")]).then(([[d,g,t,c],ev,so,ss,me,sk,cf,cs,ef,mf,gr])=>{
   SK=sk;if(SK)for(const f of SK.families)for(const k of f.skills){SKN[k.id]=k.name;try{SKRX.push([k.id,new RegExp(k.kw.map(x=>"\\b"+x.trim()).join("|"),"i")])}catch(e){}}
   E=d.entries;G=g;TAGS=t||{};CEN=c||CEN;SRC=so||SRC;SSTAT=ss||{};MENT=(me&&me.mentions)||[];FEEDBUILT=(ev&&ev.built)||"";
-  for(const x of (ev&&ev.events)||[])E.push({id:E.length,xid:x.id,crawled:true,n:x.n,c:CATS[x.c]?x.c:"talks",k:KINDS[x.k]?x.k:"event",t:x.loc||x.src,w:x.desc||"",cost:"",tier:x.free?"free":"unknown",
+  for(const x of [...((ev&&ev.events)||[]),...((gr&&gr.events)||[])])E.push({id:E.length,xid:x.id,crawled:true,n:x.n,c:CATS[x.c]?x.c:"talks",k:KINDS[x.k]?x.k:"event",t:x.loc||x.src,w:x.desc||"",cost:"",tier:x.free?"free":"unknown",
     f:x.free?1:0,free:"",u:x.u,s:"c",note:"",cad:"dated",fmt:"in person",mode:"attend",commit:"drop in or RSVP",phys:x.c==="outdoor"||x.c==="volunteer"?"moderate":"low",
-    d:[[x.d,x.d2||null,null,x.tm||null]],lat:x.lat,lon:x.lon,st:x.st,co:x.co,m:x.m,src:x.src,enved:x.enved});for(const x of (cf&&cf.items)||[])E.push({id:E.length,xid:x.id,crawled:true,n:x.n,c:"skills",k:"credential",cg:x.cg,t:x.loc||(x.online?"Online":x.src),w:"Listed by "+x.src,cost:"",tier:"unknown",
+    d:[[x.d,x.d2||null,null,x.tm||null]],lat:x.lat,lon:x.lon,st:x.st,co:x.co,m:x.m,src:x.src,enved:x.enved,campus:x.campus});for(const x of (cf&&cf.items)||[])E.push({id:E.length,xid:x.id,crawled:true,n:x.n,c:"skills",k:"credential",cg:x.cg,t:x.loc||(x.online?"Online":x.src),w:"Listed by "+x.src,cost:"",tier:"unknown",
     f:0,free:"",u:x.u,s:"c",note:"",cad:"dated",fmt:x.online?"online":"in person",mode:"learn",commit:"register",phys:"low",d:[[x.d,x.d2||null,null,null]],lat:x.lat,lon:x.lon,st:x.st,co:x.co,m:x.m,src:x.src});
   for(const x of (ef&&ef.items)||[])E.push({id:E.length,xid:x.id,crawled:true,n:x.n,c:"earth",k:/show|fair|swap|sale|expo|conference|symposium|festival/i.test(x.n)?"festival":"event",t:x.loc||(x.online?"Online":x.src),w:"Listed by "+x.src,cost:"",tier:"unknown",
     f:0,free:"",u:x.u,s:"c",note:"",cad:"dated",fmt:x.online?"online":"in person",mode:"attend",commit:"drop in or RSVP",phys:"low",d:[[x.d,x.d2||null,null,null]],lat:x.lat,lon:x.lon,st:x.st,co:x.co,src:x.src});
@@ -344,9 +585,13 @@ Promise.all([Promise.all(want),opt2("data/events.json"),opt2("data/sources.json"
   const CERTW=/certif|certificate|licen[cs]e|\bexam\b|instructor course|trainer course|educator workshop|first aid|\bcpr\b|responder/i;
   for(const e of E)if(e.crawled&&!e.cg&&CERTW.test(e.n)){const h=CAR.find(([r])=>r.test(e.n));e.cg=h?h[1]:"Other courses and credentials"}
   E.forEach(tagSkills);OCC=E.flatMap(expand).sort((a,b)=>a.d.localeCompare(b.d)||(a.tm||"99").localeCompare(b.tm||"99"));
-  const now=new Date();let y=now.getFullYear(),m=now.getMonth();if(y*12+m<2026*12+10){y=2026;m=10}if(y*12+m>2027*12+11){y=2027;m=11}st.month=[y,m];
+  for(const o of OCC)(OCCBY[o.e]=OCCBY[o.e]||[]).push(o);
+  const now=new Date();st.month=[now.getFullYear(),now.getMonth()];
   if($("upd"))$("upd").textContent="Last updated "+fmtD(FEEDBUILT>(d.built||"")?FEEDBUILT:d.built)+".";
   route();renderAll(true);
-  new ResizeObserver(()=>{const f=$("fig");if(!f)return;const w=f.clientWidth;if(w&&!$("v-map").hidden&&(!svg||Math.abs(w-lastW)>40)){svg=null;initMap();}}).observe($("fig"));
+  opt2("data/cert-demand.json").then(j=>{CDEM=j;renderCerts()});
+  if(PAGE==="me")opt2("data/cert-demand-me.json").then(j=>{CDEM_ME=j;renderCerts()});
+  opt2("data/activities.json").then(j=>{ACT=j;renderMove()});
+  new ResizeObserver(()=>{if($("v-map").hidden)return;if(!MAP)initMap();else MAP.invalidateSize()}).observe($("fig"));
 }).catch(err=>{$("count").textContent="Data failed to load. Reload the page.";console.error(err)});
 }

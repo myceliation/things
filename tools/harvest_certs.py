@@ -34,7 +34,8 @@ RX_ISO = re.compile(r"\b(20\d\d)-(\d\d)-(\d\d)\b")
 RX_NUM = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{2}|\d{4})\b")
 STATES = r"\b(N\.?J\.?|New Jersey|PA|Pennsylvania|NY|New York|DE|Delaware|MD|Maryland|CT|Connecticut)\b"
 RX_STATE = re.compile(STATES)
-RX_ONLINE = re.compile(r"\b(online|virtual|zoom|livestream|webinar|remote(?:ly)?|hybrid)\b", re.I)
+RX_ONLINE = re.compile(r"\b(online|virtual|zoom|livestream|webinar|remote(?:ly)?)\b", re.I)  # "hybrid" is not online: hybrid courses have in-person days
+RX_URLPLACE = re.compile(r"_([a-z0-9-]+)-([a-z]{2})-united-states", re.I)  # NOLS-style session links name the town and state
 RX_COURSE = re.compile(r"(certif|course|training|workshop|class\b|exam|licen[cs]|instructor|responder|first aid|cpr|guide|academy|school|seminar|module|program)", re.I)
 RX_JUNK = re.compile(r"^(call|tickets?|check|click|visit|please|see|note|home|menu|search|log ?in|register|share|print|back|next|previous|skip|donate|cart|subscribe|contact|facebook|twitter|instagram|youtube)\b", re.I)
 
@@ -120,6 +121,9 @@ def is_title(t):
         return False
     if dates_in(t) and len(RX_MDY.sub("", RX_NUM.sub("", t)).strip(" -–:,|$.0123456789")) < 8:
         return False
+    # page headings such as "DECEMBER 2026", "Spring 2027 Courses", "Exam Schedule"
+    if re.fullmatch(r"(?i)\s*((january|february|march|april|may|june|july|august|september|october|november|december|spring|summer|fall|autumn|winter)\s+\d{4}\b.*|.*\b(courses|classes|schedule|calendar|events|upcoming)\s*)", t):
+        return False
     return not re.match(r"(?i)^(date|dates|time|location|cost|tuition|price|fee|sponsor|start date|end date|registration|hours?|venue|instructor)\b", t)
 
 def harvest_text(src):
@@ -172,10 +176,15 @@ def harvest_text(src):
                     title, link = t + (src.get("suffix", "") if src.get("title_link") else ""), l; break
             if not title:
                 continue
+            link = link or next((l for _, l in rec if l), None)
+            up = RX_URLPLACE.search(link or "")
+            uloc = f"{up.group(1).replace('-', ' ').title()}, {up.group(2).upper()}" if up else ""
+            if uloc:
+                ctx = uloc + " " + RX_ONLINE.sub("", ctx)  # the link's town wins over the word "online" in a hybrid course's blurb
             if src.get("region") and not (RX_STATE.search(ctx) or RX_ONLINE.search(ctx)):
                 continue
             st = RX_STATE.search(ctx)
-            loc = next((t for t in texts if RX_STATE.search(t) and len(t) < 120 and t != title), "")
+            loc = uloc or next((t for t in texts if RX_STATE.search(t) and len(t) < 120 and t != title), "")
             if not loc and RX_ONLINE.search(ctx):
                 loc = "Online"
             zm = ZIP_RE.search(ctx)

@@ -1,0 +1,192 @@
+{
+ "note": "Hand-added sources, merged into data/sources.json by tools/crawl.py at run time. Edit freely.",
+ "sources": [
+  {
+   "id": "engage-stockton",
+   "name": "Stockton University public events (campus)",
+   "home": "https://stockton.campuslabs.com/engage",
+   "url": "https://stockton.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "08205",
+   "campus": true,
+   "campus_name": "Stockton University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-rowan",
+   "name": "Rowan University public events (campus)",
+   "home": "https://rowan.campuslabs.com/engage",
+   "url": "https://rowan.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "08028",
+   "campus": true,
+   "campus_name": "Rowan University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-montclair",
+   "name": "Montclair State University public events (campus)",
+   "home": "https://montclair.campuslabs.com/engage",
+   "url": "https://montclair.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "07043",
+   "campus": true,
+   "campus_name": "Montclair State University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-kean",
+   "name": "Kean University public events (campus)",
+   "home": "https://kean.campuslabs.com/engage",
+   "url": "https://kean.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "07083",
+   "campus": true,
+   "campus_name": "Kean University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-njit",
+   "name": "NJIT public events (campus)",
+   "home": "https://njit.campuslabs.com/engage",
+   "url": "https://njit.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "07102",
+   "campus": true,
+   "campus_name": "NJIT",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-wpunj",
+   "name": "William Paterson University public events (campus)",
+   "home": "https://wpunj.campuslabs.com/engage",
+   "url": "https://wpunj.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "07470",
+   "campus": true,
+   "campus_name": "William Paterson University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-rider",
+   "name": "Rider University public events (campus)",
+   "home": "https://rider.campuslabs.com/engage",
+   "url": "https://rider.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "08648",
+   "campus": true,
+   "campus_name": "Rider University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-drexel",
+   "name": "Drexel University public events (campus)",
+   "home": "https://drexel.campuslabs.com/engage",
+   "url": "https://drexel.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "19104",
+   "campus": true,
+   "campus_name": "Drexel University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-udel",
+   "name": "University of Delaware public events (campus)",
+   "home": "https://udel.campuslabs.com/engage",
+   "url": "https://udel.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "19716",
+   "campus": true,
+   "campus_name": "University of Delaware",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "engage-nyu",
+   "name": "New York University public events (campus)",
+   "home": "https://nyu.campuslabs.com/engage",
+   "url": "https://nyu.campuslabs.com/engage/events.rss",
+   "c": "talks",
+   "zip": "10012",
+   "campus": true,
+   "campus_name": "New York University",
+   "max": 200,
+   "type": "auto"
+  },
+  {
+   "id": "npsnj-events",
+   "name": "Native Plant Society of NJ — events, workdays and plant swaps",
+   "home": "https://npsnj.org",
+   "url": "https://npsnj.org/wp-json/tribe/events/v1/events?per_page=50",
+   "c": "volunteer",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "pa-dcnr-events",
+   "name": "Pennsylvania state parks and forests (DCNR) events",
+   "home": "https://events.dcnr.pa.gov",
+   "url": "https://events.dcnr.pa.gov/api/2/events?days=365&pp=100",
+   "c": "nature",
+   "zip": null,
+   "type": "auto"
+  },
+  {
+   "id": "m-njcomthingstodoeventscalendar",
+   "name": "NJ.com things to do (events calendar)",
+   "home": "https://www.nj.com/events/",
+   "type": "manual",
+   "note": "Blocks automated reading; open it directly."
+  },
+  {
+   "id": "m-visitnjeventsstatetourismcalen",
+   "name": "Visit NJ events (state tourism calendar)",
+   "home": "https://www.visitnj.org/nj/events",
+   "type": "manual",
+   "note": "Statewide calendar from the state tourism office."
+  },
+  {
+   "id": "m-americanchestnutfoundationeven",
+   "name": "American Chestnut Foundation — event calendar (PA/NJ chapter: panjtacf.org)",
+   "home": "https://tacf.org/events/",
+   "type": "manual",
+   "note": "Orchard work, pollination in early summer, nut harvest in fall; seed and seedling requests in winter."
+  },
+  {
+   "id": "m-nynjtrailconferencevolunteerda",
+   "name": "NY-NJ Trail Conference volunteer days",
+   "home": "https://www.nynjtc.org/volunteer",
+   "type": "manual",
+   "note": "Trail crews, invasives crews and native garden workdays; sign-up pages need a login."
+  },
+  {
+   "id": "m-hopewellnjnativeplantswapfaceb",
+   "name": "Hopewell, NJ Native Plant Swap (Facebook group)",
+   "home": "https://www.facebook.com/groups/",
+   "type": "manual",
+   "note": "Search Facebook for the group name; about 3,900 members."
+  },
+  {
+   "id": "m-atlasobscuraplacesandevents",
+   "name": "Atlas Obscura — places and events",
+   "home": "https://www.atlasobscura.com/things-to-do",
+   "type": "manual",
+   "note": "Odd places worldwide; no feed, so open it directly."
+  },
+  {
+   "id": "m-campuseventsbeyondthecrawler",
+   "name": "Campus events beyond the crawler",
+   "home": "https://www.campuslabs.com/",
+   "type": "manual",
+   "note": "Many colleges publish public events at <school>.campuslabs.com/engage/events; add more to data/sources-extra.json."
+  }
+ ]
+}

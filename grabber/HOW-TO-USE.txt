@@ -1,0 +1,28 @@
+THINGS GRABBER (browser extension)
+
+It reads pages that block automated tools when they are read from GitHub's servers (NJ.com, Atlas Obscura,
+VolunteerMatch, Idealist and others), by opening them in your own browser, one or two at a time.
+
+Install (Chrome, Edge, Brave or any Chromium browser):
+1. Open chrome://extensions
+2. Turn on "Developer mode" (top right).
+3. Click "Load unpacked" and pick this folder: Documents\Claude\Projects\things-atlas\grabber
+4. Pin the puzzle-piece icon so the button stays in the toolbar.
+
+Before the first run: in browser settings, turn OFF "Ask where to save each file before downloading".
+
+Run:
+1. Click the button. Tick the groups you want (odd places, volunteer, events) and the states for the
+   volunteer and event lists (two-letter codes, for example NJ,PA,NY or VT,NH,ME).
+2. Click Start. Each source gets a light: yellow while it runs, green when it found something, white if it
+   found nothing (the site's layout probably changed), red on an error. Keep the browser open.
+3. Files land in Downloads\things-grab\. Stop any time; Start picks up where it stopped. "Start over"
+   forgets which pages were already read.
+4. Run push_to_github.bat. It reads the files into data\grabbed.json (events) and data\notable-found.json
+   (odd places) and publishes them.
+
+Timing: the odd-places group covers all of North America (about 240 Atlas Obscura listing pages plus each
+place), so a full run takes many hours; run it overnight. The volunteer and event groups take under an hour
+for six states. Re-run every few weeks to pick up new events.
+
+Sources are listed in sources.json; add or change them freely.

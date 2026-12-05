@@ -4,31 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Things</title>
-<meta name="description" content="Clubs, classes, meetups, festivals and volunteer programs across New Jersey and the surrounding counties.">
+<meta name="description" content="Clubs, classes, meetups, festivals, volunteer days, places and trails across North America.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="all">
 <header>
   <h1>Things</h1>
-  <p class="sub">New Jersey and neighboring counties <span>·</span> clubs, classes, events <span>·</span> updated daily</p>
+  <p class="sub">North America <span>·</span> clubs, classes, events, places, trails <span>·</span> updated daily</p>
 </header>
-<nav class="tabs" aria-label="Views"><a href="#calendar">Calendar</a><a href="#map">Map</a><a href="#list">List</a><a href="#skills">Skills</a><a href="#certs">Certs</a><a href="#free">Free &amp; cheap</a><a href="#sources">Sources</a></nav>
+<nav class="tabs" aria-label="Views"><a href="#calendar">Calendar</a><a href="#map">Map</a><a href="#list">List</a><a href="#move">Get moving</a><a href="#skills">Skills</a><a href="#certs">Certs</a><a href="#free">Free &amp; cheap</a><a href="#sources">Sources</a></nav>
 <main>
   <section class="filters" id="filters" aria-label="Filters"></section>
   <section id="v-certs" hidden>
     <h2>Certifications and credentials</h2><div id="certs"></div>
   </section>
+  <section id="v-move" hidden>
+    <h2>Get moving: outdoor and active things</h2><div id="move"></div>
+  </section>
   <section id="v-skills" hidden>
     <h2>Skills index</h2><div id="skills"></div>
   </section>
   <section id="v-map" hidden>
-    <div class="row trrow"><button class="chip" id="toggleTr" aria-pressed="false">Trails</button><input type="search" id="trq" list="trlist" placeholder="Find a trail by name" aria-label="Find a trail by name" hidden><datalist id="trlist"></datalist><span class="note" id="trnote"></span></div>
-    <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Map of groups and events"></svg>
-      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zre" aria-label="Reset view">⟲</button></div>
-      <div class="legend">dots = things · darker = NJ<span id="trleg"></span></div></div>
-    <div id="pick"><p class="note">Tap a pin or trail for details. Pins sit at the ZIP code's center, not the exact building.</p></div>
+    <div id="layerbox"></div>
+    <div class="fig" id="fig"><div id="lmap" role="application" aria-label="Map of things, places and trails"></div>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zme" aria-label="Go to my location">◎</button><button id="zre" aria-label="Show all of North America">⟲</button></div></div>
+    <p class="note"><span id="mapnote"></span> <span id="plnote"></span></p>
+    <div id="pick"><p class="note">Tap a pin, a numbered stack or a trail. Where pins overlap, they fan out on strings to their real spots; tap one for details. Listed things sit at their ZIP code's center, not the exact building.</p></div>
   </section>
   <section id="v-list" hidden>
     <div class="row"><label for="sort" class="note">Sort</label><select id="sort"><option value="soon">Soonest first</option><option value="kind">By type</option><option value="cat">By topic</option><option value="name">A to Z</option></select></div>
@@ -59,12 +63,14 @@
   </section>
   <details><summary>How to read this</summary>
     <p class="note"><b>Status.</b> “Confirmed” means the schedule or dates were confirmed in late November 2026. “Active” means recent activity, schedule not re-checked. “Listed” means a well-known program added from general knowledge. “Uncertain” means it may be dormant or the date is unconfirmed. “From a feed” means the crawler read it from the organization's own calendar.</p>
-    <p class="note"><b>Calendar.</b> Repeating meetings are placed from their usual pattern (for example, 2nd Tuesday) through June 2027 and marked “confirm.” One-off and annual events run through 2027. <b>Drive times</b> are rough estimates from straight-line distance. Saved items stay in this browser only.</p>
+    <p class="note"><b>Calendar.</b> Repeating meetings are placed from their usual pattern (for example, 2nd Tuesday) for a year ahead and marked “confirm.” One-off events show as far ahead as their organizers post them; the crawler reads a year ahead. Saved items stay in this browser only.</p>
+    <p class="note"><b>Map.</b> Listed things come from the hand-made list and the event crawler, which so far cover New Jersey and its neighbors most closely. Places and trails come from OpenStreetMap and fill in one-degree square by square across North America; notable, odd and deep-time places come from Wikidata. <b>Effort</b> is given in “mile-walks”: one mile-walk is the energy of walking a mile at 3 mph (3.5 MET for 20 minutes). MET values are rounded from the 2011 Compendium of Physical Activities (Ainsworth and others, <i>Medicine &amp; Science in Sports &amp; Exercise</i> 43:1575–1581). In the cold, the figure is raised 5–15% for the extra cost of heavy clothing and the cold itself, plus 5% when rain is likely and 3% in wind; treat it as a rough guide, not a measurement.</p>
     <p class="note">The Academy of Natural Sciences in Philadelphia closed to the public on September 27, 2026; check the venue of any group that met there.</p>
   </details>
 </main>
 <footer><div class="ring">&laquo; <b>myceliation webring</b>: <a href="https://myceliation.github.io/">Decay Atlas</a> | <a href="https://myceliation.github.io/ethno/">Ethno</a> | <a href="https://myceliation.github.io/shows/">Shows</a> | <b>Things</b> &raquo;</div><br>Data in <a href="data/things.json">data/things.json</a> and <a href="data/events.json">data/events.json</a>. Released under the <a href="LICENSE">Viral Public License</a>.<span class="upd" id="upd"></span></footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="assets/app.js"></script>
+<script src="https://myceliation.github.io/retrovox/readaloud.js" defer></script>
 </body>
 </html>

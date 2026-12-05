@@ -32,8 +32,22 @@ if exist "setup\crawl.yml" (
   if not exist ".github\workflows" mkdir ".github\workflows"
   copy /Y "setup\crawl.yml" ".github\workflows\crawl.yml" >nul
   copy /Y "setup\links.yml" ".github\workflows\links.yml" >nul
-  if exist "setup\trails.yml" copy /Y "setup\trails.yml" ".github\workflows\trails.yml" >nul
-  echo   [OK] Installed the crawler, trail-map and link-check workflows from the setup folder.
+  if exist "setup\places.yml" copy /Y "setup\places.yml" ".github\workflows\places.yml" >nul
+  if exist ".github\workflows\trails.yml" del /Q ".github\workflows\trails.yml" >nul
+  echo   [OK] Installed the crawler, places-and-trails and link-check workflows from the setup folder.
+)
+if exist "%USERPROFILE%\Downloads\things-grab\*.csv" (
+  where python >nul 2>nul && (
+    python -m pip install --quiet zipcodes >nul 2>nul
+    python tools\ingest_grabs.py "%USERPROFILE%\Downloads\things-grab" && echo   [OK] Read the Things Grabber files into the site.
+  ) || echo   [WARN] Python not found, so the grabber files were not read. Run: python tools\ingest_grabs.py
+)
+if exist "..\omega-job-search\results\usajobs.csv" (
+  where python >nul 2>nul && (
+    echo   Scanning saved job postings for certificates (about two minutes^)...
+    set PYTHONUTF8=1
+    python tools\my_cert_scan.py "..\omega-job-search" && echo   [OK] Updated the certificate counts on /me.
+  ) || echo   [WARN] Python not found, so the /me certificate counts were not updated.
 )
 if not exist ".git" (
   git init -b main >nul || (echo   [FAIL] git init failed. & goto :fail)
@@ -52,7 +66,7 @@ if errorlevel 1 (
 echo [5/7] Creating or updating github.com/%OWNER%/%REPO%...
 gh repo view %OWNER%/%REPO% >nul 2>nul
 if errorlevel 1 (
-  gh repo create %OWNER%/%REPO% --public --description "Events, meetups, classes and clubs around New Jersey" --source . --remote origin --push || (echo   [FAIL] Could not create the repository. & goto :fail)
+  gh repo create %OWNER%/%REPO% --public --description "Events, meetups, classes, clubs, places and trails across North America" --source . --remote origin --push || (echo   [FAIL] Could not create the repository. & goto :fail)
   echo   [OK] Repository created and pushed.
 ) else (
   git remote get-url origin >nul 2>nul || git remote add origin https://github.com/%OWNER%/%REPO%.git
@@ -67,9 +81,10 @@ gh api repos/%OWNER%/%REPO%/pages >nul 2>nul || (echo   [WARN] Pages is not on y
 echo   [OK] Pages is on. The first build takes a minute or two.
 
 :step7
-echo [7/7] Starting the event crawler and link check...
+echo [7/7] Starting the event crawler, link check and places robot...
 gh workflow run crawl.yml -R %OWNER%/%REPO% >nul 2>nul && (echo   [OK] Crawler started. Results appear on the site in a few minutes.) || (echo   [WARN] Could not start the crawler yet. It runs on its own every day, or start it from the Actions tab.)
 gh workflow run links.yml -R %OWNER%/%REPO% >nul 2>nul
+gh workflow run places.yml -R %OWNER%/%REPO% >nul 2>nul && (echo   [OK] Places-and-trails robot started. The first squares appear within the hour.) || (echo   [WARN] Start "Build places, trails and notable places" from the Actions tab.)
 
 echo  ------------------------------------------------------------
 echo  Done.

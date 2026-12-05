@@ -5,7 +5,7 @@ calendar or RSS feed the home page advertises, then common endpoints used by
 WordPress (The Events Calendar), Localist, LibCal and Meetup.
 
 Writes:
-  data/events.json          dated events in the next 120 days
+  data/events.json          dated events in the next 365 days
   data/mentions.json        recent Reddit and RSS posts that may announce events
   data/sources-status.json  what worked for each source
 
@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "data/sources.json")
 TODAY = dt.date.today()
-END = TODAY + dt.timedelta(days=120)
+END = TODAY + dt.timedelta(days=365)  # a full year ahead, as far as each feed publishes
 UA = {"User-Agent": "Mozilla/5.0 (compatible; things-crawler; +https://myceliation.github.io/things)"}
 
 def get(url, timeout=25):
@@ -43,7 +43,7 @@ def place(zipc):
     if not m: return {}
     m = m[0]; lat, lon = round(float(m["lat"]), 4), round(float(m["long"]), 4)
     return {"lat": lat, "lon": lon, "st": m["state"], "co": m["county"]}
-ZIP_RE = re.compile(r"\b(0[6-9]\d{3}|1[0-9]\d{3}|19\d{3}|21\d{3})\b")
+ZIP_RE = re.compile(r"(?:(?<=[A-Z]{2} )|(?<=[A-Z]{2}, )|\b(?=0[6-9]|1\d|21))(\d{5})\b")  # "NJ 08540" anywhere in North America, or a bare Mid-Atlantic ZIP
 
 # ---------- classification ----------
 TOPIC_WORDS = [
@@ -66,7 +66,7 @@ KIND_WORDS = [("festival", r"festival|fair\b|fest\b|expo|convention|show and sal
               ("class", r"class|course|workshop|lesson|training|certif|101\b|beginner"),
               ("talk", r"lecture|talk|speaker|presentation|seminar|panel"),
               ("meetup", r"meetup|meet-up|jam\b|open (hack|studio|mic)|game night|social|circle|club meeting|meeting")]
-SKIP = re.compile(r"\b(closed|cancel+ed|storytime|story time|toddler|baby|preschool|homework help|tax prep|blood drive|board of trustees|budget)\b", re.I)
+SKIP = re.compile(r"\b(closed|cancel+ed|storytime|story time|toddler|baby|preschool|homework help|tax prep|board of trustees|budget)\b", re.I)
 def classify(text, default):
     t = text.lower()
     c = next((k for k, rx in TOPIC_WORDS if re.search(rx, t)), default or "talks")
@@ -126,6 +126,21 @@ def parse_rss(text, src):
                     "desc": strip_html(g("description") or g("summary") or g("content"))[:300]})
     return out
 
+def parse_engage(text, src):
+    """Campus Labs Engage public-events RSS (many colleges): dates live in an "events" namespace."""
+    root = ET.fromstring(text.encode("utf-8")); out = []
+    for it in root.findall(".//item")[:int(src.get("max", 250))]:
+        desc = it.findtext("description") or ""
+        m = re.search(r'dt-start[^>]*datetime="(\d{4}-\d\d-\d\d)T(\d\d:\d\d)', desc)
+        m2 = re.search(r'dt-end[^>]*datetime="(\d{4}-\d\d-\d\d)', desc)
+        if not m: continue
+        loc = it.findtext("{events}location") or ""
+        if re.search(r"\b(students? only|members only|closed meeting|staff only|faculty only)\b", desc, re.I): continue
+        out.append({"n": strip_html(it.findtext("title") or ""), "d": m.group(1), "d2": m2.group(1) if m2 and m2.group(1) > m.group(1) else None,
+                    "tm": m.group(2), "loc": (loc + ", " + src.get("campus_name", src["name"])) if loc else src.get("campus_name", src["name"]),
+                    "u": it.findtext("link") or src.get("home", ""), "desc": strip_html(desc)[:400]})
+    return out
+
 # ---------- discovery ----------
 def candidates(src):
     home = src.get("home", "").rstrip("/")
@@ -156,19 +171,20 @@ def candidates(src):
             pass
         c += [("tribe", home + "/wp-json/tribe/events/v1/events?per_page=50&start_date=" + TODAY.isoformat()),
               ("ics", home + "/events/?ical=1"), ("ics", home + "/?ical=1"),
-              ("localist", home + "/api/2/events?days=120&pp=100")]
+              ("localist", home + "/api/2/events?days=365&pp=100")]
     seen, out = set(), []
     for t, u in c:
         if u not in seen: seen.add(u); out.append((t, u))
     return out
 
-PARSERS = {"ics": parse_ics, "tribe": parse_tribe, "localist": parse_localist, "rss": parse_rss}
+PARSERS = {"ics": parse_ics, "tribe": parse_tribe, "localist": parse_localist, "rss": parse_rss, "engage": parse_engage}
 def sniff(ct, text, hint):
     if "BEGIN:VCALENDAR" in text[:2000]: return "ics"
     if text.lstrip().startswith("{"):
         if '"events"' in text[:5000] and ('"start_date"' in text or '"event_instances"' in text):
             return "localist" if '"event_instances"' in text else "tribe"
         return None
+    if ("<rss" in text[:500] or text.lstrip().startswith("<?xml")) and 'xmlns="events"' in text[:200000]: return "engage"
     if text.lstrip().startswith("<?xml") or "<rss" in text[:500] or "<feed" in text[:500]: return "rss"
     return None
 
@@ -192,6 +208,10 @@ def run(src):
 
 def main():
     sources = json.loads(SRC.read_text())["sources"]
+    extra = ROOT / "data/sources-extra.json"  # hand-added sources kept apart from the generated list, so a rebuild keeps them
+    if extra.exists():
+        have = {x["id"] for x in sources}
+        sources += [x for x in json.loads(extra.read_text())["sources"] if x["id"] not in have]
     events, mentions, stat = [], [], {}
     with ThreadPoolExecutor(6) as ex:
         for src, evs, rss, st in ex.map(run, sources):
@@ -206,7 +226,7 @@ def main():
                 events.append({"id": eid, "n": e["n"][:160], "c": c, "k": k, "d": e["d"], "d2": e.get("d2"), "tm": e.get("tm"),
                                "loc": e.get("loc", "")[:160], "u": e.get("u") or src.get("home", ""), "src": src["name"], "sid": src["id"],
                                "desc": e.get("desc", ""), "free": bool(e.get("free")) or bool(re.search(r"\bfree\b", (e.get("cost") or "") + " " + e.get("desc", ""), re.I)),
-                               "enved": bool(src.get("enved")), **loc})
+                               "enved": bool(src.get("enved")), "campus": bool(src.get("campus")), **loc})
             for r in rss:
                 mentions.append({"n": r["n"][:200], "u": r["u"], "date": r.get("date", ""), "desc": r.get("desc", ""), "src": src["name"], "sid": src["id"]})
     seen, uniq = set(), []

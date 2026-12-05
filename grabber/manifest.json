@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Things Grabber",
+  "version": "1.0",
+  "description": "Opens event, volunteer and odd-place listing pages you choose, reads them after they load, and saves what it finds to Downloads/things-grab/*.csv for the Things site.",
+  "permissions": ["tabs", "scripting", "downloads", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Things Grabber", "default_popup": "popup.html" }
+}

@@ -1,0 +1,167 @@
+{
+ "built": "2026-12-05",
+ "postings": 734,
+ "items": [
+  {
+   "cert": "Background check / clearances",
+   "postings": 600,
+   "required": 598,
+   "preferred": 0,
+   "share": 82,
+   "where": "Done by the employer; in PA, child-abuse, criminal and FBI clearances you can start yourself"
+  },
+  {
+   "cert": "Driver's license / clean record",
+   "postings": 428,
+   "required": 426,
+   "preferred": 0,
+   "share": 58,
+   "where": "Keep the license current and the record clean"
+  },
+  {
+   "cert": "CPR",
+   "postings": 118,
+   "required": 108,
+   "preferred": 1,
+   "share": 16,
+   "where": "Same course as first aid (adult and pediatric CPR/AED); 2 years"
+  },
+  {
+   "cert": "First Aid (standard)",
+   "postings": 109,
+   "required": 96,
+   "preferred": 2,
+   "share": 15,
+   "where": "Red Cross or American Heart Association; about $70–$130, often bundled with CPR/AED; 2 years"
+  },
+  {
+   "cert": "Lifeguard",
+   "postings": 73,
+   "required": 67,
+   "preferred": 0,
+   "share": 10,
+   "where": "Red Cross Lifeguarding at YMCAs and county pools"
+  },
+  {
+   "cert": "Bear safety / firearms",
+   "postings": 46,
+   "required": 45,
+   "preferred": 0,
+   "share": 6,
+   "where": ""
+  },
+  {
+   "cert": "AED",
+   "postings": 42,
+   "required": 37,
+   "preferred": 0,
+   "share": 6,
+   "where": "Part of CPR/AED courses"
+  },
+  {
+   "cert": "Chainsaw (e.g. S-212)",
+   "postings": 30,
+   "required": 23,
+   "preferred": 0,
+   "share": 4,
+   "where": "S-212 through state forestry or wildland fire academies, or Game of Logging"
+  },
+  {
+   "cert": "Wildland fire (S-130/190, red card)",
+   "postings": 28,
+   "required": 19,
+   "preferred": 1,
+   "share": 4,
+   "where": ""
+  },
+  {
+   "cert": "Boating / swift water",
+   "postings": 18,
+   "required": 17,
+   "preferred": 0,
+   "share": 2,
+   "where": ""
+  },
+  {
+   "cert": "CDL or 15-passenger van",
+   "postings": 17,
+   "required": 15,
+   "preferred": 0,
+   "share": 2,
+   "where": "Employer van training; some states require an endorsement"
+  },
+  {
+   "cert": "EMT",
+   "postings": 14,
+   "required": 13,
+   "preferred": 0,
+   "share": 2,
+   "where": ""
+  },
+  {
+   "cert": "Food handler / ServSafe",
+   "postings": 12,
+   "required": 12,
+   "preferred": 0,
+   "share": 2,
+   "where": ""
+  },
+  {
+   "cert": "Teaching certificate",
+   "postings": 12,
+   "required": 12,
+   "preferred": 0,
+   "share": 2,
+   "where": ""
+  },
+  {
+   "cert": "Pesticide applicator",
+   "postings": 4,
+   "required": 4,
+   "preferred": 0,
+   "share": 1,
+   "where": "State pesticide core exam (NJ DEP, PA Dept. of Agriculture)"
+  },
+  {
+   "cert": "Wilderness First Responder (WFR)",
+   "postings": 3,
+   "required": 2,
+   "preferred": 0,
+   "share": 0,
+   "where": "NOLS, SOLO, WMA, Aerie; about 70–80 hours, $700–$1,000; 2–3 years"
+  },
+  {
+   "cert": "Mandated reporter / youth protection",
+   "postings": 3,
+   "required": 2,
+   "preferred": 0,
+   "share": 0,
+   "where": ""
+  },
+  {
+   "cert": "Leave No Trace trainer",
+   "postings": 3,
+   "required": 1,
+   "preferred": 0,
+   "share": 0,
+   "where": "Leave No Trace Trainer course; 2 days, often under $100"
+  },
+  {
+   "cert": "Wilderness First Aid (WFA)",
+   "postings": 1,
+   "required": 1,
+   "preferred": 0,
+   "share": 0,
+   "where": "NOLS, SOLO, WMA, Red Cross; 16 hours over a weekend, $250–$350; 2 years"
+  },
+  {
+   "cert": "Raptor / wildlife handling or rehab permit",
+   "postings": 1,
+   "required": 0,
+   "preferred": 0,
+   "share": 0,
+   "where": ""
+  }
+ ],
+ "note": "Counts from job postings saved by omega-job-search (USAJOBS and Rutgers field, nature and education roles)."
+}
