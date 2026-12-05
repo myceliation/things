@@ -1,63 +1,72 @@
 {
- "built": "2026-12-04",
+ "built": "2026-12-05",
+ "top": 14010,
  "source": "Recent postings on the NAAEE environmental education job board (jobs.naaee.org)",
- "postings": 246,
+ "postings": 262,
  "items": [
   {
-   "cert": "First Aid (standard)",
-   "postings": 71,
-   "share": 29,
-   "required": 25,
-   "preferred": 12,
-   "where": "Red Cross or American Heart Association; about $70\u2013$130, often bundled with CPR/AED; 2 years"
-  },
-  {
    "cert": "CPR",
-   "postings": 67,
-   "share": 27,
-   "required": 24,
-   "preferred": 14,
+   "postings": 79,
+   "share": 30,
+   "required": 33,
+   "preferred": 18,
    "where": "Same course as first aid (adult and pediatric CPR/AED); 2 years"
   },
   {
+   "cert": "First Aid (standard)",
+   "postings": 78,
+   "share": 30,
+   "required": 31,
+   "preferred": 14,
+   "where": "Red Cross or American Heart Association; about $70\u2013$130, often bundled with CPR/AED; 2 years"
+  },
+  {
    "cert": "Background check / clearances",
-   "postings": 48,
-   "share": 20,
-   "required": 26,
-   "preferred": 11,
+   "postings": 63,
+   "share": 24,
+   "required": 33,
+   "preferred": 13,
    "where": "Done by the employer; in PA, child-abuse, criminal and FBI clearances you can start yourself"
   },
   {
    "cert": "Driver's license / clean record",
-   "postings": 26,
-   "share": 11,
-   "required": 13,
-   "preferred": 3,
+   "postings": 27,
+   "share": 10,
+   "required": 12,
+   "preferred": 5,
    "where": "Keep the license current and the record clean"
   },
   {
    "cert": "Wilderness First Responder (WFR)",
-   "postings": 21,
-   "share": 9,
-   "required": 2,
-   "preferred": 9,
+   "postings": 27,
+   "share": 10,
+   "required": 3,
+   "preferred": 11,
    "where": "NOLS, SOLO, WMA, Aerie; about 70\u201380 hours, $700\u2013$1,000; 2\u20133 years"
   },
   {
    "cert": "Wilderness First Aid (WFA)",
-   "postings": 19,
-   "share": 8,
-   "required": 5,
-   "preferred": 6,
+   "postings": 26,
+   "share": 10,
+   "required": 6,
+   "preferred": 8,
    "where": "NOLS, SOLO, WMA, Red Cross; 16 hours over a weekend, $250\u2013$350; 2 years"
   },
   {
-   "cert": "Chainsaw (e.g. S-212)",
-   "postings": 13,
+   "cert": "CDL or 15-passenger van",
+   "postings": 15,
+   "share": 6,
+   "required": 4,
+   "preferred": 4,
+   "where": "Employer van training; some states require an endorsement"
+  },
+  {
+   "cert": "Lifeguard",
+   "postings": 14,
    "share": 5,
-   "required": 0,
-   "preferred": 0,
-   "where": "S-212 through state forestry or wildland fire academies, or Game of Logging"
+   "required": 1,
+   "preferred": 3,
+   "where": "Red Cross Lifeguarding at YMCAs and county pools"
   },
   {
    "cert": "Leave No Trace trainer",
@@ -68,24 +77,16 @@
    "where": "Leave No Trace Trainer course; 2 days, often under $100"
   },
   {
-   "cert": "CDL or 15-passenger van",
+   "cert": "Chainsaw (e.g. S-212)",
    "postings": 13,
    "share": 5,
-   "required": 3,
-   "preferred": 4,
-   "where": "Employer van training; some states require an endorsement"
-  },
-  {
-   "cert": "Lifeguard",
-   "postings": 12,
-   "share": 5,
-   "required": 1,
-   "preferred": 3,
-   "where": "Red Cross Lifeguarding at YMCAs and county pools"
+   "required": 0,
+   "preferred": 0,
+   "where": "S-212 through state forestry or wildland fire academies, or Game of Logging"
   },
   {
    "cert": "Raptor / wildlife handling or rehab permit",
-   "postings": 8,
+   "postings": 7,
    "share": 3,
    "required": 1,
    "preferred": 0,
@@ -93,49 +94,57 @@
   },
   {
    "cert": "AED",
-   "postings": 5,
-   "share": 2,
-   "required": 2,
-   "preferred": 1,
+   "postings": 7,
+   "share": 3,
+   "required": 3,
+   "preferred": 2,
    "where": "Part of CPR/AED courses"
   },
   {
    "cert": "Teaching certificate",
-   "postings": 5,
+   "postings": 6,
+   "share": 2,
+   "required": 2,
+   "preferred": 1,
+   "where": ""
+  },
+  {
+   "cert": "Boating / swift water",
+   "postings": 4,
    "share": 2,
    "required": 1,
    "preferred": 1,
    "where": ""
   },
   {
-   "cert": "Pesticide applicator",
+   "cert": "Food handler / ServSafe",
    "postings": 4,
    "share": 2,
+   "required": 2,
+   "preferred": 0,
+   "where": ""
+  },
+  {
+   "cert": "Pesticide applicator",
+   "postings": 3,
+   "share": 1,
    "required": 0,
    "preferred": 1,
    "where": "State pesticide core exam (NJ DEP, PA Dept. of Agriculture)"
   },
   {
    "cert": "Certified Interpretive Guide (CIG)",
-   "postings": 3,
+   "postings": 2,
    "share": 1,
    "required": 1,
    "preferred": 0,
    "where": "National Association for Interpretation; 32 hours"
   },
   {
-   "cert": "Boating / swift water",
-   "postings": 3,
+   "cert": "Mandated reporter / youth protection",
+   "postings": 2,
    "share": 1,
-   "required": 0,
-   "preferred": 1,
-   "where": ""
-  },
-  {
-   "cert": "Bear safety / firearms",
-   "postings": 1,
-   "share": 0,
-   "required": 0,
+   "required": 1,
    "preferred": 0,
    "where": ""
   },
@@ -148,14 +157,6 @@
    "where": ""
   },
   {
-   "cert": "Food handler / ServSafe",
-   "postings": 1,
-   "share": 0,
-   "required": 1,
-   "preferred": 0,
-   "where": ""
-  },
-  {
    "cert": "EMT",
    "postings": 1,
    "share": 0,
@@ -164,13 +165,12 @@
    "where": ""
   },
   {
-   "cert": "Mandated reporter / youth protection",
+   "cert": "Bear safety / firearms",
    "postings": 1,
    "share": 0,
-   "required": 1,
-   "preferred": 0,
+   "required": 0,
+   "preferred": 1,
    "where": ""
   }
- ],
- "top": 13870
+ ]
 }
