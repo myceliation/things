@@ -121,7 +121,7 @@
  },
  "engage-drexel": {
   "checked": "2026-12-05",
-  "count": 63,
+  "count": 64,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -129,7 +129,7 @@
  },
  "engage-kean": {
   "checked": "2026-12-05",
-  "count": 153,
+  "count": 152,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -137,7 +137,7 @@
  },
  "engage-montclair": {
   "checked": "2026-12-05",
-  "count": 184,
+  "count": 183,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -145,7 +145,7 @@
  },
  "engage-njit": {
   "checked": "2026-12-05",
-  "count": 140,
+  "count": 139,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -674,7 +674,7 @@
  "r-newjersey": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
@@ -690,7 +690,7 @@
  "r-princeton": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
@@ -1178,10 +1178,10 @@
  "t-delaware-valley-orienteering-association": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error timed out>",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "rss",
+  "ok": true,
+  "url": "https://www.dvoa.org/feed/"
  },
  "t-delaware-valley-ornithological-club": {
   "checked": "2026-12-05",
@@ -1314,10 +1314,10 @@
  "t-franklin-mineral-museum-buckwheat-dump-c": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": null,
-  "method": "rss",
-  "ok": true,
-  "url": "https://franklinmineralmuseum.com/feed/"
+  "error": "HTTPError: HTTP Error 404: Not Found",
+  "method": null,
+  "ok": false,
+  "url": null
  },
  "t-franklin-ogdensburg-mineralogical-societ": {
   "checked": "2026-12-05",
@@ -1378,7 +1378,7 @@
  "t-golden-nugget-antique-flea-market": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error timed out>",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
@@ -1850,7 +1850,7 @@
  "t-nanticoke-lenni-lenape-powwow": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
   "method": null,
   "ok": false,
   "url": null
@@ -1986,7 +1986,7 @@
  "t-new-york-mineralogical-club": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error timed out>",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
   "method": null,
   "ok": false,
   "url": null
@@ -2130,7 +2130,7 @@
  "t-njesa-gem-mineral-show-and-outdoor-swap-": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
   "method": null,
   "ok": false,
   "url": null
@@ -2418,7 +2418,7 @@
  "t-project-management-capm-and-pmp": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
@@ -2873,11 +2873,11 @@
  },
  "t-washington-crossing-audubon-society": {
   "checked": "2026-12-05",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
+  "count": 10,
+  "error": null,
   "method": "rss",
   "ok": true,
-  "url": "https://www.washingtoncrossingaudubon.org/comments/feed/"
+  "url": "https://www.washingtoncrossingaudubon.org/feed/"
  },
  "t-wetland-professional-in-training-and-pws": {
   "checked": "2026-12-05",
@@ -3026,10 +3026,10 @@
  "uni-monmouth": {
   "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 502: Bad Gateway",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "rss",
+  "ok": true,
+  "url": "https://www.monmouth.edu/feed/"
  },
  "uni-princeton": {
   "checked": "2026-12-05",
