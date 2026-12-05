@@ -1,6 +1,6 @@
 {
  "agg-anjee": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -8,7 +8,7 @@
   "url": null
  },
  "agg-cdss": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -16,7 +16,7 @@
   "url": null
  },
  "agg-njba": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 9,
   "error": null,
   "method": "rss",
@@ -24,7 +24,7 @@
   "url": "https://njba38.wildapricot.org/events/RSS"
  },
  "agg-njpb": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -32,7 +32,7 @@
   "url": null
  },
  "agg-njstage": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -40,7 +40,7 @@
   "url": null
  },
  "agg-princetoninfo": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -48,7 +48,7 @@
   "url": "https://princetoninfo.com/feed/"
  },
  "agg-visitnj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -56,7 +56,7 @@
   "url": null
  },
  "agg-weirdnj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -64,15 +64,15 @@
   "url": "https://weirdnj.com/feed/"
  },
  "c-bayshore-center-at-bivalve": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null
  },
  "e-essex": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -80,7 +80,7 @@
   "url": null
  },
  "e-flatrock": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -88,7 +88,7 @@
   "url": "https://www.flatrockbrook.org/home?format=rss"
  },
  "e-littoral": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -96,15 +96,15 @@
   "url": null
  },
  "e-reevesreed": {
-  "checked": "2026-12-04",
-  "count": 20,
+  "checked": "2026-12-05",
+  "count": 23,
   "error": null,
   "method": "ics",
   "ok": true,
   "url": "https://www.reeves-reedarboretum.org/events/?ical=1"
  },
  "e-trailside": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 25,
   "error": null,
   "method": "rss",
@@ -112,15 +112,95 @@
   "url": "https://ucnj.org/feed/"
  },
  "efmls": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
   "ok": false,
   "url": null
  },
+ "engage-drexel": {
+  "checked": "2026-12-05",
+  "count": 63,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://drexel.campuslabs.com/engage/events.rss"
+ },
+ "engage-kean": {
+  "checked": "2026-12-05",
+  "count": 153,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://kean.campuslabs.com/engage/events.rss"
+ },
+ "engage-montclair": {
+  "checked": "2026-12-05",
+  "count": 184,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://montclair.campuslabs.com/engage/events.rss"
+ },
+ "engage-njit": {
+  "checked": "2026-12-05",
+  "count": 140,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://njit.campuslabs.com/engage/events.rss"
+ },
+ "engage-nyu": {
+  "checked": "2026-12-05",
+  "count": 200,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://nyu.campuslabs.com/engage/events.rss"
+ },
+ "engage-rider": {
+  "checked": "2026-12-05",
+  "count": 15,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://rider.campuslabs.com/engage/events.rss"
+ },
+ "engage-rowan": {
+  "checked": "2026-12-05",
+  "count": 200,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://rowan.campuslabs.com/engage/events.rss"
+ },
+ "engage-stockton": {
+  "checked": "2026-12-05",
+  "count": 82,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://stockton.campuslabs.com/engage/events.rss"
+ },
+ "engage-udel": {
+  "checked": "2026-12-05",
+  "count": 19,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://udel.campuslabs.com/engage/events.rss"
+ },
+ "engage-wpunj": {
+  "checked": "2026-12-05",
+  "count": 9,
+  "error": null,
+  "method": "engage",
+  "ok": true,
+  "url": "https://wpunj.campuslabs.com/engage/events.rss"
+ },
  "fi": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -128,7 +208,7 @@
   "url": null
  },
  "ganj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -136,15 +216,15 @@
   "url": null
  },
  "ieee-pcjs": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 1,
   "error": "ParseError: XML or text declaration not at start of entity: line 2, column 0",
   "method": "tribe",
   "ok": true,
-  "url": "https://site.ieee.org/pcjs/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+  "url": "https://site.ieee.org/pcjs/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-05"
  },
  "lib-atlantic": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error timed out>",
   "method": null,
@@ -152,7 +232,7 @@
   "url": null
  },
  "lib-burlington": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -160,7 +240,7 @@
   "url": "https://bcls.lib.nj.us/news/feed/"
  },
  "lib-camden": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -168,7 +248,7 @@
   "url": "https://www.camdencountylibrary.org/rss.xml"
  },
  "lib-capemay": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -176,7 +256,7 @@
   "url": null
  },
  "lib-gloucester": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -184,7 +264,7 @@
   "url": "https://www.gcls.org/feed/"
  },
  "lib-hunterdon": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -192,7 +272,7 @@
   "url": null
  },
  "lib-monmouth": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -200,7 +280,7 @@
   "url": "https://monmouthcountylib.org/feed/"
  },
  "lib-philly": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -208,7 +288,7 @@
   "url": null
  },
  "lib-princeton-events": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -216,7 +296,7 @@
   "url": null
  },
  "lib-somerset": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -224,7 +304,31 @@
   "url": null
  },
  "m-allevents": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-americanchestnutfoundationeven": {
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-atlasobscuraplacesandevents": {
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-campuseventsbeyondthecrawler": {
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -232,7 +336,7 @@
   "url": null
  },
  "m-disboard-nj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -240,7 +344,7 @@
   "url": null
  },
  "m-disboard-philly": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -248,7 +352,7 @@
   "url": null
  },
  "m-eventbrite": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -256,7 +360,7 @@
   "url": null
  },
  "m-fb-events": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -264,7 +368,15 @@
   "url": null
  },
  "m-fb-groups": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-hopewellnjnativeplantswapfaceb": {
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -272,7 +384,7 @@
   "url": null
  },
  "m-ig-deathcafe": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -280,7 +392,23 @@
   "url": null
  },
  "m-meetup-search": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-njcomthingstodoeventscalendar": {
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-nynjtrailconferencevolunteerda": {
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -288,7 +416,7 @@
   "url": null
  },
  "m-patch": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -296,7 +424,7 @@
   "url": null
  },
  "m-reddit-search": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -304,7 +432,15 @@
   "url": null
  },
  "m-uacnj-discord": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "manual source",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "m-visitnjeventsstatetourismcalen": {
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -312,7 +448,7 @@
   "url": null
  },
  "mindat-nj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -320,7 +456,7 @@
   "url": null
  },
  "mindat-ny": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -328,7 +464,7 @@
   "url": null
  },
  "mindat-pa": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -336,7 +472,7 @@
   "url": null
  },
  "mindat-shows": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
@@ -344,7 +480,7 @@
   "url": null
  },
  "mu-batona-hiking-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 7,
   "error": null,
   "method": "ics",
@@ -352,7 +488,7 @@
   "url": "https://www.meetup.com/Batona-Hiking-Club/events/ical/"
  },
  "mu-east-hanover-contra-dance": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "ics",
@@ -360,7 +496,7 @@
   "url": "https://www.meetup.com/East-Hanover-Contra-Dance/events/ical/"
  },
  "mu-ieee-princeton-central-jersey-section": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "ics",
@@ -368,7 +504,7 @@
   "url": "https://www.meetup.com/ieee-princeton-central-jersey-section/events/ical/"
  },
  "mu-nj-acoustic-music-in-the-park": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 5,
   "error": null,
   "method": "ics",
@@ -376,15 +512,15 @@
   "url": "https://www.meetup.com/nj-acoustic-music-in-the-park/events/ical/"
  },
  "mu-nj-dug": {
-  "checked": "2026-12-04",
-  "count": 5,
+  "checked": "2026-12-05",
+  "count": 10,
   "error": null,
   "method": "ics",
   "ok": true,
   "url": "https://www.meetup.com/NJ-DUG/events/ical/"
  },
  "mu-north-jersey-contra-dance": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "ics",
@@ -392,7 +528,7 @@
   "url": "https://www.meetup.com/north-jersey-contra-dance/events/ical/"
  },
  "mu-princeton-meeple-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -400,7 +536,7 @@
   "url": null
  },
  "mu-princetonbgc": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "ics",
@@ -408,7 +544,7 @@
   "url": "https://www.meetup.com/princetonbgc/events/ical/"
  },
  "mu-safetythirdracing-fpv-drone-racing": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "ics",
@@ -416,15 +552,23 @@
   "url": "https://www.meetup.com/safetythirdracing-fpv-drone-racing/events/ical/"
  },
  "njgws": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "manual source",
   "method": null,
   "ok": false,
   "url": null
  },
+ "npsnj-events": {
+  "checked": "2026-12-05",
+  "count": 6,
+  "error": null,
+  "method": "tribe",
+  "ok": true,
+  "url": "https://npsnj.org/wp-json/tribe/events/v1/events?per_page=50"
+ },
  "nsn-aaap": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -432,15 +576,23 @@
   "url": null
  },
  "nsn-uacnj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
  },
+ "pa-dcnr-events": {
+  "checked": "2026-12-05",
+  "count": 100,
+  "error": null,
+  "method": "localist",
+  "ok": true,
+  "url": "https://events.dcnr.pa.gov/api/2/events?days=365&pp=100"
+ },
  "park-burlington": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -448,7 +600,7 @@
   "url": null
  },
  "park-camden": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -456,15 +608,15 @@
   "url": null
  },
  "park-mercer": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
  },
  "park-morris": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "rss",
@@ -472,7 +624,7 @@
   "url": "https://www.morrisparks.net/feed/"
  },
  "park-ocean": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -480,7 +632,7 @@
   "url": null
  },
  "park-somerset": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -488,7 +640,7 @@
   "url": null
  },
  "pppl": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -496,7 +648,7 @@
   "url": null
  },
  "pu-events": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -504,7 +656,7 @@
   "url": null
  },
  "r-jerseyshore": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
@@ -512,7 +664,7 @@
   "url": null
  },
  "r-newbrunswicknj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
@@ -520,15 +672,15 @@
   "url": null
  },
  "r-newjersey": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
  },
  "r-philadelphia": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
@@ -536,15 +688,15 @@
   "url": null
  },
  "r-princeton": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
  },
  "r-urbexnj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
@@ -552,7 +704,7 @@
   "url": null
  },
  "t-academy-of-natural-sciences-of-drexel-un": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -560,7 +712,7 @@
   "url": null
  },
  "t-albert-music-hall-saturday-shows-and-pic": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -568,7 +720,7 @@
   "url": null
  },
  "t-alliance-fran-aise-de-princeton-conversa": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -576,7 +728,7 @@
   "url": null
  },
  "t-amateur-astronomers-association-of-new-y": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -584,7 +736,7 @@
   "url": null
  },
  "t-amateur-astronomers-association-of-princ": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -592,7 +744,7 @@
   "url": null
  },
  "t-amateur-radio-license-exams": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 15,
   "error": null,
   "method": "rss",
@@ -600,7 +752,7 @@
   "url": "https://www.arrl.org/arrl.rss"
  },
  "t-american-canoe-association-instructor-an": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -608,7 +760,7 @@
   "url": null
  },
  "t-american-entomological-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -616,7 +768,7 @@
   "url": null
  },
  "t-american-museum-of-natural-history-migno": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -624,7 +776,7 @@
   "url": null
  },
  "t-american-sign-language-classes": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -632,7 +784,7 @@
   "url": null
  },
  "t-amga-single-pitch-instructor-and-climbin": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -640,7 +792,7 @@
   "url": null
  },
  "t-appalachian-mountain-club-leadership-tra": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -648,7 +800,7 @@
   "url": "https://amc-ny.org/feed/"
  },
  "t-appel-farm-arts-labs": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -656,7 +808,7 @@
   "url": null
  },
  "t-archaeological-society-of-delaware": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -664,7 +816,7 @@
   "url": null
  },
  "t-archaeological-society-of-new-jersey": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -672,7 +824,7 @@
   "url": null
  },
  "t-art-students-league-of-new-york": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
   "method": null,
@@ -680,7 +832,7 @@
   "url": null
  },
  "t-arts-council-of-princeton": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -688,7 +840,7 @@
   "url": "https://artscouncilofprinceton.org/feed/"
  },
  "t-ase-certification-exams": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -696,7 +848,7 @@
   "url": null
  },
  "t-associate-wildlife-biologist-the-wildlif": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -704,7 +856,7 @@
   "url": null
  },
  "t-aws-azure-and-google-cloud-certification": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: ",
   "method": null,
@@ -712,7 +864,7 @@
   "url": null
  },
  "t-aws-certified-welder": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -720,7 +872,7 @@
   "url": null
  },
  "t-baldwin-s-book-barn": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "rss",
@@ -728,7 +880,7 @@
   "url": "https://bookbarn.com/feed/"
  },
  "t-barnes-foundation-free-first-sunday": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -736,7 +888,7 @@
   "url": null
  },
  "t-berlin-farmers-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -744,7 +896,7 @@
   "url": "https://berlinfarmersmarket.com/feed/"
  },
  "t-bindlestiff-books": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
   "method": null,
@@ -752,7 +904,7 @@
   "url": null
  },
  "t-bls-provider-and-heartsaver-american-hea": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -760,7 +912,7 @@
   "url": null
  },
  "t-bowman-s-hill-wildflower-preserve": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -768,7 +920,7 @@
   "url": "https://bhwp.org/feed/"
  },
  "t-brandywine-museum-of-art-free-1st-sunday": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -776,7 +928,7 @@
   "url": null
  },
  "t-burlington-county-radio-club-k2td": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -784,7 +936,7 @@
   "url": null
  },
  "t-buy-nothing-and-freecycle-groups": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -792,7 +944,7 @@
   "url": null
  },
  "t-cape-atlantic-rockhounds-spring-and-fall": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "method": null,
@@ -800,7 +952,7 @@
   "url": null
  },
  "t-cary-institute-of-ecosystem-studies": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -808,7 +960,7 @@
   "url": null
  },
  "t-catherine-project-readings-on-technology": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -816,7 +968,7 @@
   "url": null
  },
  "t-cdl-makerspace-at-infoage": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -824,7 +976,7 @@
   "url": null
  },
  "t-center-for-book-arts": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 12,
   "error": null,
   "method": "rss",
@@ -832,7 +984,7 @@
   "url": "https://centerforbookarts.org/feed"
  },
  "t-center-for-contemporary-art-figure-drawi": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -840,7 +992,7 @@
   "url": null
  },
  "t-central-jersey-woodworkers-association": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
   "method": null,
@@ -848,7 +1000,7 @@
   "url": null
  },
  "t-central-new-jersey-grotto-nss": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -856,7 +1008,7 @@
   "url": null
  },
  "t-central-new-jersey-mensa": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -864,7 +1016,7 @@
   "url": "https://cnj.us.mensa.org/feed/"
  },
  "t-certified-ecologist-ecological-society-o": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -872,7 +1024,7 @@
   "url": "https://esa.org/certification/feed/"
  },
  "t-certified-nursing-assistant-cna": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -880,7 +1032,7 @@
   "url": null
  },
  "t-certified-personal-trainer-nasm-ace-acsm": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -888,7 +1040,7 @@
   "url": null
  },
  "t-chatsworth-cranberry-festival": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -896,7 +1048,7 @@
   "url": null
  },
  "t-chelsea-flea": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -904,7 +1056,7 @@
   "url": "https://www.brooklynflea.com/new-index-2?format=rss"
  },
  "t-cicerone-certified-beer-server": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -912,7 +1064,7 @@
   "url": null
  },
  "t-cisco-ccna": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -920,7 +1072,7 @@
   "url": null
  },
  "t-civil-air-patrol-nj-wing-ground-search-r": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -928,7 +1080,7 @@
   "url": null
  },
  "t-collingwood-auction-flea-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -936,7 +1088,7 @@
   "url": null
  },
  "t-columbus-farmers-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -944,7 +1096,7 @@
   "url": null
  },
  "t-commercial-driver-license-cdl-training": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -952,7 +1104,7 @@
   "url": null
  },
  "t-comptia-a-network-and-security": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -960,7 +1112,7 @@
   "url": null
  },
  "t-conserve-wildlife-foundation-of-nj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -968,7 +1120,7 @@
   "url": "https://conservewildlifenj.org/feed/"
  },
  "t-cowtown-farmers-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 8,
   "error": null,
   "method": "rss",
@@ -976,7 +1128,7 @@
   "url": "https://www.cowtownfarmersmarket.com/feed/"
  },
  "t-cpr-aed-and-first-aid-american-red-cross": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -984,7 +1136,7 @@
   "url": null
  },
  "t-cranford-community-darkroom": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -992,7 +1144,7 @@
   "url": null
  },
  "t-d-r-greenway-land-trust": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1000,7 +1152,7 @@
   "url": "https://drgreenway.org/feed/"
  },
  "t-deep-search-metal-detecting-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "rss",
@@ -1008,7 +1160,7 @@
   "url": "https://www.deepsearchmdc.com/feed/"
  },
  "t-delaware-mineralogical-society-gem-miner": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
   "method": null,
@@ -1016,7 +1168,7 @@
   "url": null
  },
  "t-delaware-valley-earth-science-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1024,15 +1176,15 @@
   "url": null
  },
  "t-delaware-valley-orienteering-association": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": null,
-  "method": "rss",
-  "ok": true,
-  "url": "https://www.dvoa.org/feed/"
+  "error": "URLError: <urlopen error timed out>",
+  "method": null,
+  "ok": false,
+  "url": null
  },
  "t-delaware-valley-ornithological-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1040,7 +1192,7 @@
   "url": null
  },
  "t-delaware-valley-paleontological-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1048,7 +1200,7 @@
   "url": null
  },
  "t-dele-spanish-exams-instituto-cervantes": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1056,7 +1208,7 @@
   "url": null
  },
  "t-doylestown-bookshop-and-lahaska-bookshop": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1064,7 +1216,7 @@
   "url": null
  },
  "t-duke-farms": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1072,7 +1224,7 @@
   "url": "https://www.dukefarms.org/feed/"
  },
  "t-east-brunswick-friends-bargain-book-and-": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1080,7 +1232,7 @@
   "url": null
  },
  "t-edelman-fossil-park-museum-quarry-dig": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1088,7 +1240,7 @@
   "url": null
  },
  "t-embroiderers-guild-of-america-monmouth-c": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1096,7 +1248,7 @@
   "url": null
  },
  "t-englishtown-auction-sales-flea-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1104,7 +1256,7 @@
   "url": "https://englishtownauction.com/feed/"
  },
  "t-epa-section-608-refrigerant-certificatio": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1112,7 +1264,7 @@
   "url": null
  },
  "t-estate-sales-estatesales-net-and-estates": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1120,7 +1272,7 @@
   "url": null
  },
  "t-faa-part-107-remote-pilot-certificate": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1128,7 +1280,7 @@
   "url": null
  },
  "t-farley-s-bookshop": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1136,7 +1288,7 @@
   "url": null
  },
  "t-fema-independent-study-courses-ics-100-2": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1144,7 +1296,7 @@
   "url": null
  },
  "t-firefighter-i-nj-division-of-fire-safety": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1152,7 +1304,7 @@
   "url": null
  },
  "t-fleisher-art-memorial-tuition-free-class": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1160,15 +1312,15 @@
   "url": "https://fleisher.org/feed/"
  },
  "t-franklin-mineral-museum-buckwheat-dump-c": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "rss",
+  "ok": true,
+  "url": "https://franklinmineralmuseum.com/feed/"
  },
  "t-franklin-ogdensburg-mineralogical-societ": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1176,7 +1328,7 @@
   "url": null
  },
  "t-friends-of-the-library-book-sales": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1184,7 +1336,7 @@
   "url": null
  },
  "t-fubar-labs-open-hack": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1192,7 +1344,7 @@
   "url": "https://fubarlabs.org/feed/"
  },
  "t-genspace-community-biology-lab": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1200,7 +1352,7 @@
   "url": null
  },
  "t-gis-professional-gisp": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1208,7 +1360,7 @@
   "url": null
  },
  "t-glider-pilot-training-soaring-clubs": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1216,7 +1368,7 @@
   "url": null
  },
  "t-goethe-zertifikat-german-exams": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1224,15 +1376,15 @@
   "url": null
  },
  "t-golden-nugget-antique-flea-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
  },
  "t-goodwill-nynj-stores-northern-nj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1240,7 +1392,7 @@
   "url": "https://www.goodwillnynj.org/feed/"
  },
  "t-google-and-ibm-career-certificates-cours": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1248,7 +1400,7 @@
   "url": null
  },
  "t-grand-bazaar-nyc": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1256,7 +1408,7 @@
   "url": null
  },
  "t-great-books-discussion-groups-shared-inq": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1264,7 +1416,7 @@
   "url": "https://www.greatbooks.org/feed/"
  },
  "t-griffin-howe-3d-archery-shoots-and-leagu": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1272,7 +1424,7 @@
   "url": null
  },
  "t-grounds-for-sculpture": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1280,7 +1432,7 @@
   "url": "https://www.groundsforsculpture.org/feed/"
  },
  "t-guild-of-book-workers-delaware-valley-ch": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1288,7 +1440,7 @@
   "url": null
  },
  "t-habitat-for-humanity-restores": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1296,7 +1448,7 @@
   "url": null
  },
  "t-hive76": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1304,7 +1456,7 @@
   "url": "https://www.hive76.org/feed/"
  },
  "t-horn-farm-center-wilderness-and-survival": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1312,7 +1464,7 @@
   "url": "https://hornfarmcenter.org/feed/"
  },
  "t-howell-living-history-farm": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1320,15 +1472,15 @@
   "url": null
  },
  "t-hsk-chinese-exam": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "TimeoutError: The read operation timed out",
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
  },
  "t-hunterdon-art-museum": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 401: Unauthorized",
   "method": null,
@@ -1336,7 +1488,7 @@
   "url": null
  },
  "t-hunterdon-county-rug-artisans-guild": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1344,7 +1496,7 @@
   "url": null
  },
  "t-ieee-princeton-central-jersey-section": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 1,
   "error": null,
   "method": "rss",
@@ -1352,7 +1504,7 @@
   "url": "https://site.ieee.org/feed/"
  },
  "t-igda-philly": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -1360,7 +1512,7 @@
   "url": null
  },
  "t-independence-seaport-museum-seaport-boat": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1368,7 +1520,7 @@
   "url": null
  },
  "t-independent-bookstore-day": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1376,7 +1528,7 @@
   "url": null
  },
  "t-inelda-end-of-life-doula-training": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1384,7 +1536,7 @@
   "url": null
  },
  "t-infoage-science-history-museums-camp-eva": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1392,7 +1544,7 @@
   "url": "https://www.infoage.org/feed/"
  },
  "t-isa-certified-arborist": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1400,7 +1552,7 @@
   "url": null
  },
  "t-jersey-shore-arts-center-jewelry-making": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1408,7 +1560,7 @@
   "url": null
  },
  "t-jlpt-japanese-exam": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1416,7 +1568,7 @@
   "url": "https://aatj.org/feed/"
  },
  "t-kinokuniya-new-jersey": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1424,7 +1576,7 @@
   "url": null
  },
  "t-labyrinth-books": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1432,7 +1584,7 @@
   "url": null
  },
  "t-lbi-foundation-of-the-arts-and-sciences": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1440,7 +1592,7 @@
   "url": "https://lbifoundation.org/feed/"
  },
  "t-leave-no-trace-master-educator": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1448,7 +1600,7 @@
   "url": null
  },
  "t-leave-no-trace-trainer-level-1-instructo": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1456,7 +1608,7 @@
   "url": null
  },
  "t-liberty-science-center-lsc-after-dark-21": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1464,7 +1616,7 @@
   "url": null
  },
  "t-licensed-massage-and-bodywork-therapist": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1472,7 +1624,7 @@
   "url": null
  },
  "t-lifeguard-and-water-safety-instructor-re": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1480,7 +1632,7 @@
   "url": null
  },
  "t-linux-professional-institute-and-red-hat": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1488,7 +1640,7 @@
   "url": "https://www.lpi.org/feed/"
  },
  "t-longwood-gardens-continuing-education": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1496,7 +1648,7 @@
   "url": null
  },
  "t-m-tter-museum-meet-geek-talks": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1504,7 +1656,7 @@
   "url": null
  },
  "t-martin-guitar-foundation-luthier-lab-ncc": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -1512,7 +1664,7 @@
   "url": null
  },
  "t-mccc-funeral-service-certificate-mortuar": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1520,15 +1672,15 @@
   "url": null
  },
  "t-mental-health-first-aid": {
-  "checked": "2026-12-04",
-  "count": 26,
+  "checked": "2026-12-05",
+  "count": 24,
   "error": null,
   "method": "ics",
   "ok": true,
   "url": "https://mentalhealthfirstaid.org/events/?ical=1"
  },
  "t-mercer-county-fire-academy-emt-basic-mcc": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1536,7 +1688,7 @@
   "url": null
  },
  "t-mercer-county-library-poetry-circle": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1544,7 +1696,7 @@
   "url": null
  },
  "t-mercer-museum-moravian-tile-works": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1552,15 +1704,15 @@
   "url": "https://www.mercermuseum.org/feed/"
  },
  "t-michener-art-museum-free-2nd-sundays": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 41,
   "error": null,
   "method": "tribe",
   "ok": true,
-  "url": "https://www.michenerartmuseum.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+  "url": "https://www.michenerartmuseum.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-05"
  },
  "t-mid-state-beekeepers-association": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1568,7 +1720,7 @@
   "url": null
  },
  "t-middletown-library-genealogy-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1576,7 +1728,7 @@
   "url": null
  },
  "t-middletown-library-makerspace": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 1,
   "error": null,
   "method": "rss",
@@ -1584,7 +1736,7 @@
   "url": "https://www.mtpl.org/feed/"
  },
  "t-mineral-treasures-fossil-fair": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1592,7 +1744,7 @@
   "url": null
  },
  "t-modern-states-clep-free-college-credit-b": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1600,7 +1752,7 @@
   "url": null
  },
  "t-mohonk-preserve": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1608,7 +1760,7 @@
   "url": null
  },
  "t-monmouth-county-audubon-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1616,7 +1768,7 @@
   "url": null
  },
  "t-monmouth-county-cert": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 3,
   "error": null,
   "method": "rss",
@@ -1624,7 +1776,7 @@
   "url": "https://mcsonj.org/feed/"
  },
  "t-monmouth-county-park-system-naturalist-p": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1632,7 +1784,7 @@
   "url": null
  },
  "t-monmouth-county-vocational-adult-educati": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1640,7 +1792,7 @@
   "url": null
  },
  "t-monmouth-museum-guided-fossil-hunts": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 20,
   "error": null,
   "method": "rss",
@@ -1648,7 +1800,7 @@
   "url": "https://www.monmouthmuseum.org/blog-feed.xml"
  },
  "t-monmouth-writers-group-howell-library": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1656,7 +1808,7 @@
   "url": null
  },
  "t-montclair-art-museum-yard-school-of-art": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1664,7 +1816,7 @@
   "url": null
  },
  "t-montclair-book-center": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1672,7 +1824,7 @@
   "url": null
  },
  "t-morris-arboretum-gardens-penn": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1680,15 +1832,15 @@
   "url": null
  },
  "t-mt-cuba-center": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 50,
   "error": null,
   "method": "tribe",
   "ok": true,
-  "url": "https://mtcubacenter.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+  "url": "https://mtcubacenter.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-05"
  },
  "t-nai-certified-interpretive-guide": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -1696,7 +1848,7 @@
   "url": null
  },
  "t-nanticoke-lenni-lenape-powwow": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1704,7 +1856,7 @@
   "url": null
  },
  "t-native-plant-society-of-nj-mercer-chapte": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1712,7 +1864,7 @@
   "url": "https://npsnj.org/feed/"
  },
  "t-nawcc-chapter-142-central-nj-clock-and-w": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1720,7 +1872,7 @@
   "url": null
  },
  "t-nawcc-chapter-25-new-jersey": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1728,7 +1880,7 @@
   "url": null
  },
  "t-nazareth-guitar-institute": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1736,7 +1888,7 @@
   "url": null
  },
  "t-nerd-nite-philadelphia": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1744,7 +1896,7 @@
   "url": "https://philadelphia.nerdnite.com/feed/"
  },
  "t-new-brunswick-bike-library-and-bike-exch": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 3,
   "error": null,
   "method": "rss",
@@ -1752,7 +1904,7 @@
   "url": "http://nbbikeexchange.org/feed/"
  },
  "t-new-jersey-antique-radio-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
   "method": null,
@@ -1760,7 +1912,7 @@
   "url": null
  },
  "t-new-jersey-astronomical-association-paul": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1768,7 +1920,7 @@
   "url": "https://www.njaa.org/blog-feed.xml"
  },
  "t-new-jersey-folk-festival": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -1776,7 +1928,7 @@
   "url": "https://njfolkfest.org/feed/"
  },
  "t-new-jersey-museum-of-transportation-pine": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -1784,7 +1936,7 @@
   "url": null
  },
  "t-new-jersey-mycological-association-njma": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1792,7 +1944,7 @@
   "url": null
  },
  "t-new-jersey-punk-rock-flea-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1800,7 +1952,7 @@
   "url": null
  },
  "t-new-jersey-search-and-rescue-njsar": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 3,
   "error": null,
   "method": "rss",
@@ -1808,7 +1960,7 @@
   "url": "https://www.njsar.org/feed/"
  },
  "t-new-jersey-sheep-and-fiber-festival": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1816,7 +1968,7 @@
   "url": "https://njsheep.net/feed/"
  },
  "t-new-jersey-woodturners": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1824,7 +1976,7 @@
   "url": null
  },
  "t-new-york-botanical-garden-adult-educatio": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1832,15 +1984,15 @@
   "url": "https://www.nybg.org/feed/"
  },
  "t-new-york-mineralogical-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
  },
  "t-new-york-mycological-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1848,7 +2000,7 @@
   "url": "https://www.newyorkmyc.org/feed/"
  },
  "t-new-york-paleontological-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
   "method": null,
@@ -1856,7 +2008,7 @@
   "url": null
  },
  "t-new-york-state-archaeological-associatio": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "method": null,
@@ -1864,15 +2016,15 @@
   "url": null
  },
  "t-nj-audubon-plainsboro-preserve": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": "ParseError: XML or text declaration not at start of entity: line 3, column 4",
   "method": "tribe",
   "ok": true,
-  "url": "https://njaudubon.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+  "url": "https://njaudubon.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-05"
  },
  "t-nj-bike-exchange-trenton-ewing": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1880,7 +2032,7 @@
   "url": null
  },
  "t-nj-boating-safety-certificate-coast-guar": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -1888,7 +2040,7 @@
   "url": null
  },
  "t-nj-certified-pesticide-applicator": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1896,7 +2048,7 @@
   "url": null
  },
  "t-nj-community-college-opportunity-grant": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -1904,7 +2056,7 @@
   "url": null
  },
  "t-nj-forest-fire-service-part-time-wildlan": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1912,7 +2064,7 @@
   "url": null
  },
  "t-nj-hunter-education-firearm-and-bow": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1920,7 +2072,7 @@
   "url": null
  },
  "t-nj-licensed-tree-expert-exam-prep-nj-soc": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1928,7 +2080,7 @@
   "url": null
  },
  "t-nj-motorcycle-safety-education-program-b": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1936,7 +2088,7 @@
   "url": null
  },
  "t-nj-notary-public-commission": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -1944,7 +2096,7 @@
   "url": null
  },
  "t-nj-police-and-fire-dispatcher-9-1-1-tele": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1952,7 +2104,7 @@
   "url": null
  },
  "t-nj-real-estate-salesperson-license": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1960,7 +2112,7 @@
   "url": null
  },
  "t-nj-registered-apprenticeships-electrical": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1968,7 +2120,7 @@
   "url": null
  },
  "t-nj-water-and-wastewater-operator-license": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -1976,15 +2128,15 @@
   "url": null
  },
  "t-njesa-gem-mineral-show-and-outdoor-swap-": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
   "method": null,
   "ok": false,
   "url": null
  },
  "t-north-jersey-gem-mineral-fossil-show": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -1992,7 +2144,7 @@
   "url": "https://morrismuseum.org/feed"
  },
  "t-noyes-arts-garage-life-drawing": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2000,7 +2152,7 @@
   "url": null
  },
  "t-ny-nj-trail-conference-trail-crews-and-e": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 12,
   "error": null,
   "method": "rss",
@@ -2008,7 +2160,7 @@
   "url": "https://www.nynjtc.org/feed/"
  },
  "t-ocean-county-cert": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2016,7 +2168,7 @@
   "url": null
  },
  "t-ocean-county-ems-academy-free-emt-basic": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -2024,7 +2176,7 @@
   "url": null
  },
  "t-ocean-county-library-sparks-s-lab-makers": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2032,7 +2184,7 @@
   "url": null
  },
  "t-ocean-monmouth-amateur-radio-club-n2mo": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2040,7 +2192,7 @@
   "url": null
  },
  "t-ocvts-adult-evening-welding-aws-certific": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2048,7 +2200,7 @@
   "url": null
  },
  "t-orange-county-mineral-society-gem-fossil": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2056,7 +2208,7 @@
   "url": "https://www.orangecountymineralsocietynewyork.com/blog/feeds"
  },
  "t-osha-10-and-osha-30-construction-and-gen": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2064,7 +2216,7 @@
   "url": null
  },
  "t-outdoor-club-of-south-jersey": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2072,7 +2224,7 @@
   "url": null
  },
  "t-outdoor-emergency-care-national-ski-patr": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 401: Unauthorized",
   "method": null,
@@ -2080,7 +2232,7 @@
   "url": null
  },
  "t-pax-unplugged": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2088,7 +2240,7 @@
   "url": null
  },
  "t-pennsylvania-academy-of-the-fine-arts-co": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2096,7 +2248,7 @@
   "url": null
  },
  "t-pennsylvania-master-naturalist": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2104,7 +2256,7 @@
   "url": "https://pamasternaturalist.org/feed/"
  },
  "t-perkins-center-for-the-arts": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2112,7 +2264,7 @@
   "url": "https://perkinsarts.org/feed/"
  },
  "t-peters-valley-school-of-craft": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2120,7 +2272,7 @@
   "url": null
  },
  "t-pharmacy-technician-ptcb": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2128,7 +2280,7 @@
   "url": "https://ptcb.org/feed/"
  },
  "t-philadelphia-botanical-club": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2136,7 +2288,7 @@
   "url": "https://www.philbotclub.org/feed/"
  },
  "t-philadelphia-museum-of-art-pay-what-you-": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2144,7 +2296,7 @@
   "url": null
  },
  "t-philly-game-mechanics": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2152,7 +2304,7 @@
   "url": "https://www.phillygamemechanics.com/feed/"
  },
  "t-phlebotomy-technician": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2160,15 +2312,15 @@
   "url": null
  },
  "t-pinelands-preservation-alliance": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 50,
   "error": null,
   "method": "tribe",
   "ok": true,
-  "url": "https://pinelandsalliance.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+  "url": "https://pinelandsalliance.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-05"
  },
  "t-pinelands-short-course-stockton": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2176,7 +2328,7 @@
   "url": null
  },
  "t-pint-of-science-2027": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2184,7 +2336,7 @@
   "url": null
  },
  "t-pnra-row-in-the-barge-learn-to-row": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 40,
   "error": null,
   "method": "rss",
@@ -2192,7 +2344,7 @@
   "url": "https://www.rowpnra.org/feed/"
  },
  "t-pppl-science-on-saturday": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2200,7 +2352,7 @@
   "url": null
  },
  "t-princeton-academy-of-art-open-studio-fig": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2208,7 +2360,7 @@
   "url": null
  },
  "t-princeton-acm-ieee-computer-society-talk": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2216,7 +2368,7 @@
   "url": null
  },
  "t-princeton-country-dancers-weekly-contra": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2224,7 +2376,7 @@
   "url": null
  },
  "t-princeton-folk-music-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2232,7 +2384,7 @@
   "url": null
  },
  "t-princeton-public-library-writers-room-an": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 11,
   "error": null,
   "method": "rss",
@@ -2240,7 +2392,7 @@
   "url": "https://princetonlibrary.org/feed/"
  },
  "t-princeton-university-public-lectures": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2248,7 +2400,7 @@
   "url": null
  },
  "t-private-pilot-certificate": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2256,7 +2408,7 @@
   "url": null
  },
  "t-project-learning-tree-workshops-nj-schoo": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "method": null,
@@ -2264,7 +2416,7 @@
   "url": null
  },
  "t-project-management-capm-and-pmp": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2272,7 +2424,7 @@
   "url": null
  },
  "t-project-wet-and-project-wild-educator-wo": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2280,7 +2432,7 @@
   "url": null
  },
  "t-public-auctions-auctionzip-and-hibid": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2288,7 +2440,7 @@
   "url": null
  },
  "t-quickbooks-and-bookkeeping-certificates": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2296,7 +2448,7 @@
   "url": null
  },
  "t-repair-caf-garden-state-network": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2304,7 +2456,7 @@
   "url": null
  },
  "t-rice-s-market": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2312,15 +2464,15 @@
   "url": "https://www.ricesmarket.com/welcome?format=rss"
  },
  "t-roebling-chapter-society-for-industrial-": {
-  "checked": "2026-12-04",
-  "count": 10,
-  "error": null,
-  "method": "rss",
-  "ok": true,
-  "url": "https://www.sia-web.org/feed/"
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+  "method": null,
+  "ok": false,
+  "url": null
  },
  "t-rutgers-environmental-stewards": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2328,7 +2480,7 @@
   "url": "https://envirostewards.rutgers.edu/feed/"
  },
  "t-rutgers-geology-museum": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 1,
   "error": null,
   "method": "rss",
@@ -2336,7 +2488,7 @@
   "url": "https://geologymuseum.rutgers.edu/?format=feed&type=rss"
  },
  "t-rutgers-gis-for-wetland-professionals": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2344,7 +2496,7 @@
   "url": "https://cpe.rutgers.edu/feed/"
  },
  "t-rutgers-identification-of-wetland-plants": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2352,7 +2504,7 @@
   "url": "https://cpe.rutgers.edu/feed/"
  },
  "t-rutgers-introduction-to-wetland-identifi": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2360,7 +2512,7 @@
   "url": "https://cpe.rutgers.edu/feed/"
  },
  "t-rutgers-master-gardener-monmouth": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2368,7 +2520,7 @@
   "url": "https://monmouth.njaes.rutgers.edu/feed/"
  },
  "t-rutgers-master-gardener-ocean": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2376,7 +2528,7 @@
   "url": "https://ocean.njaes.rutgers.edu/feed/"
  },
  "t-rutgers-master-gardener-other-counties": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -2384,7 +2536,7 @@
   "url": null
  },
  "t-rutgers-ocpe-tree-courses-hazard-trees-c": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2392,7 +2544,7 @@
   "url": "https://cpe.rutgers.edu/feed/"
  },
  "t-rutgers-online-bee-ginner-s-beekeeping": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2400,7 +2552,7 @@
   "url": "https://cpe.rutgers.edu/feed/"
  },
  "t-rutgers-school-of-public-health-40-hour-": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2408,7 +2560,7 @@
   "url": null
  },
  "t-rutgers-wetland-delineation-certificate": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2416,7 +2568,7 @@
   "url": "https://cpe.rutgers.edu/feed/"
  },
  "t-saf-certified-forester": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 401: Unauthorized",
   "method": null,
@@ -2424,7 +2576,7 @@
   "url": null
  },
  "t-salvation-army-family-stores": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2432,7 +2584,7 @@
   "url": null
  },
  "t-savers-and-2nd-ave-thrift-stores": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -2440,7 +2592,7 @@
   "url": null
  },
  "t-saylor-academy-direct-credit": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -2448,7 +2600,7 @@
   "url": null
  },
  "t-science-history-institute": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2456,7 +2608,7 @@
   "url": null
  },
  "t-science-on-tap-philadelphia": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2464,7 +2616,7 @@
   "url": "https://www.scienceontapphilly.com/home?format=rss"
  },
  "t-scuba-open-water-diver-padi-ssi-naui": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2472,7 +2624,7 @@
   "url": null
  },
  "t-second-life-bikes": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2480,7 +2632,7 @@
   "url": "https://www.secondlifebikes.org/feed/"
  },
  "t-servsafe-food-protection-manager": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2488,7 +2640,7 @@
   "url": null
  },
  "t-skywarn-storm-spotter-training-nws-mount": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -2496,7 +2648,7 @@
   "url": null
  },
  "t-society-for-pennsylvania-archaeology-loc": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 4,
   "error": null,
   "method": "rss",
@@ -2504,7 +2656,7 @@
   "url": "https://pennsylvaniaarchaeology.com/feed/"
  },
  "t-south-jersey-guild-of-spinners-and-handw": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "method": null,
@@ -2512,7 +2664,7 @@
   "url": null
  },
  "t-spring-nj-gem-show-nj-mineral-fossil-gem": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2520,7 +2672,7 @@
   "url": "https://hartgem.show/feed/"
  },
  "t-sterling-hill-mining-museum-mine-tours-a": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2528,7 +2680,7 @@
   "url": null
  },
  "t-stop-the-bleed": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2536,7 +2688,7 @@
   "url": null
  },
  "t-strand-book-store": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2544,7 +2696,7 @@
   "url": null
  },
  "t-tcf-canada-exam-l-alliance-new-york-mont": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2552,7 +2704,7 @@
   "url": "https://lallianceny.org/feed/"
  },
  "t-teatown-lake-reservation": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2560,7 +2712,7 @@
   "url": "https://www.teatown.org/feed/"
  },
  "t-tefl-and-celta-teaching-certificates": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2568,7 +2720,7 @@
   "url": null
  },
  "t-the-clay-studio": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2576,15 +2728,15 @@
   "url": null
  },
  "t-the-explorers-club": {
-  "checked": "2026-12-04",
-  "count": 13,
+  "checked": "2026-12-05",
+  "count": 12,
   "error": null,
   "method": "tribe",
   "ok": true,
-  "url": "https://www.explorers.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-04"
+  "url": "https://www.explorers.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-05"
  },
  "t-the-folk-project-swingin-tern-contra-dan": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2592,7 +2744,7 @@
   "url": "https://folkproject.org/feed/"
  },
  "t-the-halide-project-community-darkroom": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2600,7 +2752,7 @@
   "url": null
  },
  "t-the-raptor-trust": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2608,7 +2760,7 @@
   "url": null
  },
  "t-the-watershed-institute": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 9,
   "error": null,
   "method": "rss",
@@ -2616,7 +2768,7 @@
   "url": "https://thewatershed.org/feed/"
  },
  "t-toool-philly-lockpicking-night": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 40,
   "error": null,
   "method": "rss",
@@ -2624,7 +2776,7 @@
   "url": "https://iffybooks.net/feed/"
  },
  "t-torrey-botanical-society": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2632,7 +2784,7 @@
   "url": "https://www.torreybotanical.org/feed/"
  },
  "t-tracker-school": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 400: Bad Request",
   "method": null,
@@ -2640,7 +2792,7 @@
   "url": null
  },
  "t-tri-state-bird-rescue-research": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2648,7 +2800,7 @@
   "url": null
  },
  "t-tyler-arboretum": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2656,7 +2808,7 @@
   "url": "https://tylerarboretum.org/feed/"
  },
  "t-uacnj-observatory-jenny-jump": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2664,7 +2816,7 @@
   "url": null
  },
  "t-university-of-delaware-mineralogical-mus": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2672,7 +2824,7 @@
   "url": null
  },
  "t-us-sailing-basic-keelboat-and-instructor": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2680,15 +2832,15 @@
   "url": null
  },
  "t-valley-forge-fossil-day": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
   "method": null,
   "ok": false,
   "url": null
  },
  "t-vintage-computer-federation-museum": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2696,7 +2848,7 @@
   "url": "https://vcfed.org/feed/"
  },
  "t-visual-arts-center-of-new-jersey": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2704,7 +2856,7 @@
   "url": "https://www.artcenternj.org/feed/"
  },
  "t-wagner-free-institute-of-science": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2712,7 +2864,7 @@
   "url": null
  },
  "t-ward-museum-of-wildfowl-art": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 2,
   "error": null,
   "method": "rss",
@@ -2720,15 +2872,15 @@
   "url": "https://wardfdn.org/feed/"
  },
  "t-washington-crossing-audubon-society": {
-  "checked": "2026-12-04",
-  "count": 10,
-  "error": null,
+  "checked": "2026-12-05",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error messag",
   "method": "rss",
   "ok": true,
-  "url": "https://www.washingtoncrossingaudubon.org/feed/"
+  "url": "https://www.washingtoncrossingaudubon.org/comments/feed/"
  },
  "t-wetland-professional-in-training-and-pws": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2736,7 +2888,7 @@
   "url": null
  },
  "t-wetlands-institute": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2744,7 +2896,7 @@
   "url": "https://wetlandsinstitute.org/feed/"
  },
  "t-wheaton-arts-glass": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2752,7 +2904,7 @@
   "url": "https://www.wheatonarts.org/feed/"
  },
  "t-whitesbog-blueberry-summer-fest": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2760,7 +2912,7 @@
   "url": "https://whitesbog.org/feed/"
  },
  "t-whitesbog-village": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2768,7 +2920,7 @@
   "url": "https://whitesbog.org/feed/"
  },
  "t-wilderness-first-aid-pinelands-adventure": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 7,
   "error": null,
   "method": "rss",
@@ -2776,7 +2928,7 @@
   "url": "https://www.pinelandsadventures.org/feed/"
  },
  "t-wilderness-first-aid-solo-nols-wma-red-c": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
   "method": null,
@@ -2784,7 +2936,7 @@
   "url": null
  },
  "t-wilderness-first-responder-nols-at-amc-m": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 12,
   "error": null,
   "method": "rss",
@@ -2792,7 +2944,7 @@
   "url": "https://www.nols.edu/feed/"
  },
  "t-wilderness-first-responder-wilderness-me": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2800,7 +2952,7 @@
   "url": null
  },
  "t-wildman-steve-brill-foraging-tours": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2808,7 +2960,7 @@
   "url": null
  },
  "t-women-s-studio-workshop": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2816,7 +2968,7 @@
   "url": null
  },
  "t-woodford-cedar-run-wildlife-refuge": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2824,7 +2976,7 @@
   "url": null
  },
  "t-word-bookstore": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2832,7 +2984,7 @@
   "url": null
  },
  "t-world-oddities-expo-philly": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 10,
   "error": null,
   "method": "rss",
@@ -2840,7 +2992,7 @@
   "url": "https://worldodditiesexpo.com/feed/"
  },
  "t-wset-wine-and-spirits-courses": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2848,7 +3000,7 @@
   "url": null
  },
  "t-yard-and-garage-sales-gsalr": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2856,7 +3008,7 @@
   "url": null
  },
  "t-yoga-teacher-training-200-hour": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
@@ -2864,7 +3016,7 @@
   "url": "https://yogaalliance.org/feed/"
  },
  "uni-ias": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2872,15 +3024,15 @@
   "url": null
  },
  "uni-monmouth": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
-  "error": null,
-  "method": "rss",
-  "ok": true,
-  "url": "https://www.monmouth.edu/feed/"
+  "error": "HTTPError: HTTP Error 502: Bad Gateway",
+  "method": null,
+  "ok": false,
+  "url": null
  },
  "uni-princeton": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2888,7 +3040,7 @@
   "url": null
  },
  "uni-rider": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2896,7 +3048,7 @@
   "url": null
  },
  "uni-rowan": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Server Error",
   "method": null,
@@ -2904,7 +3056,7 @@
   "url": null
  },
  "uni-rutgers": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": null,
@@ -2912,7 +3064,7 @@
   "url": null
  },
  "uni-stockton": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
@@ -2920,7 +3072,7 @@
   "url": null
  },
  "uni-tcnj": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
@@ -2928,7 +3080,7 @@
   "url": null
  },
  "whitesbog": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "count": 0,
   "error": null,
   "method": "rss",
