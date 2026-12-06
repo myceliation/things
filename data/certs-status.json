@@ -1,156 +1,156 @@
 {
  "inelda": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "jrs": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "lalliance": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 3,
   "error": null,
   "ok": true
  },
  "lnt": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "mawfa": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 4,
   "error": null,
   "ok": true
  },
  "mccc-ps": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 56,
   "error": null,
   "ok": true
  },
  "mcvsd": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "ok": false
  },
  "nai": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "nj-plt": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not found",
   "ok": false
  },
  "nj-wild": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "njffs": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "njmvc-msep": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "njsoc": {
-  "checked": "2026-12-05",
-  "count": 5,
+  "checked": "2026-12-06",
+  "count": 4,
   "error": null,
   "ok": true
  },
  "nols": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 1,
   "error": null,
   "ok": true
  },
  "ocean-cert": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "ocean-ems": {
-  "checked": "2026-12-05",
-  "count": 1,
+  "checked": "2026-12-06",
+  "count": 0,
   "error": null,
   "ok": true
  },
  "ocvts": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 1,
   "error": null,
   "ok": true
  },
  "pamn": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 2,
   "error": null,
   "ok": true
  },
  "pamwsteward": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": null,
   "ok": true
  },
  "rcbc-boat": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "ok": false
  },
  "rutgers-env": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 1,
   "error": null,
   "ok": true
  },
  "rutgers-landscape": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 1,
   "error": null,
   "ok": true
  },
  "rutgers-sph": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 146,
   "error": null,
   "ok": true
  },
  "rutgers-wetlands": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 1,
   "error": null,
   "ok": true
  },
  "solo": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
   "ok": false
  },
  "wma": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "count": 0,
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "ok": false
