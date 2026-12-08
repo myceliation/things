@@ -135,11 +135,13 @@ const PLC={park:["Parks and preserves","#3f8f3a","out"],trailhead:["Trailheads",
  museum:["Museums and galleries","#6a1b9a","see"],zoo:["Zoos and aquariums","#2e7d32","see"],sight:["Attractions","#8e24aa","see"],obs:["Observatories and planetariums","#283593","see"],
  cafe:["Cafés","#a1887f","nook"],catcafe:["Cat, board-game and book cafés","#d81b60","nook"],lib:["Libraries","#1565c0","nook"],archive:["Archives","#37474f","nook"],
  seed:["Seed banks, seed and tool libraries","#827717","nook"],bookcase:["Little free libraries","#90a4ae","nook"],hack:["Hackerspaces and makerspaces","#3949ab","nook"],comm:["Community and arts centres","#ef6c00","nook"],
- books:["Bookshops","#546e7a","shop"],thrift:["Thrift, charity and antique shops","#78909c","shop"],hobby:["Game, comic, record and hobby shops","#e53935","shop"],coop:["Co-ops","#f9a825","shop"],market:["Markets","#ff8f00","shop"]};
-const PGRP={out:"Outdoors, sport and fitness",earth:"Rocks and archaeology",see:"Day visits",nook:"Cafés, libraries and other nooks",shop:"Shops and markets"};
+ books:["Bookshops","#546e7a","shop"],thrift:["Thrift, charity and antique shops","#78909c","shop"],hobby:["Game, comic, record and hobby shops","#e53935","shop"],coop:["Co-ops","#f9a825","shop"],market:["Markets","#ff8f00","shop"],
+ bakery:["Bakeries and patisseries","#c98a3b","food"],sweets:["Chocolate and candy shops","#6d3b1f","food"],ice:["Ice cream","#ec7fb0","food"],
+ world:["World food markets: Asian, Indian, Latin and more","#d84315","food"],foodshop:["Specialty food: cheese, spices, tea, delis, farm shops","#9e9d24","food"]};
+const PGRP={out:"Outdoors, sport and fitness",earth:"Rocks and archaeology",see:"Day visits",nook:"Cafés, libraries and other nooks",shop:"Shops and markets",food:"Food shops and sweets"};
 const NOT={weird:["Odd and unusual places","#6a1b9a"],found:["Atlas Obscura, Roadside America, Weird NJ (from the grabber)","#ad1457"],gone:["Ghost towns and drive-in theaters","#78909c"],deep:["Deep time: craters, caves, stones, mounds","#5d4037"],repo:["Archives, collections, seed banks, observatories","#263238"],food:["Notable food places (with a Wikipedia article)","#c62828"]};
 const PZ=9,TZ=10,HIT=16,NA=[45,-96,3];
-const PL_DEF=PAGE==="me"?["park","trailhead","climb","view","geo","arch","museum","sight","obs","catcafe","lib","archive","seed","hack","books","thrift","hobby","coop","market","comm","camp","paddle","sport","garden","zoo"]:Object.keys(PLC).filter(k=>k!=="bookcase");
+const PL_DEF=PAGE==="me"?["park","trailhead","climb","view","geo","arch","museum","sight","obs","catcafe","lib","archive","seed","hack","books","thrift","hobby","coop","market","comm","camp","paddle","sport","garden","zoo","bakery","sweets","ice","world","foodshop","cafe"]:Object.keys(PLC).filter(k=>k!=="bookcase");
 st.pl=new Set(load("things.pl."+PAGE,PL_DEF));st.nt=new Set(load("things.nt."+PAGE,PAGE==="me"?["weird","found","deep","repo","food"]:["weird","found","deep"]));
 st.trails=load("things.trails2",true);st.wx=false;
 let MAP=null,RND=null,LY={},CIDX=null,CELLS={},CLOAD={},CLY={},NOTD={},SP=null,WX={},WXP={},HL=null;
