@@ -63,6 +63,278 @@
   "ok": true,
   "url": "https://weirdnj.com/feed/"
  },
+ "allevents-asburypark": {
+  "checked": "2026-12-11",
+  "count": 20,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/asbury%20park"
+ },
+ "allevents-atlanticcity": {
+  "checked": "2026-12-11",
+  "count": 69,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/atlantic%20city"
+ },
+ "allevents-bethlehem": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-bordentown": {
+  "checked": "2026-12-11",
+  "count": 30,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/bordentown"
+ },
+ "allevents-brooklyn": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-camden": {
+  "checked": "2026-12-11",
+  "count": 39,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/camden"
+ },
+ "allevents-capemay": {
+  "checked": "2026-12-11",
+  "count": 45,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/cape%20may"
+ },
+ "allevents-collingswood": {
+  "checked": "2026-12-11",
+  "count": 16,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/collingswood"
+ },
+ "allevents-doylestown": {
+  "checked": "2026-12-11",
+  "count": 59,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/doylestown"
+ },
+ "allevents-easton": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-flemington": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 404: Not Found",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-freehold": {
+  "checked": "2026-12-11",
+  "count": 52,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/freehold"
+ },
+ "allevents-glassboro": {
+  "checked": "2026-12-11",
+  "count": 45,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/glassboro"
+ },
+ "allevents-hammonton": {
+  "checked": "2026-12-11",
+  "count": 34,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/hammonton"
+ },
+ "allevents-hoboken": {
+  "checked": "2026-12-11",
+  "count": 25,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/hoboken"
+ },
+ "allevents-jerseycity": {
+  "checked": "2026-12-11",
+  "count": 76,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/jersey%20city"
+ },
+ "allevents-lambertville": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 404: Not Found",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-longbranch": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 404: Not Found",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-montclair": {
+  "checked": "2026-12-11",
+  "count": 66,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/montclair"
+ },
+ "allevents-morristown": {
+  "checked": "2026-12-11",
+  "count": 69,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/morristown"
+ },
+ "allevents-newark": {
+  "checked": "2026-12-11",
+  "count": 25,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/newark"
+ },
+ "allevents-newbrunswick": {
+  "checked": "2026-12-11",
+  "count": 61,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/new%20brunswick"
+ },
+ "allevents-newburgh": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-newhaven": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-newhope": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-paterson": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 404: Not Found",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-philadelphia": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-princeton": {
+  "checked": "2026-12-11",
+  "count": 71,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/princeton"
+ },
+ "allevents-redbank": {
+  "checked": "2026-12-11",
+  "count": 73,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/red%20bank"
+ },
+ "allevents-statenisland": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "allevents-tomsriver": {
+  "checked": "2026-12-11",
+  "count": 19,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/toms%20river"
+ },
+ "allevents-trenton": {
+  "checked": "2026-12-11",
+  "count": 18,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/trenton"
+ },
+ "allevents-vineland": {
+  "checked": "2026-12-11",
+  "count": 34,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/vineland"
+ },
+ "allevents-wilmington": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
  "c-bayshore-center-at-bivalve": {
   "checked": "2026-12-11",
   "count": 1,
@@ -145,7 +417,7 @@
  },
  "engage-njit": {
   "checked": "2026-12-11",
-  "count": 40,
+  "count": 39,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -153,7 +425,7 @@
  },
  "engage-nyu": {
   "checked": "2026-12-11",
-  "count": 138,
+  "count": 139,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -169,7 +441,7 @@
  },
  "engage-rowan": {
   "checked": "2026-12-11",
-  "count": 128,
+  "count": 123,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -198,6 +470,198 @@
   "method": "engage",
   "ok": true,
   "url": "https://wpunj.campuslabs.com/engage/events.rss"
+ },
+ "eventbrite-asburypark": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-atlanticcity": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-brooklyn": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-capemay": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-collingswood": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-doylestown": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-easton": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-flemington": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-freehold": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-glassboro": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-hammonton": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-hoboken": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-jerseycity": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-montclair": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-morristown": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-newark": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-newbrunswick": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-newhaven": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-philadelphia": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-princeton": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-redbank": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-tomsriver": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-trenton": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
+ },
+ "eventbrite-wilmington": {
+  "checked": "2026-12-11",
+  "count": 0,
+  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "method": null,
+  "ok": false,
+  "url": null
  },
  "fi": {
   "checked": "2026-12-11",
@@ -610,7 +1074,7 @@
  "park-mercer": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null
@@ -626,7 +1090,7 @@
  "park-ocean": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
@@ -1210,7 +1674,7 @@
  "t-doylestown-bookshop-and-lahaska-bookshop": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null
@@ -1265,11 +1729,11 @@
  },
  "t-estate-sales-estatesales-net-and-estates": {
   "checked": "2026-12-11",
-  "count": 0,
+  "count": 1,
   "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": null,
-  "ok": false,
-  "url": null
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://www.estatesales.net"
  },
  "t-faa-part-107-remote-pilot-certificate": {
   "checked": "2026-12-11",
@@ -1370,7 +1834,7 @@
  "t-goethe-zertifikat-german-exams": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null
@@ -1402,7 +1866,7 @@
  "t-grand-bazaar-nyc": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
@@ -1754,7 +2218,7 @@
  "t-mohonk-preserve": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null
@@ -1819,9 +2283,9 @@
   "checked": "2026-12-11",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": null,
-  "ok": false,
-  "url": null
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://www.montclairbookcenter.com"
  },
  "t-morris-arboretum-gardens-penn": {
   "checked": "2026-12-11",
@@ -1850,7 +2314,7 @@
  "t-nanticoke-lenni-lenape-powwow": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
@@ -2162,7 +2626,7 @@
  "t-ocean-county-cert": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
@@ -2170,7 +2634,7 @@
  "t-ocean-county-ems-academy-free-emt-basic": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": null,
+  "error": "URLError: <urlopen error timed out>",
   "method": null,
   "ok": false,
   "url": null
@@ -2418,7 +2882,7 @@
  "t-project-management-capm-and-pmp": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null
@@ -2834,7 +3298,7 @@
  "t-valley-forge-fossil-day": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
@@ -2978,7 +3442,7 @@
  "t-word-bookstore": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "method": null,
   "ok": false,
   "url": null

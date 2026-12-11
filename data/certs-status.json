@@ -86,14 +86,14 @@
  "ocean-cert": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": null,
-  "ok": true
+  "error": "URLError: <urlopen error timed out>",
+  "ok": false
  },
  "ocean-ems": {
   "checked": "2026-12-11",
   "count": 0,
-  "error": null,
-  "ok": true
+  "error": "URLError: <urlopen error timed out>",
+  "ok": false
  },
  "ocvts": {
   "checked": "2026-12-11",
