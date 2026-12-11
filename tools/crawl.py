@@ -42,7 +42,7 @@ def place(zipc):
     m = zipcodes.matching(zipc)
     if not m: return {}
     m = m[0]; lat, lon = round(float(m["lat"]), 4), round(float(m["long"]), 4)
-    return {"lat": lat, "lon": lon, "st": m["state"], "co": m["county"]}
+    return {"lat": lat, "lon": lon, "st": m["state"], "co": m["county"], "town": (m.get("city") or "").title()}
 ZIP_RE = re.compile(r"(?:(?<=[A-Z]{2} )|(?<=[A-Z]{2}, )|\b(?=0[6-9]|1\d|21))(\d{5})\b")  # "NJ 08540" anywhere in North America, or a bare Mid-Atlantic ZIP
 
 # ---------- classification ----------

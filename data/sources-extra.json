@@ -519,16 +519,6 @@
    "note": "Aggregator: copies public Facebook and ticketing events for the town."
   },
   {
-   "id": "allevents-newhaven",
-   "name": "AllEvents: New Haven",
-   "home": "https://allevents.in/new%20haven",
-   "url": "https://allevents.in/new%20haven",
-   "c": null,
-   "zip": "06510",
-   "type": "jsonld",
-   "note": "Aggregator: copies public Facebook and ticketing events for the town."
-  },
-  {
    "id": "eventbrite-newbrunswick",
    "name": "Eventbrite: New Brunswick",
    "home": "https://www.eventbrite.com/d/nj--new-brunswick/events/",
@@ -759,12 +749,842 @@
    "note": "Ticketing site; online-only events are skipped."
   },
   {
-   "id": "eventbrite-newhaven",
-   "name": "Eventbrite: New Haven",
-   "home": "https://www.eventbrite.com/d/ct--new-haven/events/",
-   "url": "https://www.eventbrite.com/d/ct--new-haven/events/",
+   "id": "allevents-allentown",
+   "name": "AllEvents: Allentown",
+   "home": "https://allevents.in/allentown",
+   "url": "https://allevents.in/allentown",
    "c": null,
-   "zip": "06510",
+   "zip": "18101",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-allentown",
+   "name": "Eventbrite: Allentown",
+   "home": "https://www.eventbrite.com/d/pa--allentown/events/",
+   "url": "https://www.eventbrite.com/d/pa--allentown/events/",
+   "c": null,
+   "zip": "18101",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-westchester",
+   "name": "AllEvents: West Chester",
+   "home": "https://allevents.in/west%20chester",
+   "url": "https://allevents.in/west%20chester",
+   "c": null,
+   "zip": "19380",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-westchester",
+   "name": "Eventbrite: West Chester",
+   "home": "https://www.eventbrite.com/d/pa--west-chester/events/",
+   "url": "https://www.eventbrite.com/d/pa--west-chester/events/",
+   "c": null,
+   "zip": "19380",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-norristown",
+   "name": "AllEvents: Norristown",
+   "home": "https://allevents.in/norristown",
+   "url": "https://allevents.in/norristown",
+   "c": null,
+   "zip": "19401",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-norristown",
+   "name": "Eventbrite: Norristown",
+   "home": "https://www.eventbrite.com/d/pa--norristown/events/",
+   "url": "https://www.eventbrite.com/d/pa--norristown/events/",
+   "c": null,
+   "zip": "19401",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-pottstown",
+   "name": "AllEvents: Pottstown",
+   "home": "https://allevents.in/pottstown",
+   "url": "https://allevents.in/pottstown",
+   "c": null,
+   "zip": "19464",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-pottstown",
+   "name": "Eventbrite: Pottstown",
+   "home": "https://www.eventbrite.com/d/pa--pottstown/events/",
+   "url": "https://www.eventbrite.com/d/pa--pottstown/events/",
+   "c": null,
+   "zip": "19464",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-stroudsburg",
+   "name": "AllEvents: Stroudsburg",
+   "home": "https://allevents.in/stroudsburg",
+   "url": "https://allevents.in/stroudsburg",
+   "c": null,
+   "zip": "18360",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-stroudsburg",
+   "name": "Eventbrite: Stroudsburg",
+   "home": "https://www.eventbrite.com/d/pa--stroudsburg/events/",
+   "url": "https://www.eventbrite.com/d/pa--stroudsburg/events/",
+   "c": null,
+   "zip": "18360",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-scranton",
+   "name": "AllEvents: Scranton",
+   "home": "https://allevents.in/scranton",
+   "url": "https://allevents.in/scranton",
+   "c": null,
+   "zip": "18503",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-scranton",
+   "name": "Eventbrite: Scranton",
+   "home": "https://www.eventbrite.com/d/pa--scranton/events/",
+   "url": "https://www.eventbrite.com/d/pa--scranton/events/",
+   "c": null,
+   "zip": "18503",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-wilkesbarre",
+   "name": "AllEvents: Wilkes-Barre",
+   "home": "https://allevents.in/wilkes-barre",
+   "url": "https://allevents.in/wilkes-barre",
+   "c": null,
+   "zip": "18701",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-wilkesbarre",
+   "name": "Eventbrite: Wilkes-Barre",
+   "home": "https://www.eventbrite.com/d/pa--wilkes-barre/events/",
+   "url": "https://www.eventbrite.com/d/pa--wilkes-barre/events/",
+   "c": null,
+   "zip": "18701",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-milford",
+   "name": "AllEvents: Milford",
+   "home": "https://allevents.in/milford",
+   "url": "https://allevents.in/milford",
+   "c": null,
+   "zip": "18337",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-milford",
+   "name": "Eventbrite: Milford",
+   "home": "https://www.eventbrite.com/d/pa--milford/events/",
+   "url": "https://www.eventbrite.com/d/pa--milford/events/",
+   "c": null,
+   "zip": "18337",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-media",
+   "name": "AllEvents: Media",
+   "home": "https://allevents.in/media",
+   "url": "https://allevents.in/media",
+   "c": null,
+   "zip": "19063",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-media",
+   "name": "Eventbrite: Media",
+   "home": "https://www.eventbrite.com/d/pa--media/events/",
+   "url": "https://www.eventbrite.com/d/pa--media/events/",
+   "c": null,
+   "zip": "19063",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-phoenixville",
+   "name": "AllEvents: Phoenixville",
+   "home": "https://allevents.in/phoenixville",
+   "url": "https://allevents.in/phoenixville",
+   "c": null,
+   "zip": "19460",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-phoenixville",
+   "name": "Eventbrite: Phoenixville",
+   "home": "https://www.eventbrite.com/d/pa--phoenixville/events/",
+   "url": "https://www.eventbrite.com/d/pa--phoenixville/events/",
+   "c": null,
+   "zip": "19460",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-kennettsquare",
+   "name": "AllEvents: Kennett Square",
+   "home": "https://allevents.in/kennett%20square",
+   "url": "https://allevents.in/kennett%20square",
+   "c": null,
+   "zip": "19348",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-kennettsquare",
+   "name": "Eventbrite: Kennett Square",
+   "home": "https://www.eventbrite.com/d/pa--kennett-square/events/",
+   "url": "https://www.eventbrite.com/d/pa--kennett-square/events/",
+   "c": null,
+   "zip": "19348",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-newarkde",
+   "name": "AllEvents: Newark",
+   "home": "https://allevents.in/newark",
+   "url": "https://allevents.in/newark",
+   "c": null,
+   "zip": "19711",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-newarkde",
+   "name": "Eventbrite: Newark",
+   "home": "https://www.eventbrite.com/d/de--newark/events/",
+   "url": "https://www.eventbrite.com/d/de--newark/events/",
+   "c": null,
+   "zip": "19711",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-dover",
+   "name": "AllEvents: Dover",
+   "home": "https://allevents.in/dover",
+   "url": "https://allevents.in/dover",
+   "c": null,
+   "zip": "19901",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-dover",
+   "name": "Eventbrite: Dover",
+   "home": "https://www.eventbrite.com/d/de--dover/events/",
+   "url": "https://www.eventbrite.com/d/de--dover/events/",
+   "c": null,
+   "zip": "19901",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-lewes",
+   "name": "AllEvents: Lewes",
+   "home": "https://allevents.in/lewes",
+   "url": "https://allevents.in/lewes",
+   "c": null,
+   "zip": "19958",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-lewes",
+   "name": "Eventbrite: Lewes",
+   "home": "https://www.eventbrite.com/d/de--lewes/events/",
+   "url": "https://www.eventbrite.com/d/de--lewes/events/",
+   "c": null,
+   "zip": "19958",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-elkton",
+   "name": "AllEvents: Elkton",
+   "home": "https://allevents.in/elkton",
+   "url": "https://allevents.in/elkton",
+   "c": null,
+   "zip": "21921",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-elkton",
+   "name": "Eventbrite: Elkton",
+   "home": "https://www.eventbrite.com/d/md--elkton/events/",
+   "url": "https://www.eventbrite.com/d/md--elkton/events/",
+   "c": null,
+   "zip": "21921",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-poughkeepsie",
+   "name": "AllEvents: Poughkeepsie",
+   "home": "https://allevents.in/poughkeepsie",
+   "url": "https://allevents.in/poughkeepsie",
+   "c": null,
+   "zip": "12601",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-poughkeepsie",
+   "name": "Eventbrite: Poughkeepsie",
+   "home": "https://www.eventbrite.com/d/ny--poughkeepsie/events/",
+   "url": "https://www.eventbrite.com/d/ny--poughkeepsie/events/",
+   "c": null,
+   "zip": "12601",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-kingston",
+   "name": "AllEvents: Kingston",
+   "home": "https://allevents.in/kingston",
+   "url": "https://allevents.in/kingston",
+   "c": null,
+   "zip": "12401",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-kingston",
+   "name": "Eventbrite: Kingston",
+   "home": "https://www.eventbrite.com/d/ny--kingston/events/",
+   "url": "https://www.eventbrite.com/d/ny--kingston/events/",
+   "c": null,
+   "zip": "12401",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-middletown",
+   "name": "AllEvents: Middletown",
+   "home": "https://allevents.in/middletown",
+   "url": "https://allevents.in/middletown",
+   "c": null,
+   "zip": "10940",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-middletown",
+   "name": "Eventbrite: Middletown",
+   "home": "https://www.eventbrite.com/d/ny--middletown/events/",
+   "url": "https://www.eventbrite.com/d/ny--middletown/events/",
+   "c": null,
+   "zip": "10940",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-portjervis",
+   "name": "AllEvents: Port Jervis",
+   "home": "https://allevents.in/port%20jervis",
+   "url": "https://allevents.in/port%20jervis",
+   "c": null,
+   "zip": "12771",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-portjervis",
+   "name": "Eventbrite: Port Jervis",
+   "home": "https://www.eventbrite.com/d/ny--port-jervis/events/",
+   "url": "https://www.eventbrite.com/d/ny--port-jervis/events/",
+   "c": null,
+   "zip": "12771",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-newpaltz",
+   "name": "AllEvents: New Paltz",
+   "home": "https://allevents.in/new%20paltz",
+   "url": "https://allevents.in/new%20paltz",
+   "c": null,
+   "zip": "12561",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-newpaltz",
+   "name": "Eventbrite: New Paltz",
+   "home": "https://www.eventbrite.com/d/ny--new-paltz/events/",
+   "url": "https://www.eventbrite.com/d/ny--new-paltz/events/",
+   "c": null,
+   "zip": "12561",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-beacon",
+   "name": "AllEvents: Beacon",
+   "home": "https://allevents.in/beacon",
+   "url": "https://allevents.in/beacon",
+   "c": null,
+   "zip": "12508",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-beacon",
+   "name": "Eventbrite: Beacon",
+   "home": "https://www.eventbrite.com/d/ny--beacon/events/",
+   "url": "https://www.eventbrite.com/d/ny--beacon/events/",
+   "c": null,
+   "zip": "12508",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-whiteplains",
+   "name": "AllEvents: White Plains",
+   "home": "https://allevents.in/white%20plains",
+   "url": "https://allevents.in/white%20plains",
+   "c": null,
+   "zip": "10601",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-whiteplains",
+   "name": "Eventbrite: White Plains",
+   "home": "https://www.eventbrite.com/d/ny--white-plains/events/",
+   "url": "https://www.eventbrite.com/d/ny--white-plains/events/",
+   "c": null,
+   "zip": "10601",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-yonkers",
+   "name": "AllEvents: Yonkers",
+   "home": "https://allevents.in/yonkers",
+   "url": "https://allevents.in/yonkers",
+   "c": null,
+   "zip": "10701",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-yonkers",
+   "name": "Eventbrite: Yonkers",
+   "home": "https://www.eventbrite.com/d/ny--yonkers/events/",
+   "url": "https://www.eventbrite.com/d/ny--yonkers/events/",
+   "c": null,
+   "zip": "10701",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-peekskill",
+   "name": "AllEvents: Peekskill",
+   "home": "https://allevents.in/peekskill",
+   "url": "https://allevents.in/peekskill",
+   "c": null,
+   "zip": "10566",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-peekskill",
+   "name": "Eventbrite: Peekskill",
+   "home": "https://www.eventbrite.com/d/ny--peekskill/events/",
+   "url": "https://www.eventbrite.com/d/ny--peekskill/events/",
+   "c": null,
+   "zip": "10566",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-nyack",
+   "name": "AllEvents: Nyack",
+   "home": "https://allevents.in/nyack",
+   "url": "https://allevents.in/nyack",
+   "c": null,
+   "zip": "10960",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-nyack",
+   "name": "Eventbrite: Nyack",
+   "home": "https://www.eventbrite.com/d/ny--nyack/events/",
+   "url": "https://www.eventbrite.com/d/ny--nyack/events/",
+   "c": null,
+   "zip": "10960",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-manhattan",
+   "name": "AllEvents: Manhattan",
+   "home": "https://allevents.in/manhattan",
+   "url": "https://allevents.in/manhattan",
+   "c": null,
+   "zip": "10001",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-manhattan",
+   "name": "Eventbrite: Manhattan",
+   "home": "https://www.eventbrite.com/d/ny--manhattan/events/",
+   "url": "https://www.eventbrite.com/d/ny--manhattan/events/",
+   "c": null,
+   "zip": "10001",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-queens",
+   "name": "AllEvents: Queens",
+   "home": "https://allevents.in/queens",
+   "url": "https://allevents.in/queens",
+   "c": null,
+   "zip": "11101",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-queens",
+   "name": "Eventbrite: Queens",
+   "home": "https://www.eventbrite.com/d/ny--queens/events/",
+   "url": "https://www.eventbrite.com/d/ny--queens/events/",
+   "c": null,
+   "zip": "11101",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-bronx",
+   "name": "AllEvents: Bronx",
+   "home": "https://allevents.in/bronx",
+   "url": "https://allevents.in/bronx",
+   "c": null,
+   "zip": "10451",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-bronx",
+   "name": "Eventbrite: Bronx",
+   "home": "https://www.eventbrite.com/d/ny--bronx/events/",
+   "url": "https://www.eventbrite.com/d/ny--bronx/events/",
+   "c": null,
+   "zip": "10451",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-hempstead",
+   "name": "AllEvents: Hempstead",
+   "home": "https://allevents.in/hempstead",
+   "url": "https://allevents.in/hempstead",
+   "c": null,
+   "zip": "11550",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-hempstead",
+   "name": "Eventbrite: Hempstead",
+   "home": "https://www.eventbrite.com/d/ny--hempstead/events/",
+   "url": "https://www.eventbrite.com/d/ny--hempstead/events/",
+   "c": null,
+   "zip": "11550",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-stamford",
+   "name": "AllEvents: Stamford",
+   "home": "https://allevents.in/stamford",
+   "url": "https://allevents.in/stamford",
+   "c": null,
+   "zip": "06901",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-stamford",
+   "name": "Eventbrite: Stamford",
+   "home": "https://www.eventbrite.com/d/ct--stamford/events/",
+   "url": "https://www.eventbrite.com/d/ct--stamford/events/",
+   "c": null,
+   "zip": "06901",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-norwalk",
+   "name": "AllEvents: Norwalk",
+   "home": "https://allevents.in/norwalk",
+   "url": "https://allevents.in/norwalk",
+   "c": null,
+   "zip": "06850",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-norwalk",
+   "name": "Eventbrite: Norwalk",
+   "home": "https://www.eventbrite.com/d/ct--norwalk/events/",
+   "url": "https://www.eventbrite.com/d/ct--norwalk/events/",
+   "c": null,
+   "zip": "06850",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-bridgeport",
+   "name": "AllEvents: Bridgeport",
+   "home": "https://allevents.in/bridgeport",
+   "url": "https://allevents.in/bridgeport",
+   "c": null,
+   "zip": "06604",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-bridgeport",
+   "name": "Eventbrite: Bridgeport",
+   "home": "https://www.eventbrite.com/d/ct--bridgeport/events/",
+   "url": "https://www.eventbrite.com/d/ct--bridgeport/events/",
+   "c": null,
+   "zip": "06604",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-danbury",
+   "name": "AllEvents: Danbury",
+   "home": "https://allevents.in/danbury",
+   "url": "https://allevents.in/danbury",
+   "c": null,
+   "zip": "06810",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-danbury",
+   "name": "Eventbrite: Danbury",
+   "home": "https://www.eventbrite.com/d/ct--danbury/events/",
+   "url": "https://www.eventbrite.com/d/ct--danbury/events/",
+   "c": null,
+   "zip": "06810",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-sussex",
+   "name": "AllEvents: Sussex",
+   "home": "https://allevents.in/sussex",
+   "url": "https://allevents.in/sussex",
+   "c": null,
+   "zip": "07461",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-sussex",
+   "name": "Eventbrite: Sussex",
+   "home": "https://www.eventbrite.com/d/nj--sussex/events/",
+   "url": "https://www.eventbrite.com/d/nj--sussex/events/",
+   "c": null,
+   "zip": "07461",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-newton",
+   "name": "AllEvents: Newton",
+   "home": "https://allevents.in/newton",
+   "url": "https://allevents.in/newton",
+   "c": null,
+   "zip": "07860",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-newton",
+   "name": "Eventbrite: Newton",
+   "home": "https://www.eventbrite.com/d/nj--newton/events/",
+   "url": "https://www.eventbrite.com/d/nj--newton/events/",
+   "c": null,
+   "zip": "07860",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-phillipsburg",
+   "name": "AllEvents: Phillipsburg",
+   "home": "https://allevents.in/phillipsburg",
+   "url": "https://allevents.in/phillipsburg",
+   "c": null,
+   "zip": "08865",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-phillipsburg",
+   "name": "Eventbrite: Phillipsburg",
+   "home": "https://www.eventbrite.com/d/nj--phillipsburg/events/",
+   "url": "https://www.eventbrite.com/d/nj--phillipsburg/events/",
+   "c": null,
+   "zip": "08865",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-somerville",
+   "name": "AllEvents: Somerville",
+   "home": "https://allevents.in/somerville",
+   "url": "https://allevents.in/somerville",
+   "c": null,
+   "zip": "08876",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-somerville",
+   "name": "Eventbrite: Somerville",
+   "home": "https://www.eventbrite.com/d/nj--somerville/events/",
+   "url": "https://www.eventbrite.com/d/nj--somerville/events/",
+   "c": null,
+   "zip": "08876",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-woodbury",
+   "name": "AllEvents: Woodbury",
+   "home": "https://allevents.in/woodbury",
+   "url": "https://allevents.in/woodbury",
+   "c": null,
+   "zip": "08096",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-woodbury",
+   "name": "Eventbrite: Woodbury",
+   "home": "https://www.eventbrite.com/d/nj--woodbury/events/",
+   "url": "https://www.eventbrite.com/d/nj--woodbury/events/",
+   "c": null,
+   "zip": "08096",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-salem",
+   "name": "AllEvents: Salem",
+   "home": "https://allevents.in/salem",
+   "url": "https://allevents.in/salem",
+   "c": null,
+   "zip": "08079",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-salem",
+   "name": "Eventbrite: Salem",
+   "home": "https://www.eventbrite.com/d/nj--salem/events/",
+   "url": "https://www.eventbrite.com/d/nj--salem/events/",
+   "c": null,
+   "zip": "08079",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-bridgeton",
+   "name": "AllEvents: Bridgeton",
+   "home": "https://allevents.in/bridgeton",
+   "url": "https://allevents.in/bridgeton",
+   "c": null,
+   "zip": "08302",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-bridgeton",
+   "name": "Eventbrite: Bridgeton",
+   "home": "https://www.eventbrite.com/d/nj--bridgeton/events/",
+   "url": "https://www.eventbrite.com/d/nj--bridgeton/events/",
+   "c": null,
+   "zip": "08302",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-oceancity",
+   "name": "AllEvents: Ocean City",
+   "home": "https://allevents.in/ocean%20city",
+   "url": "https://allevents.in/ocean%20city",
+   "c": null,
+   "zip": "08226",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-oceancity",
+   "name": "Eventbrite: Ocean City",
+   "home": "https://www.eventbrite.com/d/nj--ocean-city/events/",
+   "url": "https://www.eventbrite.com/d/nj--ocean-city/events/",
+   "c": null,
+   "zip": "08226",
+   "type": "jsonld",
+   "note": "Ticketing site; online-only events are skipped."
+  },
+  {
+   "id": "allevents-wildwood",
+   "name": "AllEvents: Wildwood",
+   "home": "https://allevents.in/wildwood",
+   "url": "https://allevents.in/wildwood",
+   "c": null,
+   "zip": "08260",
+   "type": "jsonld",
+   "note": "Aggregator: copies public Facebook and ticketing events for the town."
+  },
+  {
+   "id": "eventbrite-wildwood",
+   "name": "Eventbrite: Wildwood",
+   "home": "https://www.eventbrite.com/d/nj--wildwood/events/",
+   "url": "https://www.eventbrite.com/d/nj--wildwood/events/",
+   "c": null,
+   "zip": "08260",
    "type": "jsonld",
    "note": "Ticketing site; online-only events are skipped."
   }

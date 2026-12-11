@@ -52,6 +52,14 @@ if exist "..\..\api-keys.json" (
     )
   )
 )
+rem Event sites that refuse GitHub's servers (Eventbrite and others): read them in Chrome on this PC. CSVs stay in _offline\grab for review.
+where python >nul 2>nul && (
+  python -c "import playwright" >nul 2>nul && (
+    echo   Reading blocked event sites in Chrome ^(about ten minutes^)...
+    set PYTHONUTF8=1
+    python tools\grab_local.py && echo   [OK] Added events from blocked sites.
+  ) || echo   [INFO] Playwright not installed, so blocked event sites were skipped. Install: python -m pip install playwright
+)
 if exist "..\omega-job-search\results\usajobs.csv" (
   where python >nul 2>nul && (
     echo   Scanning saved job postings for certificates (about two minutes^)...
