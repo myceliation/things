@@ -18,14 +18,16 @@ const WHEN={upcoming:"Upcoming and ongoing",today:"Today",d4:"Next 4 days",week:
 let SK=null,SKRX=[],SKN={},CDEM=null,CDEM_ME=null;
 let OCCBY={},E=[],OCC=[],G=null,TAGS={},CEN={centers:[],networks:[]},LINKS={},SRC={sources:[]},SSTAT={},MENT=[],FEEDBUILT="",sel=null;
 const mk=e=>String(e.xid||e.id);
-const st={q:"",drive:999,area:"",base:0,free:false,unc:false,cats:new Set(Object.keys(CATS)),kinds:new Set(Object.keys(KINDS)),tier:"",cad:"",fmt:"",phys:"",
+const miles=(a,b,c,d)=>{const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 7917.6*Math.asin(Math.sqrt(x))};
+const st={near:null,q:"",drive:999,area:"",base:0,free:false,unc:false,cats:new Set(Object.keys(CATS)),kinds:new Set(Object.keys(KINDS)),tier:"",cad:"",fmt:"",phys:"",
   spec:false,mine:false,skill:"",feeds:true,campus:true,centers:PAGE==="me",month:null,day:null,seed:1,when:"upcoming"};
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let marks=load("things.marks",{});
-{const f=load("things.f."+PAGE,null);if(f){Object.assign(st,{drive:999,area:f.area??"",base:f.base??0,free:!!f.free,unc:!!f.unc,tier:f.tier??"",cad:f.cad??"",fmt:f.fmt??"",phys:f.phys??"",when:WHEN[f.when]?f.when:"upcoming"});
+st.solo=load("things.solo",false);st.things=load("things.th."+PAGE,true);
+{const f=load("things.f."+PAGE,null);if(f){Object.assign(st,{drive:999,area:f.area??"",base:f.base??0,free:!!f.free,unc:!!f.unc,tier:f.tier??"",cad:f.cad??"",fmt:f.fmt??"",phys:f.phys??"",when:WHEN[f.when]?f.when:"upcoming",near:f.near&&f.near.lat!=null?f.near:null});
   if(f.cats)st.cats=new Set(f.cats);if(f.kinds)st.kinds=new Set(f.kinds);}}
-const saveF=()=>save("things.f."+PAGE,{when:st.when,drive:st.drive,area:st.area,base:st.base,free:st.free,unc:st.unc,tier:st.tier,cad:st.cad,fmt:st.fmt,phys:st.phys,cats:[...st.cats],kinds:[...st.kinds]});
+const saveF=()=>save("things.f."+PAGE,{near:st.near,when:st.when,drive:st.drive,area:st.area,base:st.base,free:st.free,unc:st.unc,tier:st.tier,cad:st.cad,fmt:st.fmt,phys:st.phys,cats:[...st.cats],kinds:[...st.kinds]});
 const todayISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
 const addDays=(s,n)=>{const d=new Date(s+"T12:00");d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
 const fmtT=t=>{let [h,m]=t.split(":").map(Number);const ap=h>=12?"PM":"AM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`};
@@ -62,8 +64,9 @@ function pass(e,ig,noWhen){
   if(st.tier&&e.tier!==st.tier)return false; if(st.cad&&e.cad!==st.cad)return false; if(st.fmt&&e.fmt!==st.fmt)return false; if(st.phys&&e.phys!==st.phys)return false;
   if(st.mine&&!marks[mk(e)])return false;
   if(e.crawled&&!st.feeds)return false; if(e.campus&&!st.campus)return false;
+  if(st.near&&(e.lat==null||e.fmt==="online"||miles(st.near.lat,st.near.lon,e.lat,e.lon)>st.near.mi))return false;
   const q=st.q.trim().toLowerCase();
-  if(q&&!(e.n+" "+e.t+" "+e.w+" "+e.note+" "+CATS[e.c][0]+" "+KINDS[e.k]+" "+(e.co||"")).toLowerCase().includes(q))return false;
+  if(q){const h=(e.n+" "+e.t+" "+e.w+" "+(e.note||"")+" "+CATS[e.c][0]+" "+KINDS[e.k]+" "+(e.co||"")+" "+(e.st||"")+" "+(e.src||"")).toLowerCase();if(!q.split(/\s+/).every(w=>h.includes(w)))return false}
   return true;
 }
 function card(e,extra=""){
@@ -91,16 +94,17 @@ function nextFor(e){const t=todayISO();const n=OCC.filter(o=>o.e===e.id&&(o.d2||
 function opt(v,l,cur){return `<option value="${esc(v)}"${v===cur?" selected":""}>${esc(l)}</option>`}
 function renderFilters(){
   const act=(Object.keys(CATS).length-st.cats.size?1:0)+(Object.keys(KINDS).length-st.kinds.size?1:0)+[st.free,st.unc,st.mine,st.area,st.tier,st.cad,st.fmt,st.phys,st.base].filter(Boolean).length;
-  $("filters").innerHTML=`<div class="row"><input id="q" type="search" placeholder="Search names, towns, topics" aria-label="Search" value="${esc(st.q)}"><select id="when" aria-label="When">${Object.entries(WHEN).map(([v,l])=>opt(v,l,st.when)).join("")}</select></div>${st.skill?`<div class="row"><button class="chip" id="skClear" aria-pressed="true">Skill: ${esc(SKN[st.skill]||st.skill)} ✕</button></div>`:""}
+  $("filters").innerHTML=`<div class="row"><input id="q" type="search" placeholder="Search anything, or a town to look near" aria-label="Search" autocomplete="off" value="${esc(st.q)}" aria-controls="qdrop"><select id="when" aria-label="When">${Object.entries(WHEN).map(([v,l])=>opt(v,l,st.when)).join("")}</select><div id="qdrop" class="qdrop" role="listbox" hidden></div></div>
+  ${st.near?`<div class="row"><button class="chip" id="nearClear" aria-pressed="true">Near ${esc(st.near.n)} ✕</button><select id="nearmi" aria-label="How far">${[2,5,10,25,50,100,250].map(m=>opt(String(m),"within "+m+" miles",String(st.near.mi))).join("")}</select></div>`:""}${st.skill?`<div class="row"><button class="chip" id="skClear" aria-pressed="true">Skill: ${esc(SKN[st.skill]||st.skill)} ✕</button></div>`:""}
   <details id="fbox"><summary>Filters${act?` <span class="count">(${act} set)</span>`:""}</summary><div class="filters" style="margin-top:4px"><div class="row">
 </div>
   <div class="row"><button class="chip" id="freeOnly" aria-pressed="${st.free}">Free or cheap only</button><button class="chip" id="hideUnc" aria-pressed="${st.unc}">Hide uncertain</button>
   <button class="chip" id="feedsOn" aria-pressed="${st.feeds}">Include feed events</button><button class="chip" id="campusOn" aria-pressed="${st.campus}">Include campus events</button>${PAGE==="me"?`<button class="chip" id="mineOnly" aria-pressed="${st.mine}">Saved only</button>`:""}</div>
   <details><summary>Topics <span class="count">(${st.cats.size} of ${Object.keys(CATS).length})</span></summary>
-   <div class="row" style="margin:6px 0"><button class="chip" data-all="cats">All</button><button class="chip" data-none="cats">None</button></div>
+   <div class="row" style="margin:6px 0"><button class="chip" data-all="cats">All</button><button class="chip" data-none="cats">None</button><button class="chip" data-solo="1" aria-pressed="${st.solo}">Tap picks just one</button></div>
    <div class="row">${Object.entries(CATS).map(([k,v])=>`<button class="chip" data-cat="${k}" aria-pressed="${st.cats.has(k)}"><span class="dot" style="background:${v[1]}"></span>${esc(v[0])}</button>`).join("")}</div></details>
   <details><summary>Type <span class="count">(${st.kinds.size} of ${Object.keys(KINDS).length})</span></summary>
-   <div class="row" style="margin:6px 0"><button class="chip" data-all="kinds">All</button><button class="chip" data-none="kinds">None</button></div>
+   <div class="row" style="margin:6px 0"><button class="chip" data-all="kinds">All</button><button class="chip" data-none="kinds">None</button><button class="chip" data-solo="1" aria-pressed="${st.solo}">Tap picks just one</button></div>
    <div class="row">${Object.entries(KINDS).map(([k,v])=>`<button class="chip" data-kind="${k}" aria-pressed="${st.kinds.has(k)}">${esc(v)}</button>`).join("")}</div></details>
   <details><summary>More filters</summary><div class="row" style="margin-top:6px">
    <select id="area" aria-label="State">${[["","All areas"],["NJ","New Jersey"],["PA","Pennsylvania"],["NY","New York"],["DE","Delaware"],["MD","Maryland"],["CT","Connecticut"],["none","Online or statewide"]].map(([v,l])=>opt(v,l,st.area)).join("")}</select>
@@ -110,16 +114,19 @@ function renderFilters(){
    <select id="phys" aria-label="Physical effort">${[["","Any effort"],["low","Low effort"],["moderate","Moderate effort"],["high","High effort"]].map(([v,l])=>opt(v,l,st.phys)).join("")}</select>
   </div></details></div></details><div class="count" id="count"></div>`;
 }
-document.addEventListener("input",ev=>{const id=ev.target.id;if(!["q","base","drive","area","tier","cad","fmt","phys","when"].includes(id))return;
-  const v=ev.target.value;if(id==="q")st.q=v;else if(id==="base"||id==="drive")st[id]=+v;else st[id]=v;saveF();renderAll(id!=="q");});
+document.addEventListener("input",ev=>{if(ev.target.id==="nearmi"&&st.near){st.near.mi=+ev.target.value;saveF();renderAll(true);fitNear();return}
+  const id=ev.target.id;if(!["q","base","drive","area","tier","cad","fmt","phys","when"].includes(id))return;
+  const v=ev.target.value;if(id==="q"){st.q=v;qSuggest()}else if(id==="base"||id==="drive")st[id]=+v;else st[id]=v;saveF();renderAll(id!=="q");});
 document.addEventListener("click",ev=>{
   const t=ev.target.closest("button");if(!t)return;
   if(t.id==="skClear"||t.dataset.sk!==undefined){st.skill=t.id==="skClear"||st.skill===t.dataset.sk?"":t.dataset.sk;renderFilters();renderAll();
     if(t.dataset.sk&&$("skcards"))$("skcards").scrollIntoView({behavior:"smooth",block:"start"});return;}
   if(t.classList.contains("star")){const id=t.dataset.id,cur=marks[id]||"",nx=MARKS[(MARKS.indexOf(cur)+1)%MARKS.length];if(nx)marks[id]=nx;else delete marks[id];save("things.marks",marks);
     document.querySelectorAll(`.star[data-id="${id}"]`).forEach(b=>{b.dataset.s=nx;b.textContent=MLAB[nx];b.setAttribute("aria-label","Save status: "+MLAB[nx])});if(PAGE==="me"&&$("v-saved")&&!$("v-saved").hidden)renderSaved();return;}
-  if(t.dataset.cat){const k=t.dataset.cat;st.cats.has(k)?st.cats.delete(k):st.cats.add(k);}
-  else if(t.dataset.kind){const k=t.dataset.kind;st.kinds.has(k)?st.kinds.delete(k):st.kinds.add(k);}
+  if(t.id==="nearClear"){st.near=null;saveF();renderFilters();renderAll(true);return}
+  if(t.dataset.solo){st.solo=!st.solo;save("things.solo",st.solo);document.querySelectorAll("[data-solo]").forEach(b=>b.setAttribute("aria-pressed",st.solo));return}
+  if(t.dataset.cat){const k=t.dataset.cat;if(st.solo)st.cats=new Set([k]);else st.cats.has(k)?st.cats.delete(k):st.cats.add(k);}
+  else if(t.dataset.kind){const k=t.dataset.kind;if(st.solo)st.kinds=new Set([k]);else st.kinds.has(k)?st.kinds.delete(k):st.kinds.add(k);}
   else if(t.dataset.all){st[t.dataset.all]=new Set(Object.keys(t.dataset.all==="cats"?CATS:KINDS));}
   else if(t.dataset.none){st[t.dataset.none]=new Set();}
   else if(t.id==="freeOnly")st.free=!st.free; else if(t.id==="hideUnc")st.unc=!st.unc; else if(t.id==="mineOnly")st.mine=!st.mine; else if(t.id==="feedsOn")st.feeds=!st.feeds; else if(t.id==="campusOn")st.campus=!st.campus;
@@ -139,21 +146,21 @@ const PLC={park:["Parks and preserves","#3f8f3a","out"],trailhead:["Trailheads",
  bakery:["Bakeries and patisseries","#c98a3b","food"],sweets:["Chocolate and candy shops","#6d3b1f","food"],ice:["Ice cream","#ec7fb0","food"],
  world:["World food markets: Asian, Indian, Latin and more","#d84315","food"],foodshop:["Specialty food: cheese, spices, tea, delis, farm shops","#9e9d24","food"]};
 const PGRP={out:"Outdoors, sport and fitness",earth:"Rocks and archaeology",see:"Day visits",nook:"Cafés, libraries and other nooks",shop:"Shops and markets",food:"Food shops and sweets"};
-const NOT={weird:["Odd and unusual places","#6a1b9a"],found:["Atlas Obscura, Roadside America, Weird NJ (from the grabber)","#ad1457"],gone:["Ghost towns and drive-in theaters","#78909c"],deep:["Deep time: craters, caves, stones, mounds","#5d4037"],repo:["Archives, collections, seed banks, observatories","#263238"],food:["Notable food places (with a Wikipedia article)","#c62828"]};
+const NOT={weird:["Odd and unusual places","#6a1b9a"],found:["Atlas Obscura, Roadside America, Weird NJ (from the grabber)","#ad1457"],gone:["Ghost towns and drive-in theaters","#78909c"],deep:["Deep time: craters, caves, stones, mounds","#5d4037"],repo:["Archives, collections, seed banks, observatories","#263238"],food:["Notable food places (with a Wikipedia article)","#c62828"],mindat:["Mineral localities: mines, quarries, outcrops (Mindat)","#8d6e63"]};
 const PZ=9,TZ=10,HIT=16,NA=[45,-96,3];
 const PL_DEF=PAGE==="me"?["park","trailhead","climb","view","geo","arch","museum","sight","obs","catcafe","lib","archive","seed","hack","books","thrift","hobby","coop","market","comm","camp","paddle","sport","garden","zoo","bakery","sweets","ice","world","foodshop","cafe"]:Object.keys(PLC).filter(k=>k!=="bookcase");
-st.pl=new Set(load("things.pl."+PAGE,PL_DEF));st.nt=new Set(load("things.nt."+PAGE,PAGE==="me"?["weird","found","deep","repo","food"]:["weird","found","deep"]));
+st.pl=new Set(load("things.pl."+PAGE,PL_DEF));st.nt=new Set(load("things.nt."+PAGE,PAGE==="me"?["weird","found","deep","repo","food","mindat"]:["weird","found","deep","mindat"]));
 st.trails=load("things.trails2",true);st.wx=false;
 let MAP=null,RND=null,LY={},CIDX=null,CELLS={},CLOAD={},CLY={},NOTD={},SP=null,WX={},WXP={},HL=null;
-const saveLayers=()=>{save("things.pl."+PAGE,[...st.pl]);save("things.nt."+PAGE,[...st.nt]);save("things.trails2",st.trails)};
+const saveLayers=()=>{save("things.th."+PAGE,st.things);save("things.pl."+PAGE,[...st.pl]);save("things.nt."+PAGE,[...st.nt]);save("things.trails2",st.trails)};
 
 function initMap(){
   const box=$("lmap");if(!box||MAP||box.clientWidth===0)return;
   MAP=L.map(box,{preferCanvas:true,zoomControl:false,minZoom:2,worldCopyJump:true});RND=L.canvas({padding:.4,tolerance:4});
   const dark=matchMedia("(prefers-color-scheme: dark)").matches;
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,className:dark?"tiles-dark":"tiles",
-    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (map, places and trails, ODbL) · notable places: <a href="https://www.wikidata.org/">Wikidata</a>'}).addTo(MAP);
-  for(const k of ["cov","trails","places","notable","things","stacks","centers","wx","hl"])LY[k]=L.layerGroup().addTo(MAP);
+    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (map, places and trails, ODbL) · notable places: <a href="https://www.wikidata.org/">Wikidata</a> · mineral localities: <a href="https://www.mindat.org/">mindat.org</a>'}).addTo(MAP);
+  for(const k of ["cov","near","trails","places","notable","things","stacks","centers","wx","hl"])LY[k]=L.layerGroup().addTo(MAP);
   const v=load("things.view."+PAGE,null);v?MAP.setView([v[0],v[1]],v[2]):MAP.setView([NA[0],NA[1]],NA[2]);
   MAP.on("movestart zoomstart",()=>closeSpider(true));
   MAP.on("moveend",()=>{const c=MAP.getCenter();save("things.view."+PAGE,[+c.lat.toFixed(4),+c.lng.toFixed(4),MAP.getZoom()]);loadCells();if(st.wx)loadWxGrid();});
@@ -165,9 +172,10 @@ function initMap(){
 }
 
 /* things (curated + crawled) and env-ed centers */
-const thingPts=()=>E.filter(e=>e.lat!=null&&e.fmt!=="online"&&pass(e)); // online courses have no real place; they stay in the List
+const thingPts=()=>st.things?E.filter(e=>e.lat!=null&&e.fmt!=="online"&&pass(e)):[]; // online courses have no real place; they stay in the List
 function renderMap(){
-  if(!MAP)return;closeSpider(true);LY.things.clearLayers();LY.stacks.clearLayers();LY.centers.clearLayers();
+  if(!MAP)return;closeSpider(true);LY.things.clearLayers();LY.near.clearLayers();
+  if(st.near)L.circle([st.near.lat,st.near.lon],{renderer:RND,radius:st.near.mi*1609.34,color:"#ff3d00",weight:1.6,dashArray:"6 5",fillOpacity:.03,interactive:false}).addTo(LY.near);LY.stacks.clearLayers();LY.centers.clearLayers();
   const P=thingPts(),grp={};
   for(const e of P){const k=e.lat.toFixed(4)+","+e.lon.toFixed(4);(grp[k]=grp[k]||[]).push(e)}
   for(const L_ of Object.values(grp)){const e=L_[0];
@@ -175,7 +183,7 @@ function renderMap(){
     if(L_.length>1)L.marker([e.lat,e.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"stack",html:String(L_.length),iconSize:[22,22]})}).addTo(LY.stacks);}
   if(st.centers)for(const c of CEN.centers)if(c.lat!=null)L.marker([c.lat,c.lon],{interactive:false,keyboard:false,icon:L.divIcon({className:"cen",iconSize:[12,12]})}).addTo(LY.centers);
   const onl=E.filter(e=>e.fmt==="online"&&pass(e)).length;
-  $("mapnote").textContent=`${P.length} listed things on the map${st.when!=="any"?" ("+WHEN[st.when].toLowerCase()+")":""}.${onl?` ${onl} online courses and events are in the List, not on the map.`:""}`;
+  $("mapnote").textContent=!st.things?"Listed things and events are hidden (Map layers).":`${P.length} listed things on the map${st.when!=="any"?" ("+WHEN[st.when].toLowerCase()+")":""}.${onl?` ${onl} online courses and events are in the List, not on the map.`:""}`;
 }
 
 /* OpenStreetMap cells: places and trails, loaded for the part of the map in view */
@@ -226,7 +234,7 @@ function itemsNear(cp){
   for(const e of thingPts())if(b.contains([e.lat,e.lon]))add("t",e,[e.lat,e.lon],CATS[e.c][1],e.n,KINDS[e.k]);
   if(st.centers)for(const c of CEN.centers)if(c.lat!=null)add("c",c,[c.lat,c.lon],"var(--acc)",c.n,"Environmental education center");
   if(MAP.getZoom()>=PZ)for(const k of cellsInView()){const c=CELLS[k];if(!c||!CLY[k]?.on)continue;for(const p of c.p)if(st.pl.has(p[0]))add("p",p,[p[1],p[2]],PLC[p[0]][1],p[3],PLC[p[0]][0])}
-  for(const g of st.nt)for(const it of (NOTD[g]?.items||[]))if(b.contains([it[1],it[2]]))add("n",{g,it},[it[1],it[2]],NOT[g][1],it[3],it[0]+(it[6]?", since "+it[6]:""));
+  for(const g of st.nt)for(const it of (NOTD[g]?.items||[]))if(b.contains([it[1],it[2]]))add("n",{g,it},[it[1],it[2]],NOT[g][1],it[3],it[0]+(g==="mindat"?(it[5]?", "+it[5]:""):it[6]?", since "+it[6]:""));
   return out.sort((a,b)=>a.d-b.d);
 }
 function nearestTrail(cp){
@@ -319,6 +327,10 @@ function placeCard(p){const [c,la,lo,n,id,x={}]=p,web=x.w&&!/^https?:/.test(x.w)
   <p class="meta">${web?`<a href="${esc(web)}" target="_blank" rel="noopener">${hostOf(web)}</a> · `:""}<a href="${osmUrl(id)}" target="_blank" rel="noopener">OpenStreetMap</a></p>
   <p class="note">From OpenStreetMap. Hours and details are what volunteers mapped; check before going.</p></div>`}
 function notableCard(g,it){const [cls,la,lo,n,q,art,yr,d]=it;
+  if(g==="mindat")return `<div class="card"><h3><span class="dot" style="background:${NOT[g][1]}"></span> ${esc(n)}</h3><p class="meta">Mineral locality${art?" · "+esc(art):""}${yr?` · ${yr} chemical elements recorded`:""}</p>
+  ${effortLine(3.5,[la,lo])}
+  <p class="meta"><a href="https://www.mindat.org/loc-${q}.html" target="_blank" rel="noopener">Minerals found here, on Mindat</a> · <a href="https://www.openstreetmap.org/?mlat=${la}&mlon=${lo}#map=15/${la}/${lo}" target="_blank" rel="noopener">OpenStreetMap</a></p>
+  <p class="note">From mindat.org (Hudson Institute of Mineralogy). Many localities are on private land or in closed quarries: collect only where you have permission, and check the land owner's rules.</p></div>`;
   if(g==="found")return `<div class="card"><h3><span class="dot" style="background:${NOT[g][1]}"></span> ${esc(n)}</h3><p class="meta">${esc(cls)}${art?" · "+esc(art):""}</p><p class="meta"><a href="${esc(q)}" target="_blank" rel="noopener">Read about it on ${esc(cls)}</a></p><p class="note">Collected by the Things Grabber. Places without exact coordinates sit at their town's center.</p></div>`;
   return `<div class="card"><h3><span class="dot" style="background:${NOT[g][1]}"></span> ${esc(n)}</h3><p class="meta">${esc(cls)}${yr?` · since ${yr}`:""}</p>${d?`<p>${esc(d)}</p>`:""}
   ${g==="deep"?effortLine(3.5,[la,lo]):""}
@@ -336,7 +348,8 @@ function renderLayerPanel(){
   const grp=Object.entries(PGRP).map(([g,t])=>{const ks=Object.keys(PLC).filter(k=>PLC[k][2]===g),on=ks.filter(k=>st.pl.has(k)).length;
     return `<details><summary>${esc(t)} <span class="count">(${on} of ${ks.length})</span></summary><div class="row" style="margin:6px 0"><button class="chip" data-plall="${g}">All</button><button class="chip" data-plnone="${g}">None</button></div><div class="row">${ks.map(k=>`<button class="chip" data-pl="${k}" aria-pressed="${st.pl.has(k)}"><span class="dot" style="background:${PLC[k][1]}"></span>${esc(PLC[k][0])}</button>`).join("")}</div></details>`}).join("");
   box.innerHTML=`<details id="lbox"><summary>Map layers <span class="count">(${st.pl.size} place types, ${st.nt.size} notable sets${st.trails?", trails":""})</span></summary>
-   <div class="row" style="margin-top:6px"><button class="chip" id="trOn" aria-pressed="${st.trails}">Trails</button><button class="chip" id="wxOn" aria-pressed="${st.wx}">Weather, next 4 days</button></div>
+   <div class="row" style="margin-top:6px"><button class="chip" id="layAll">Everything on</button><button class="chip" id="layNone">Everything off</button><button class="chip" data-solo="1" aria-pressed="${st.solo}">Tap picks just one</button></div>
+   <div class="row" style="margin-top:6px"><button class="chip" id="thOn" aria-pressed="${st.things}">Listed things and events</button><button class="chip" id="trOn" aria-pressed="${st.trails}">Trails</button><button class="chip" id="wxOn" aria-pressed="${st.wx}">Weather, next 4 days</button></div>
    <p class="note" style="margin:6px 0 2px">Notable places (Wikidata), shown at every zoom:</p><div class="row">${Object.entries(NOT).map(([k,v])=>`<button class="chip" data-nt="${k}" aria-pressed="${st.nt.has(k)}"><span class="nring" style="border-color:${v[1]}"></span>${esc(v[0])}</button>`).join("")}</div>
    <p class="note" style="margin:8px 0 2px">Places from OpenStreetMap, shown when zoomed in:</p>${grp}
    ${PAGE==="me"?`<p class="row" style="margin-top:8px"><label class="note" for="kg">Body weight for calorie figures (kept in this browser only)</label><input id="kg" type="number" inputmode="decimal" min="60" max="500" placeholder="lb" value="${esc(load("things.lb",""))}" style="width:6em"></p>`:""}
@@ -344,9 +357,12 @@ function renderLayerPanel(){
 }
 document.addEventListener("click",ev=>{const t=ev.target.closest("button");if(!t||!MAP)return;
   const reopen=()=>{const o=$("lbox")?.open,dd=[...document.querySelectorAll("#layerbox details details")].map(d=>d.open);renderLayerPanel();if($("lbox"))$("lbox").open=o;document.querySelectorAll("#layerbox details details").forEach((d,i)=>d.open=dd[i]);saveLayers()};
-  if(t.dataset.pl){const k=t.dataset.pl;st.pl.has(k)?st.pl.delete(k):st.pl.add(k);reopen();rebuildCells()}
+  const solo1=()=>{st.pl=new Set();st.nt=new Set();st.trails=false;st.things=false};
+  if(t.id==="layAll"||t.id==="layNone"){const on=t.id==="layAll";st.pl=new Set(on?Object.keys(PLC):[]);st.nt=new Set(on?Object.keys(NOT):[]);st.trails=on;st.things=on;reopen();rebuildCells();loadNotable();renderMap()}
+  else if(t.id==="thOn"){if(st.solo&&!st.things){solo1();reopen();rebuildCells();loadNotable()}st.things=!st.things;reopen();renderMap()}
+  else if(t.dataset.pl){const k=t.dataset.pl;if(st.solo){solo1();st.pl.add(k);loadNotable();renderMap()}else st.pl.has(k)?st.pl.delete(k):st.pl.add(k);reopen();rebuildCells()}
   else if(t.dataset.plall||t.dataset.plnone){const g=t.dataset.plall||t.dataset.plnone;for(const k of Object.keys(PLC))if(PLC[k][2]===g)t.dataset.plall?st.pl.add(k):st.pl.delete(k);reopen();rebuildCells()}
-  else if(t.dataset.nt){const k=t.dataset.nt;st.nt.has(k)?st.nt.delete(k):st.nt.add(k);reopen();loadNotable()}
+  else if(t.dataset.nt){const k=t.dataset.nt;if(st.solo){solo1();st.nt.add(k);rebuildCells();renderMap()}else st.nt.has(k)?st.nt.delete(k):st.nt.add(k);reopen();loadNotable()}
   else if(t.id==="trOn"){st.trails=!st.trails;reopen();rebuildCells()}
   else if(t.id==="wxOn"){st.wx=!st.wx;reopen();st.wx?loadWxGrid():LY.wx.clearLayers()}
   else if(t.id==="toggleCen"){st.centers=!st.centers;t.setAttribute("aria-pressed",st.centers);renderMap()}});
@@ -397,6 +413,53 @@ async function loadWxGrid(){
     L.marker(ll,{interactive:false,keyboard:false,icon:L.divIcon({className:"wxchip",html,iconSize:[118,70]})}).addTo(LY.wx)}));
   $("mapnote").textContent=ok?"Forecast boxes: daytime high (°F), chance of rain, and the effort multiplier for outdoor activity. Tap any outdoor pin for its own forecast.":"No National Weather Service forecasts for this view (it covers the US only).";
 }
+
+/* ---------- search dropdown: what is on the map in view, listings and events, and towns to search near ---------- */
+let QRES=[],QT=0,QG=0;const QGEO={};
+const hasAll=(s,w)=>{s=String(s||"").toLowerCase();return w.every(x=>s.includes(x))};
+function itemsInView(w){
+  if(!MAP)return [];const b=MAP.getBounds(),c0=MAP.getCenter(),out=[];
+  const add=(k,o,ll,col,n,sub)=>{if(b.contains(ll)&&hasAll(n+" "+(sub||""),w))out.push({k,o,ll,col,n,sub,d:MAP.distance(c0,ll)})};
+  for(const e of thingPts())if(b.contains([e.lat,e.lon]))out.push({k:"t",o:e,ll:[e.lat,e.lon],col:CATS[e.c][1],n:e.n,sub:KINDS[e.k],d:MAP.distance(c0,[e.lat,e.lon])});
+  if(MAP.getZoom()>=PZ)for(const k of cellsInView()){const c=CELLS[k];if(!c||!CLY[k]?.on)continue;for(const p of c.p)if(st.pl.has(p[0]))add("p",p,[p[1],p[2]],PLC[p[0]][1],p[3],PLC[p[0]][0]+(p[5]&&p[5].s?" · "+p[5].s.replace(/[;_]/g," "):""))}
+  for(const g of st.nt)for(const it of (NOTD[g]?.items||[]))add("n",{g,it},[it[1],it[2]],NOT[g][1],it[3],it[0]+(g==="mindat"&&it[5]?", "+it[5]:""));
+  return out.sort((a,b)=>a.d-b.d);
+}
+function qSuggest(){clearTimeout(QT);QT=setTimeout(qRender,120);clearTimeout(QG);const q=st.q.trim();if(q.length>=3)QG=setTimeout(()=>qGeo(q),450)}
+async function qGeo(q){
+  if(!QGEO[q])QGEO[q]=fetch(`https://photon.komoot.io/api/?q=${encodeURIComponent(q)}&limit=5&lang=en&osm_tag=place&bbox=-170,14,-50,72`).then(r=>r.ok?r.json():null).then(j=>(j?.features||[]).map(f=>{const p=f.properties;
+    return {n:[p.name,p.state||p.country].filter(Boolean).join(", "),sub:[p.osm_value,p.county].filter(Boolean).join(" · "),lat:f.geometry.coordinates[1],lon:f.geometry.coordinates[0]}})).catch(()=>[]);
+  const r=await QGEO[q];if(st.q.trim()===q){QGEO._last=r;qRender()}}
+function qRender(){
+  const box=$("qdrop");if(!box)return;const raw=st.q.trim(),w=raw.toLowerCase().split(/\s+/).filter(Boolean),onMap=location.hash==="#map";
+  QRES=[];const sec=[],row=(it,i)=>`<button class="qr" role="option" data-qi="${i}"><span class="dot" style="background:${it.col||"var(--acc)"}"></span><span class="qn">${esc(it.n)}</span><span class="qs">${esc(it.sub||"")}</span></button>`;
+  const push=(title,items,more)=>{if(!items.length)return;sec.push((title?`<div class="qh">${esc(title)}</div>`:"")+items.map(it=>{QRES.push(it);return row(it,QRES.length-1)}).join("")+(more?`<div class="qm">${esc(more)}</div>`:""))};
+  if(MAP&&(onMap||w.length)){const V=itemsInView(w);push(w.length?"On the map in view":"Everything on the map in view",V.slice(0,w.length?40:80),V.length>(w.length?40:80)?`${V.length-(w.length?40:80)} more in view: zoom in or type more`:MAP.getZoom()<PZ&&st.pl.size?"Zoom in to search shops, parks and other OpenStreetMap places too.":"")}
+  if(w.length){const inV=new Set(QRES.filter(x=>x.k==="t").map(x=>x.o.id)),L_=E.filter(e=>pass(e)&&!inV.has(e.id)).sort((a,b)=>nextD(a).localeCompare(nextD(b)));
+    push("Listings and events",L_.slice(0,12).map(e=>({k:"e",o:e,col:CATS[e.c][1],n:e.n,sub:KINDS[e.k]+(e.t?" · "+e.t:"")+(e.d&&e.d[0]&&e.d[0][0]&&nextD(e)!=="9999"?" · "+fmtD(nextD(e)):""),ll:e.lat!=null&&e.fmt!=="online"?[e.lat,e.lon]:null})),L_.length>12?`${L_.length-12} more in the List tab`:"");
+    const G=(QGEO._last||[]).filter(g=>hasAll(g.n,[w[0]]));
+    push("Search near a place",G.map(g=>({k:"g",o:g,n:"Near "+g.n,sub:g.sub,col:"#ff3d00"})));}
+  push("",[{k:"me",n:"Near my location",sub:"uses your browser's location",col:"#ff3d00"}].filter(()=>w.length===0||"near me".includes(raw.toLowerCase())||w.includes("near")));
+  box.innerHTML=sec.join("")||(w.length?`<div class="qm">Nothing found. Check the Filters (topics, type, when) or zoom the map out.</div>`:"");
+  box.hidden=!box.innerHTML;
+}
+function fitNear(){if(MAP&&st.near)MAP.fitBounds(L.latLng(st.near.lat,st.near.lon).toBounds(st.near.mi*1609.34*2),{maxZoom:13})}
+function setNear(n,lat,lon){st.near={n,lat,lon,mi:st.near?.mi||25};st.q="";saveF();renderFilters();renderAll(true);fitNear();
+  const c=E.filter(e=>pass(e)).length;$("count")&&($("count").textContent=`${c} listed things and events within ${st.near.mi} miles of ${n}`)}
+function goItem(it){
+  if(location.hash!=="#map"){location.hash="#map";route()}
+  const z=Math.max(MAP.getZoom(),it.k==="p"?PZ+5:13);MAP.setView(it.ll,z);
+  setTimeout(()=>{showItem(it);$("pick").scrollIntoView({behavior:"smooth",block:"nearest"})},60)}
+document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-qi]"),box=$("qdrop");
+  if(!b){if(box&&!box.hidden&&!ev.target.closest("#qdrop,#q"))box.hidden=true;return}
+  const it=QRES[+b.dataset.qi];box.hidden=true;if(!it)return;
+  if(it.k==="g")setNear(it.o.n,it.o.lat,it.o.lon);
+  else if(it.k==="me")navigator.geolocation?.getCurrentPosition(p=>setNear("my location",+p.coords.latitude.toFixed(3),+p.coords.longitude.toFixed(3)),()=>{if($("count"))$("count").textContent="Location not available."},{maximumAge:6e5,timeout:8000});
+  else if(it.k==="e"){if(it.ll)goItem({k:"t",o:it.o,ll:it.ll,col:it.col,n:it.n,sub:it.sub});else{st.q=it.o.n;location.hash="#list";renderFilters();renderAll()}}
+  else goItem(it);});
+document.addEventListener("focusin",ev=>{if(ev.target.id==="q")qRender()});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&$("qdrop"))$("qdrop").hidden=true;
+  if(ev.key==="Enter"&&ev.target.id==="q"){const b=$("qdrop")?.querySelector("[data-qi]");if(b&&location.hash==="#map")b.click();else if($("qdrop"))$("qdrop").hidden=true}});
 
 /* ---------- list ---------- */
 function renderList(){

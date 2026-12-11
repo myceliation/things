@@ -42,6 +42,16 @@ if exist "%USERPROFILE%\Downloads\things-grab\*.csv" (
     python tools\ingest_grabs.py "%USERPROFILE%\Downloads\things-grab" && echo   [OK] Read the Things Grabber files into the site.
   ) || echo   [WARN] Python not found, so the grabber files were not read. Run: python tools\ingest_grabs.py
 )
+rem Mineral localities from the Mindat API (key in the hubs api-keys.json, never published). Refreshed when over 30 days old.
+if exist "..\..\api-keys.json" (
+  where python >nul 2>nul && (
+    python -c "import os,time,sys;p='data/notable-mindat.json';sys.exit(0 if (not os.path.exists(p) or time.time()-os.path.getmtime(p)>30*86400) else 1)" && (
+      echo   Updating mineral localities from Mindat ^(can take half an hour^)...
+      set PYTHONUTF8=1
+      python tools\mindat_local.py && echo   [OK] Mineral localities updated.
+    )
+  )
+)
 if exist "..\omega-job-search\results\usajobs.csv" (
   where python >nul 2>nul && (
     echo   Scanning saved job postings for certificates (about two minutes^)...

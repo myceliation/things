@@ -105,6 +105,45 @@ def parse_tribe(text, src):
                     "desc": strip_html(e.get("description"))[:400], "cost": strip_html(e.get("cost"))})
     return out
 
+def parse_jsonld(text, src):
+    """schema.org Event data embedded in a page (<script type="application/ld+json">): AllEvents, Eventbrite,
+    many museum, library and venue sites. Events in the past or with no start date are skipped later."""
+    out = []
+    def walk(o):
+        if isinstance(o, list):
+            for x in o: yield from walk(x)
+        elif isinstance(o, dict):
+            t = o.get("@type", "")
+            t = " ".join(t) if isinstance(t, list) else str(t)
+            if t.endswith("Event") and o.get("startDate"): yield o
+            for k in ("@graph", "itemListElement", "item", "subEvent", "event"):
+                if k in o: yield from walk(o[k])
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', text, re.S | re.I):
+        try: j = json.loads(html.unescape(m.group(1).strip()))
+        except Exception: continue
+        for e in walk(j):
+            sd, ed = str(e.get("startDate", "")), str(e.get("endDate", "") or "")
+            if not re.match(r"\d{4}-\d\d-\d\d", sd): continue
+            L = e.get("location") or {}
+            if isinstance(L, list): L = L[0] if L else {}
+            a = L.get("address") if isinstance(L, dict) else None
+            if isinstance(a, dict):
+                a = ", ".join(str(a.get(k, "")) for k in ("streetAddress", "addressLocality", "addressRegion", "postalCode") if a.get(k))
+            loc = ", ".join(x for x in [L.get("name") if isinstance(L, dict) else str(L), a if isinstance(a, str) else ""] if x)
+            if "OnlineEventAttendanceMode" in str(e.get("eventAttendanceMode", "")) and not a: continue  # online only
+            off = e.get("offers") or {}
+            if isinstance(off, list): off = off[0] if off else {}
+            price = str(off.get("price", "")) if isinstance(off, dict) else ""
+            out.append({"n": strip_html(str(e.get("name", ""))), "d": sd[:10], "d2": ed[:10] if ed[:10] > sd[:10] else None,
+                        "tm": sd[11:16] if len(sd) >= 16 and sd[11:16] != "00:00" else None, "loc": loc[:200],
+                        "u": str(e.get("url", "")) or src.get("home", ""), "desc": strip_html(str(e.get("description", "")))[:400],
+                        "free": price in ("0", "0.0", "0.00") or None})
+    seen, uniq = set(), []
+    for x in out:
+        k = (x["n"].lower(), x["d"])
+        if x["n"] and k not in seen: seen.add(k); uniq.append(x)
+    return uniq
+
 def parse_localist(text, src):
     j = json.loads(text); out = []
     for w in j.get("events", []):
@@ -171,14 +210,16 @@ def candidates(src):
             pass
         c += [("tribe", home + "/wp-json/tribe/events/v1/events?per_page=50&start_date=" + TODAY.isoformat()),
               ("ics", home + "/events/?ical=1"), ("ics", home + "/?ical=1"),
-              ("localist", home + "/api/2/events?days=365&pp=100")]
+              ("localist", home + "/api/2/events?days=365&pp=100"), ("jsonld", src.get("url") or home)]
     seen, out = set(), []
     for t, u in c:
         if u not in seen: seen.add(u); out.append((t, u))
     return out
 
-PARSERS = {"ics": parse_ics, "tribe": parse_tribe, "localist": parse_localist, "rss": parse_rss, "engage": parse_engage}
+PARSERS = {"jsonld": parse_jsonld, "ics": parse_ics, "tribe": parse_tribe, "localist": parse_localist, "rss": parse_rss, "engage": parse_engage}
 def sniff(ct, text, hint):
+    if hint == "jsonld":
+        return "jsonld" if re.search(r'application/ld\+json', text[:3_000_000], re.I) and re.search(r'"startDate"', text) else None
     if "BEGIN:VCALENDAR" in text[:2000]: return "ics"
     if text.lstrip().startswith("{"):
         if '"events"' in text[:5000] and ('"start_date"' in text or '"event_instances"' in text):

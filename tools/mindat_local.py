@@ -35,36 +35,48 @@ def get(url, k, tries=4):
             time.sleep(5 * (i + 1))
 
 
-def main():
-    k = key()
-    if not k: sys.exit("No MINDAT_KEY found.")
-    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": [], "regions": {}}
-    items = {it[4]: it for it in old.get("items", [])}; regions = old.get("regions", {})
-    for reg in REGIONS:
-        url = "https://api.mindat.org/v1/localities/?" + urllib.parse.urlencode(
-            {"txt": reg + ", USA" if not reg.endswith(("Canada", "Mexico")) else reg, "page_size": 1000,
-             "fields": "id,txt,latitude,longitude,elements"})
-        n = kept = 0
-        while url:
-            d = get(url, k)
-            for x in d.get("results", []):
-                n += 1
-                la, lo = x.get("latitude") or 0, x.get("longitude") or 0
-                if not la or not lo or reg.split(",")[0] not in x.get("txt", ""): continue
-                parts = [p.strip() for p in x["txt"].split(",")]
-                name = ", ".join(parts[:-2]) if len(parts) > 2 else x["txt"]      # drop ", State, USA"
-                el = len([e for e in (x.get("elements") or "").split("-") if e])
-                items[x["id"]] = ["Mineral locality", round(la, 5), round(lo, 5), name[:140], x["id"], parts[-2] if len(parts) > 1 else "", el, ""]
-                kept += 1
-            url = d.get("next")
-            print(f"  {reg}: {n} read, {kept} with coordinates", flush=True)
-            time.sleep(1)
-        regions[reg] = [dt.date.today().isoformat(), kept]
+def fetch_region(reg, k):
+    """All localities whose name ends in this state; the API returns 10 per page, so this takes a while."""
+    url = "https://api.mindat.org/v1/localities/?" + urllib.parse.urlencode(
+        {"txt": reg + ", USA" if not reg.endswith(("Canada", "Mexico")) else reg, "fields": "id,txt,latitude,longitude,elements"})
+    got, n = [], 0
+    while url:
+        d = get(url, k)
+        for x in d.get("results", []):
+            n += 1
+            la, lo = x.get("latitude") or 0, x.get("longitude") or 0
+            if not la or not lo or reg.split(",")[0] not in x.get("txt", ""): continue
+            parts = [p.strip() for p in x["txt"].split(",")]
+            name = ", ".join(parts[:-2]) if len(parts) > 2 else x["txt"]      # drop ", State, USA"
+            el = len([e for e in (x.get("elements") or "").split("-") if e])
+            got.append(["Mineral locality", round(la, 5), round(lo, 5), name[:140], x["id"], parts[-2] if len(parts) > 1 else "", el, ""])
+        url = d.get("next")
+        if n % 500 == 0: print(f"  {reg}: {n} read, {len(got)} with coordinates", flush=True)
+        time.sleep(0.25)
+    return reg, got
+
+
+def save(items, regions):
     OUT.write_text(json.dumps({"built": dt.date.today().isoformat(), "label": "Mineral localities (Mindat)",
         "fields": ["class", "lat", "lon", "name", "mindat id", "state", "elements recorded", ""],
         "source": "mindat.org and the Hudson Institute of Mineralogy", "regions": regions,
         "items": sorted(items.values(), key=lambda i: i[3])}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(len(items), "localities written")
+
+
+def main():
+    import concurrent.futures as cf
+    k = key()
+    if not k: sys.exit("No MINDAT_KEY found.")
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": [], "regions": {}}
+    items = {it[4]: it for it in old.get("items", [])}; regions = old.get("regions", {})
+    with cf.ThreadPoolExecutor(min(6, len(REGIONS))) as ex:
+        for fut in cf.as_completed([ex.submit(fetch_region, r, k) for r in REGIONS]):
+            try: reg, got = fut.result()
+            except Exception as e: print("  failed:", e, flush=True); continue
+            for it in got: items[it[4]] = it
+            regions[reg] = [dt.date.today().isoformat(), len(got)]
+            save(items, regions)                      # saved after each state, so a stopped run keeps its work
+            print(f"{reg}: {len(got)} localities; {len(items)} in the file", flush=True)
 
 
 if __name__ == "__main__":

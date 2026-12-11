@@ -168,3 +168,11 @@ table.dem{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0 10px}t
 table.move td{vertical-align:top}
 table.move td.num{text-align:right;white-space:nowrap}
 table.move td .note{margin:.2em 0 0}
+.row:has(#q){position:relative}
+#q{flex:1 1 220px}
+.qdrop{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:1500;max-height:min(62vh,520px);overflow:auto;background:var(--bg);border:1px solid var(--edge);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:4px 0}
+.qdrop .qh{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding:8px 12px 4px}
+.qdrop .qr{display:grid;grid-template-columns:12px 1fr;column-gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 12px;font:inherit;color:inherit;cursor:pointer;min-height:44px}
+.qdrop .qr:hover,.qdrop .qr:focus-visible{background:var(--card)}
+.qdrop .qn{font-weight:600;line-height:1.25}.qdrop .qs{grid-column:2;font-size:13px;color:var(--mute);line-height:1.3}
+.qdrop .qm{font-size:13px;color:var(--mute);padding:8px 12px}
