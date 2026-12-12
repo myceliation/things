@@ -1,36 +1,36 @@
 {
  "bsf-de": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "count": 4,
   "error": null,
   "ok": true
  },
  "bsf-nj": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "count": 24,
   "error": null,
   "ok": true
  },
  "bsf-ny": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "ok": false
  },
  "bsf-pa": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "count": 23,
   "error": null,
   "ok": true
  },
  "fleamapket": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "count": 0,
   "error": null,
   "ok": true
  },
  "njprfm": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "count": 0,
   "error": null,
   "ok": true
