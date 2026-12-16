@@ -65,11 +65,11 @@
  },
  "allevents-allentown": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 19,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/allentown"
  },
  "allevents-asburypark": {
   "checked": "2026-12-16",
@@ -81,7 +81,7 @@
  },
  "allevents-atlanticcity": {
   "checked": "2026-12-16",
-  "count": 64,
+  "count": 65,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -97,11 +97,11 @@
  },
  "allevents-bethlehem": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 74,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/bethlehem"
  },
  "allevents-bordentown": {
   "checked": "2026-12-16",
@@ -113,35 +113,35 @@
  },
  "allevents-bridgeport": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 54,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/bridgeport"
  },
  "allevents-bridgeton": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 16,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/bridgeton"
  },
  "allevents-bronx": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 22,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/bronx"
  },
  "allevents-brooklyn": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/brooklyn"
  },
  "allevents-camden": {
   "checked": "2026-12-16",
@@ -153,7 +153,7 @@
  },
  "allevents-capemay": {
   "checked": "2026-12-16",
-  "count": 42,
+  "count": 34,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -161,7 +161,7 @@
  },
  "allevents-collingswood": {
   "checked": "2026-12-16",
-  "count": 16,
+  "count": 12,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -170,42 +170,42 @@
  "allevents-danbury": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
  },
  "allevents-dover": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 36,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/dover"
  },
  "allevents-doylestown": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 39,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/doylestown"
  },
  "allevents-easton": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 62,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/easton"
  },
  "allevents-elkton": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 16,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/elkton"
  },
  "allevents-flemington": {
   "checked": "2026-12-16",
@@ -217,7 +217,7 @@
  },
  "allevents-freehold": {
   "checked": "2026-12-16",
-  "count": 30,
+  "count": 31,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -242,7 +242,7 @@
  "allevents-hempstead": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
@@ -265,19 +265,19 @@
  },
  "allevents-kennettsquare": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 25,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/kennett%20square"
  },
  "allevents-kingston": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/kingston"
  },
  "allevents-lambertville": {
   "checked": "2026-12-16",
@@ -289,11 +289,11 @@
  },
  "allevents-lewes": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 28,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/lewes"
  },
  "allevents-longbranch": {
   "checked": "2026-12-16",
@@ -305,35 +305,35 @@
  },
  "allevents-manhattan": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 23,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/manhattan"
  },
  "allevents-media": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 53,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/media"
  },
  "allevents-middletown": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 22,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/middletown"
  },
  "allevents-milford": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 46,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/milford"
  },
  "allevents-montclair": {
   "checked": "2026-12-16",
@@ -345,7 +345,7 @@
  },
  "allevents-morristown": {
   "checked": "2026-12-16",
-  "count": 68,
+  "count": 62,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -353,7 +353,7 @@
  },
  "allevents-newark": {
   "checked": "2026-12-16",
-  "count": 73,
+  "count": 72,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -361,15 +361,15 @@
  },
  "allevents-newarkde": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 73,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/newark"
  },
  "allevents-newbrunswick": {
   "checked": "2026-12-16",
-  "count": 66,
+  "count": 62,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -377,67 +377,67 @@
  },
  "allevents-newburgh": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 17,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/newburgh"
  },
  "allevents-newhope": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/new%20hope"
  },
  "allevents-newpaltz": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 16,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/new%20paltz"
  },
  "allevents-newton": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 46,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/newton"
  },
  "allevents-norristown": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "method": null,
   "ok": false,
   "url": null
  },
  "allevents-norwalk": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 41,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/norwalk"
  },
  "allevents-nyack": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 44,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/nyack"
  },
  "allevents-oceancity": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 16,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/ocean%20city"
  },
  "allevents-paterson": {
   "checked": "2026-12-16",
@@ -449,19 +449,19 @@
  },
  "allevents-peekskill": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 40,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/peekskill"
  },
  "allevents-philadelphia": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 19,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/philadelphia"
  },
  "allevents-phillipsburg": {
   "checked": "2026-12-16",
@@ -473,39 +473,39 @@
  },
  "allevents-phoenixville": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 53,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/phoenixville"
  },
  "allevents-portjervis": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/port%20jervis"
  },
  "allevents-pottstown": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 66,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/pottstown"
  },
  "allevents-poughkeepsie": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 68,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/poughkeepsie"
  },
  "allevents-princeton": {
   "checked": "2026-12-16",
-  "count": 69,
+  "count": 71,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -513,11 +513,11 @@
  },
  "allevents-queens": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 22,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/queens"
  },
  "allevents-redbank": {
   "checked": "2026-12-16",
@@ -529,63 +529,63 @@
  },
  "allevents-salem": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 5,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/salem"
  },
  "allevents-scranton": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/scranton"
  },
  "allevents-somerville": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/somerville"
  },
  "allevents-stamford": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 63,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/stamford"
  },
  "allevents-statenisland": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 62,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/staten%20island"
  },
  "allevents-stroudsburg": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 51,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/stroudsburg"
  },
  "allevents-sussex": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 20,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/sussex"
  },
  "allevents-tomsriver": {
   "checked": "2026-12-16",
-  "count": 62,
+  "count": 60,
   "error": null,
   "method": "jsonld",
   "ok": true,
@@ -609,29 +609,13 @@
  },
  "allevents-westchester": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 67,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/west%20chester"
  },
  "allevents-whiteplains": {
-  "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
- },
- "allevents-wildwood": {
-  "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
- },
- "allevents-wilkesbarre": {
   "checked": "2026-12-16",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
@@ -639,13 +623,29 @@
   "ok": false,
   "url": null
  },
- "allevents-wilmington": {
+ "allevents-wildwood": {
+  "checked": "2026-12-16",
+  "count": 40,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/wildwood"
+ },
+ "allevents-wilkesbarre": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/wilkes-barre"
+ },
+ "allevents-wilmington": {
+  "checked": "2026-12-16",
+  "count": 57,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/wilmington"
  },
  "allevents-woodbury": {
   "checked": "2026-12-16",
@@ -657,11 +657,11 @@
  },
  "allevents-yonkers": {
   "checked": "2026-12-16",
-  "count": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "method": null,
-  "ok": false,
-  "url": null
+  "count": 22,
+  "error": null,
+  "method": "jsonld",
+  "ok": true,
+  "url": "https://allevents.in/yonkers"
  },
  "c-bayshore-center-at-bivalve": {
   "checked": "2026-12-16",
@@ -729,7 +729,7 @@
  },
  "engage-kean": {
   "checked": "2026-12-16",
-  "count": 32,
+  "count": 33,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -737,7 +737,7 @@
  },
  "engage-montclair": {
   "checked": "2026-12-16",
-  "count": 15,
+  "count": 14,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -753,7 +753,7 @@
  },
  "engage-nyu": {
   "checked": "2026-12-16",
-  "count": 46,
+  "count": 49,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -777,7 +777,7 @@
  },
  "engage-stockton": {
   "checked": "2026-12-16",
-  "count": 55,
+  "count": 56,
   "error": null,
   "method": "engage",
   "ok": true,
@@ -1010,7 +1010,7 @@
  "eventbrite-media": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
@@ -1026,7 +1026,7 @@
  "eventbrite-milford": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
@@ -1146,7 +1146,7 @@
  "eventbrite-phoenixville": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
@@ -1290,7 +1290,7 @@
  "eventbrite-wilkesbarre": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 405: Not Allowed",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "method": null,
   "ok": false,
   "url": null
@@ -1681,7 +1681,7 @@
  },
  "npsnj-events": {
   "checked": "2026-12-16",
-  "count": 7,
+  "count": 11,
   "error": null,
   "method": "tribe",
   "ok": true,
@@ -2377,7 +2377,7 @@
  },
  "t-estate-sales-estatesales-net-and-estates": {
   "checked": "2026-12-16",
-  "count": 1,
+  "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
   "method": "jsonld",
   "ok": true,
@@ -2785,7 +2785,7 @@
  },
  "t-mental-health-first-aid": {
   "checked": "2026-12-16",
-  "count": 20,
+  "count": 30,
   "error": null,
   "method": "ics",
   "ok": true,
@@ -2931,9 +2931,9 @@
   "checked": "2026-12-16",
   "count": 0,
   "error": "HTTPError: HTTP Error 404: Not Found",
-  "method": "jsonld",
-  "ok": true,
-  "url": "https://www.montclairbookcenter.com"
+  "method": null,
+  "ok": false,
+  "url": null
  },
  "t-morris-arboretum-gardens-penn": {
   "checked": "2026-12-16",
@@ -3825,7 +3825,7 @@
  },
  "t-the-explorers-club": {
   "checked": "2026-12-16",
-  "count": 19,
+  "count": 22,
   "error": null,
   "method": "tribe",
   "ok": true,
@@ -3930,7 +3930,7 @@
  "t-valley-forge-fossil-day": {
   "checked": "2026-12-16",
   "count": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
   "method": null,
   "ok": false,
   "url": null
